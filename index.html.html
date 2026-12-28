@@ -1,0 +1,2337 @@
+<!doctype html>
+<html lang="ko">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f5ef">
+<title>말해 — 틀려도 괜찮아</title><meta name="description" content="말하기 불안을 덜고 자신감을 키우는 한국어 학습 공간">
+<style>
+:root{--ink:#202e27;--muted:#64756b;--green:#28694a;--green-dark:#1c4b37;--green-light:#e6eee3;--paper:#f8f9f6;--white:#fff;--line:#e3e8df;--cream:#f6f3e9;--orange:#d39c61;--shadow:0 4px 18px #1a382709;--radius:19px;font-family: "Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;color:var(--ink);font-size:16px;line-height:1.65}*{box-sizing:border-box}body{margin:0;background:var(--paper)}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #96c9a7;outline-offset:3px}button{border:0;background:none;color:inherit}.skip{position:fixed;left:10px;top:-100px;background:white;padding:10px;z-index:100}.skip:focus{top:10px}.layout{min-height:100vh;display:grid;grid-template-columns:250px minmax(0,1fr)}.sidebar{position:sticky;top:0;height:100vh;background:white;border-right:1px solid var(--line);padding:28px 18px 20px;display:flex;flex-direction:column;overflow:auto;z-index:10}.brand{display:flex;gap:11px;align-items:center;padding:3px 7px 30px}.logo{position:relative;background:#276d49;color:white;font-size:20px;letter-spacing:-2px;font-weight:900;display:grid;place-items:center;width:51px;height:47px;border-radius:17px 17px 17px 4px;box-shadow:0 5px 10px #28694a22}.logo span{display:none}.brand strong{font-size:25px;line-height:1.1;letter-spacing:-1.4px}.brand small{display:block;font-size:12px;color:var(--muted);margin-top:5px;white-space:nowrap}.nav-label{font-size:12px;color:#8b998d;font-weight:750;padding:0 13px 8px;letter-spacing:.03em}.nav-item{display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px;border-radius:11px;text-align:left;color:#4d6556;font-weight:650;margin:2px 0;font-size:14px}.nav-item:hover{background:#f0f5ee}.nav-item.active{background:#e6f0e4;color:#23553c;font-weight:800}.nav-item .ni{width:25px;text-align:center;font-size:18px}.side-bottom{margin-top:auto;border-radius:14px;background:#f2f6ed;padding:17px;margin-top:34px}.side-bottom .tiny-plant{font-size:25px}.side-bottom strong{font-size:15px}.side-bottom p{font-size:12px;margin:4px 0 12px;color:#637366}.text-btn{font-size:13px;text-decoration:underline;text-underline-offset:3px;color:#5d745f;padding:0}.workspace{min-width:0}.topbar{height:74px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 34px;background:#fff;position:sticky;top:0;z-index:8}.crumb{font-size:15px;font-weight:750;color:#4d6356}.top-actions{display:flex;align-items:center;gap:20px}.local-badge{white-space:nowrap;color:var(--muted);font-size:12px;display:flex;align-items:center;gap:6px}.local-badge i{display:block;width:7px;height:7px;border-radius:50%;background:#76a87a}.year-select{background:#eef1eb;border:1px solid var(--line);border-radius:12px;padding:3px;display:flex}.year-select button{font-size:13px;font-weight:750;padding:7px 13px;white-space:nowrap;border-radius:9px}.year-select button.active{background:white;box-shadow:0 2px 6px #12311414;color:var(--green)}.menu-button{display:none}.main-width, #main{width:min(1250px,100%);margin:auto;padding:29px 35px 38px;min-height:calc(100vh - 151px)}footer{display:flex;justify-content:space-between;gap:12px;padding:14px 36px 24px;color:#8b998d;font-size:12px;border-top:1px solid var(--line)}h1,h2,h3,h4,p{margin:0}h1{font-size:34px;letter-spacing:-1.4px;line-height:1.30}h2{font-size:22px;letter-spacing:-.55px;line-height:1.45}h3{font-size:18px;letter-spacing:-.35px;line-height:1.5}p{color:var(--muted)}.small{font-size:13px;color:var(--muted)}.eyebrow{font-size:13px;font-weight:800;color:var(--green);letter-spacing:.03em;text-transform:none}.btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;border-radius:11px;font-weight:750;padding:11px 17px;border:1px solid transparent;font-size:14px;min-height:42px;line-height:1.5}.btn-primary{background:var(--green);color:white}.btn-primary:hover{background:var(--green-dark)}.btn-secondary{background:#fff;border-color:#cfdcd0;color:var(--green)}.btn-secondary:hover{background:#f0f5ee}.btn-quiet{background:#eff3eb;color:var(--green)}.btn-danger{background:#a54138;color:white}.btn-small{padding:7px 11px;min-height:35px;font-size:13px}.btn:disabled{opacity:.45}.hero{position:relative;overflow:hidden;border-radius:24px;background:#e0ebd8;min-height:238px;display:grid;grid-template-columns:minmax(0,1.25fr) 1fr;align-items:center;padding:34px 37px;border:1px solid #d5e4cf}.hero-copy{position:relative;z-index:2}.hero .eyebrow{font-weight:800;color:#326946;display:flex;gap:7px;align-items:center;margin-bottom:12px}.hero h1{font-size:clamp(32px,4vw,48px);color:#234d35;line-height:1.24;letter-spacing:-2px}.hero p{max-width:480px;font-size:15px;color:#52705b;margin:14px 0 22px}.hero-art{height:220px;position:relative;isolation:isolate}.art-sun{width:150px;height:150px;border-radius:50%;background:#f6dfac;position:absolute;right:6%;top:2%;z-index:-1;opacity:.9}.art-speech{position:absolute;border-radius:24px 24px 24px 6px;background:#fff;font-size:27px;font-weight:850;color:#28694a;padding:21px 27px;transform:rotate(-8deg);left:7%;top:13%;box-shadow:0 12px 25px #365a3d21}.art-speech.alt{border-radius:24px 24px 6px 24px;background:#417f57;color:white;font-size:23px;transform:rotate(8deg);left:auto;right:2%;bottom:12%;top:auto}.art-leaves{position:absolute;font-size:56px;bottom:0;left:12%;transform:rotate(-20deg)}.art-dot{position:absolute;right:10%;top:3%;width:9px;height:9px;background:#7fa580;border-radius:50%;box-shadow:20px 22px 0 #9cbd94,-175px 134px 0 #87ae7d}.section{margin-top:28px}.section-heading{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;margin-bottom:15px}.section-heading p{font-size:14px;margin-top:3px}.section-heading .right-note{font-size:13px;color:var(--muted);white-space:nowrap}.card{background:white;border:1px solid var(--line);border-radius:var(--radius);padding:21px;box-shadow:var(--shadow);min-width:0}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}.stat{display:flex;align-items:center;gap:15px;padding:16px 19px}.stat-icon{width:45px;height:45px;display:grid;place-items:center;font-size:22px;border-radius:14px;background:#eff4eb;flex-shrink:0}.stat .value{font-size:24px;font-weight:850;line-height:1.15}.stat .label{font-size:12px;color:#718074;margin-top:5px}.course-strip{display:grid;grid-template-columns:1fr 1fr;gap:12px}.course-choice{border:1px solid var(--line);border-radius:15px;padding:17px 18px;text-align:left;background:white;display:flex;align-items:center;gap:13px}.course-choice.active{border-color:#7fa98b;background:#f1f7ed}.course-choice .art{font-size:27px}.course-choice strong{font-size:17px}.course-choice small{display:block;font-size:12px;color:var(--muted)}.course-choice i{margin-left:auto;width:18px;height:18px;border:2px solid #c4d3c5;border-radius:50%;display:grid;place-items:center}.course-choice.active i{border-color:var(--green)}.course-choice.active i:after{content:"";width:9px;height:9px;background:var(--green);border-radius:50%}.lesson-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.lesson-card{min-height:157px;text-align:left;display:flex;flex-direction:column;gap:8px;padding:18px;position:relative;border:1px solid var(--line);background:white;border-radius:var(--radius);transition:transform .15s,border-color .15s,box-shadow .15s}.lesson-card:hover{transform:translateY(-3px);border-color:#82ae8c;box-shadow:0 8px 20px #244f3310}.lc-top{display:flex;align-items:center;justify-content:space-between}.lesson-icon{height:39px;width:39px;display:grid;place-items:center;border-radius:12px;background:#eaf1e5;font-size:23px}.lesson-card .num{font-size:12px;font-weight:700;color:#7e8c80}.lesson-card h3{font-size:18px}.lesson-card p{font-size:13px;line-height:1.5;min-height:39px}.progress{background:#e9eee5;height:6px;border-radius:99px;overflow:hidden}.progress span{display:block;height:100%;background:#55976b;border-radius:99px;transition:width .25s}.lesson-progress{display:flex;align-items:center;gap:10px;margin-top:auto}.lesson-progress .progress{flex:1}.lesson-progress small{font-size:11px;color:#607667}.path-wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.path-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:13px;padding:13px;text-align:center;font-size:13px;line-height:1.5}.path-item strong{display:block;margin-top:3px;font-size:13px}.path-item span{font-size:21px}.page-title{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:20px;gap:14px}.page-title h1{font-size:30px;margin-top:4px}.page-title p{margin-top:6px;font-size:14px}.page-title .eyebrow{font-size:13px}.lesson-select{padding:9px 37px 9px 12px;border:1px solid #d8e2d7;border-radius:10px;background:#fff;color:var(--ink);font-size:14px;max-width:250px}.stepnav{display:flex;gap:6px;padding:7px;background:#edf1e9;border-radius:14px;margin-bottom:20px;overflow:auto}.step-btn{display:flex;align-items:center;justify-content:center;gap:6px;flex:1;white-space:nowrap;padding:10px 11px;border-radius:9px;font-size:13px;font-weight:700;color:#596d5c;min-width:max-content}.step-btn.active{background:white;color:var(--green);box-shadow:0 2px 7px #254b3210}.step-btn.done .dot{background:#55976b;color:white}.dot{font-size:11px;min-width:20px;height:20px;background:#dce7d9;border-radius:50%;display:grid;place-items:center}.study-grid{display:grid;grid-template-columns:minmax(0,1fr) 287px;align-items:start;gap:18px}.study-grid .right-col{display:flex;flex-direction:column;gap:14px}.stack{display:flex;flex-direction:column;gap:15px}.study-card{padding:23px}.study-card h2{font-size:23px}.study-card>p{font-size:14px;margin-top:4px}.segmented{display:flex;flex-wrap:wrap;gap:7px;margin:17px 0 15px}.segmented button,.chip{border-radius:999px;border:1px solid #dce5d8;color:#53705b;font-size:13px;font-weight:700;padding:7px 13px;background:#fff}.segmented button.active,.chip.active{background:#e6f0e2;border-color:#83ad89;color:#285b3d}.dialogue-header{display:flex;gap:11px;align-items:center;justify-content:space-between;margin:12px 0}.dialogue{background:#f4f7f1;border:1px solid #e6ebdf;padding:14px 13px;border-radius:14px;display:flex;flex-direction:column;gap:10px}.turn{display:flex;align-items:flex-start;gap:9px;border-radius:11px;padding:8px;transition:background .2s}.turn.alt{flex-direction:row-reverse}.turn.active{background:#e0edda;outline:1px solid #95b99a}.speaker{display:flex;flex-shrink:0;align-items:center;justify-content:center;width:38px;height:38px;background:#d9e8d6;border-radius:50%;font-size:12px;font-weight:800;color:#4a7053}.turn.alt .speaker{background:#ebe3cb;color:#82704c}.bubble{background:white;border:1px solid #e5eae1;border-radius:3px 12px 12px 12px;padding:9px 11px;max-width:calc(100% - 48px);font-size:15px;line-height:1.75}.turn.alt .bubble{border-radius:12px 3px 12px 12px;background:#fcfaf4;border-color:#ede7d7}.bubble .person{font-size:11px;display:block;color:#809180;font-weight:700;margin-bottom:2px}.bubble-controls{display:flex;gap:8px;align-items:center;margin-top:7px}.inline-btn{padding:3px 8px;font-size:12px;border-radius:7px;background:#f0f4eb;color:#35634a;font-weight:750;white-space:nowrap}.inline-btn:hover{background:#dbead6}.highlight{background:#edf5e8;border:1px solid #dbe8d5;border-radius:13px;padding:14px 16px;color:#35583c;font-weight:600;line-height:1.75}.highlight small{display:block;font-size:12px;color:#708b74}.question{font-size:23px;font-weight:800;line-height:1.45;margin:10px 0;color:#284f36}.recorder{margin-top:16px;border:1px solid var(--line);border-radius:13px;padding:14px;background:#f9faf7}.record-actions{display:flex;flex-wrap:wrap;gap:8px;margin:7px 0 10px}.record-dot{width:9px;height:9px;background:#c95347;border-radius:50%}.record-active{background:#b65a51;color:#fff}.rec-status{font-size:13px;min-height:20px;color:#607565;line-height:1.5}.recorder textarea{width:100%;border:1px solid #d8e2d5;border-radius:10px;padding:12px;resize:vertical;background:white;min-height:104px;line-height:1.65;font-size:15px;color:var(--ink);margin-top:4px}.recorder label{display:block;font-weight:700;font-size:13px;margin-top:10px}.privacy-note{font-size:11.5px;color:#788b7a;margin-top:8px}.feedback{margin-top:12px}.feedback:empty{display:none}.feedback-box{border-radius:12px;background:#f4f8f0;border:1px solid #dae7d6;padding:15px;margin-top:8px}.feedback-box h3{font-size:16px;color:#2e6242}.feedback-box p{font-size:14px;margin:4px 0}.feedback-box .correct{background:white;border-radius:8px;padding:9px 12px;color:#29583a;margin-top:8px;font-weight:700}.feedback-box .warn{color:#8a5b28;font-size:13px}.footer-actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px;margin-top:17px}.vocab-list{list-style:none;padding:0;margin:12px 0 0}.vocab-list li{display:flex;gap:8px;justify-content:space-between;border-bottom:1px solid #edf1e8;padding:9px 0;font-size:14px}.vocab-list li:last-child{border-bottom:0}.vocab-list small{display:block;font-size:12px;color:#7a8d7d;margin-top:2px}.vocab-list strong{font-size:15px}.word-audio{color:#659070;background:#eef4e9;flex-shrink:0;width:30px;height:30px;border-radius:50%;display:grid;place-items:center}.grammar-card{background:#f4f6ef;border-radius:10px;padding:10px 11px;margin-top:10px;font-size:13px;color:#536f56;line-height:1.6}.grammar-card strong{display:block;font-size:14px;color:#325f41}.aside-title{font-weight:800;color:#35573e;font-size:15px}.steps-list{margin:13px 0 1px;display:flex;flex-direction:column;gap:12px}.steps-item{font-size:13px;display:flex;align-items:center;gap:10px;color:#6a7c6c}.steps-item strong{color:#355d41}.steps-item .stepcheck{width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:#edf1e9;font-size:12px;color:#8ea08b}.steps-item.complete .stepcheck{background:#d6e9d2;color:#367444}.subtle{font-size:12px;color:#728875}.tabs{display:flex;gap:5px;flex-wrap:wrap;background:#edf1e9;padding:5px;border-radius:10px;margin-top:15px}.tabs button{flex:1;padding:9px;white-space:nowrap;border-radius:8px;font-weight:700;color:#597362;font-size:13px}.tabs button.active{background:white;color:var(--green);box-shadow:var(--shadow)}.question-meta{display:flex;justify-content:space-between;align-items:center;margin:12px 0 3px;font-size:13px;color:#748878}.hints{margin:12px 0;display:flex;gap:7px;flex-wrap:wrap}.hint-panel{background:#fbf7ea;border:1px solid #eee3c8;color:#785f37;border-radius:10px;padding:12px;margin-top:10px;font-size:14px;display:none}.hint-panel.show{display:block}.mistake-card{border:1px solid #e2e9dc;border-radius:13px;padding:17px;margin:16px 0;background:#f8faf6}.mistake-card .wrong-preview{color:#8a4c42;font-weight:750;font-size:21px}.choice-list{display:flex;flex-direction:column;gap:10px;margin-top:14px}.choice{padding:12px 15px;text-align:left;background:#fff;border:1px solid #dbe6d8;border-radius:10px;font-weight:650}.choice:hover{border-color:#699b76}.choice.selected.good{background:#e4f2df;border-color:#73a476}.choice.selected.try{background:#fff4e4;border-color:#e2b476}.phrase{display:flex;align-items:center;justify-content:space-between;gap:8px;border-bottom:1px solid #ecf0e9;padding:11px 0}.phrase strong{font-size:15px}.phrase small{display:block;color:#6e8371;font-size:12px}.timer{display:flex;align-items:center;gap:20px;border:1px solid #e0e7da;background:#f3f7ef;border-radius:14px;margin:15px 0;padding:16px}.timer-display{font-size:37px;letter-spacing:-1px;color:#356644;font-weight:850;min-width:95px;font-variant-numeric:tabular-nums;line-height:1.2}.timer .small{margin-top:3px}.chat-area{display:flex;flex-direction:column;gap:12px;background:#f4f7f1;border-radius:14px;padding:15px;margin:15px 0}.chat-line{align-self:flex-start;max-width:88%;background:white;border-radius:3px 14px 14px 14px;padding:12px;font-size:15px;border:1px solid #e1e8db}.chat-line.user{align-self:flex-end;background:#dcecd9;border-radius:14px 3px 14px 14px}.chat-label{font-size:12px;color:#7c8c79;font-weight:700;display:block}.journal-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.mood-row{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 18px}.mood-choice{flex:1;min-width:51px;padding:9px 6px;text-align:center;border:1px solid #dfe7da;border-radius:11px;background:#fff;font-size:12px;font-weight:700}.mood-choice span{display:block;font-size:23px}.mood-choice.active{border-color:#7ea987;background:#e8f2e4;color:var(--green)}.form-line{margin:16px 0}.form-line label{display:block;font-weight:750;font-size:14px;margin-bottom:7px}.form-line input[type=range]{width:100%;accent-color:var(--green)}.range-label{display:flex;justify-content:space-between;font-size:12px;color:#819282}.form-line textarea{width:100%;border:1px solid #d9e2d6;min-height:90px;border-radius:10px;padding:11px;resize:vertical}.garden{min-height:198px;border-radius:14px;background:#e9f2e2;display:flex;align-items:flex-end;justify-content:space-evenly;gap:8px;padding:18px 10px;position:relative;overflow:hidden;margin-top:14px}.garden:after{content:"";height:20px;background:#c0d7b7;position:absolute;bottom:0;left:0;right:0;border-radius:50% 50% 0 0}.plant{z-index:1;color:#4d865a;font-size:42px;transform-origin:bottom;filter:saturate(.8)}.plant.empty{opacity:.23;font-size:30px}.task-list{display:flex;gap:10px;flex-direction:column;margin-top:15px}.task-row{display:flex;align-items:center;gap:11px;background:#f8faf6;border:1px solid #e4eadf;border-radius:12px;padding:14px;font-size:15px;cursor:pointer}.task-row input{accent-color:var(--green);width:18px;height:18px;flex-shrink:0}.task-row.checked{background:#edf6e9;color:#52765a}.task-row.checked strong{font-weight:600;text-decoration:line-through;text-decoration-color:#9ab09b}.history{display:flex;flex-direction:column;gap:10px;margin-top:14px}.history-item{border-bottom:1px solid #e6ece1;padding:8px 0;font-size:13px}.history-item strong{display:block;font-size:14px}.history-item p{margin-top:3px;font-size:13px}.empty{padding:20px;text-align:center;color:var(--muted);font-size:14px;border-radius:12px;background:#f4f7f1}.notice{font-size:13px;background:#f7f2e4;border:1px solid #eee2c7;border-radius:11px;padding:12px;color:#77643f;line-height:1.65;margin-top:15px}.tag{display:inline-block;font-weight:700;border-radius:999px;padding:4px 10px;font-size:12px;color:#40704c;background:#eaf3e7}.complete-banner{background:#e9f3e3;padding:14px;border-radius:12px;margin-top:15px;color:#2f6641;font-weight:700}#toast{position:fixed;bottom:23px;left:50%;transform:translateX(-50%) translateY(15px);background:#2c4835;color:white;border-radius:11px;padding:13px 21px;max-width:90vw;font-size:14px;opacity:0;pointer-events:none;transition:.2s;z-index:30}#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}dialog{border:1px solid #dce7d8;border-radius:18px;box-shadow:0 20px 80px #263a2550;padding:24px;max-width:min(550px,92vw);color:var(--ink)}dialog::backdrop{background:#192b2355}dialog h2{margin-bottom:10px}dialog p{font-size:14px;margin:10px 0}dialog .btn{margin-top:13px}.mobile-overlay{display:none}
+@media(max-width:1100px){.layout{grid-template-columns:210px minmax(0,1fr)}.sidebar{padding:22px 12px}.topbar{padding:0 22px}#main{padding:23px}.study-grid{grid-template-columns:minmax(0,1fr) 246px;gap:12px}.hero{padding:28px}.hero-art{height:200px}.art-speech{font-size:22px;padding:17px 21px}.art-speech.alt{font-size:19px}.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:850px){.layout{display:block}.sidebar{position:fixed;left:0;top:0;width:248px;height:100dvh;transform:translateX(-100%);transition:transform .22s;box-shadow:10px 0 40px #142b2222}.sidebar.open{transform:translateX(0)}.menu-button{display:inline-flex;font-size:25px;align-items:center;margin-right:12px}.topbar{height:65px;justify-content:flex-start;padding:0 15px}.top-actions{margin-left:auto;gap:8px}.local-badge{display:none}.crumb{font-size:14px}.study-grid{grid-template-columns:1fr}.study-grid .right-col{display:grid;grid-template-columns:1fr 1fr}.hero{padding:25px}.hero-art{height:180px}.art-speech{font-size:18px;padding:14px 17px}.art-speech.alt{font-size:17px}.path-wrap{grid-template-columns:repeat(5,1fr)}.mobile-overlay{display:block;position:fixed;inset:0;background:#15292055;z-index:9}}
+@media(max-width:540px){#main{padding:16px 13px 25px}.hero{display:block;padding:24px 21px;min-height:0}.hero h1{font-size:34px}.hero-art{display:none}.hero p{margin-bottom:17px}.stats{gap:8px;margin-top:12px}.stat{padding:12px 8px;display:block}.stat-icon{width:33px;height:33px;font-size:17px;margin-bottom:8px}.stat .value{font-size:21px}.stat .label{font-size:11px}.section{margin-top:22px}.section-heading h2{font-size:20px}.section-heading .right-note{font-size:11px}.course-strip{gap:8px}.course-choice{padding:12px;gap:6px}.course-choice .art{font-size:22px}.course-choice strong{font-size:14px}.course-choice small{font-size:10.5px}.course-choice i{width:15px;height:15px}.lesson-grid{gap:9px}.lesson-card{min-height:153px;padding:13px;gap:6px}.lesson-card h3{font-size:16px}.lesson-card p{font-size:12px}.path-wrap{grid-template-columns:repeat(3,1fr)}.path-item{padding:9px 5px}.path-item strong{font-size:12px}.page-title{align-items:flex-start;flex-direction:column;gap:10px}.page-title h1{font-size:26px}.lesson-select{max-width:100%;width:100%}.card{padding:16px;border-radius:15px}.stepnav{margin-bottom:13px;padding:5px}.step-btn{padding:8px;font-size:12px}.study-grid .right-col{grid-template-columns:1fr}.study-card h2{font-size:21px}.question{font-size:20px}.turn{padding:5px}.dialogue{padding:9px 6px}.speaker{width:32px;height:32px;font-size:11px}.bubble{font-size:14px}.bubble-controls{gap:4px}.inline-btn{font-size:11px;padding:3px 6px}.journal-grid{grid-template-columns:1fr}.timer{gap:10px;padding:12px}.timer-display{font-size:30px;min-width:77px}.record-actions .btn{font-size:12px;padding:8px 10px}.footer-actions .btn{font-size:13px;padding:9px 12px}footer{padding:14px;flex-direction:column;gap:3px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.scenario-selector{border-top:1px solid #e2e9df;padding-top:12px;margin:4px 0 15px}.scenario-selector strong{font-size:14px;color:#375b43}.scenario-selector .segmented{margin:9px 0 0}.scenario-context{background:#edf3e9;border:1px solid #dce8d9;border-radius:12px;padding:15px 17px;margin:12px 0 14px}.scenario-context h3{margin:4px 0 5px;color:#285b3d;font-size:19px}.scenario-context p{margin:0;color:#526451;font-size:14px;line-height:1.5}.scenario-kicker{font-size:12px;font-weight:700;color:#628269}.scenario-navigation{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:20px;color:#69856c;font-size:13px}.alternate-expression{border-top:1px solid #e2e6df;margin-top:10px;padding-top:9px;font-size:14px}.alternate-expression small{display:block;color:#6d806c;font-size:12px}
+/* Korean-first language scaffolding: translations are secondary, never sent to speech synthesis. */
+.vi-translation{display:none;color:#627568;font-size:.79em;font-weight:400;line-height:1.35;margin-top:3px;letter-spacing:normal;white-space:normal}
+.show-vietnamese .vi-translation{display:block}
+.show-vietnamese button>.vi-translation,.show-vietnamese label>.vi-translation{font-size:.8em;line-height:1.3}.show-vietnamese .nav-item>.vi-translation{grid-column:2;align-self:start;margin-top:0}.show-vietnamese .nav-item{display:grid;grid-template-columns:25px 1fr;column-gap:9px;row-gap:0;align-items:center;min-height:51px}.show-vietnamese .nav-item .ni{grid-row:1/3;align-self:center;display:flex;justify-content:center}.show-vietnamese .topbar .vi-translation{font-size:.72em}.show-vietnamese .bubble>.vi-translation,.show-vietnamese .highlight>.vi-translation,.show-vietnamese .question>.vi-translation{font-size:.86em;line-height:1.5}.show-vietnamese .hero h1 .vi-translation{font-size:.46em;line-height:1.25;margin-top:5px;color:#52715b}.show-vietnamese .hero h1 br{display:none}.show-vietnamese .hero h1 .vi-translation{margin-bottom:7px}.show-vietnamese .step-btn{flex-wrap:wrap;justify-content:center;column-gap:7px}.show-vietnamese .step-btn>.vi-translation{flex-basis:100%;text-align:center;font-size:11px}.show-vietnamese .step-btn .dot>.vi-translation{display:none}
+.language-tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.language-label{font-size:12px;color:#557260;white-space:nowrap}.language-tools select{font:inherit;font-size:12px;font-weight:650;max-width:210px;background:#fff;border:1px solid #d8e3d8;border-radius:8px;color:#2d5e40;padding:8px}.translate-toggle{font:inherit;font-size:12px;font-weight:650;border:1px solid #c3d9c5;padding:8px 10px;border-radius:8px;background:#e6f0e2;color:#285d3e;white-space:nowrap}.translate-toggle[hidden]{display:none}.top-actions{flex-wrap:wrap}.show-vietnamese .bubble-controls button{font-size:12px}.show-vietnamese .lesson-card h3{line-height:1.3}.show-vietnamese .sidebar .nav-item{white-space:normal}.show-vietnamese .lesson-select{max-width:340px}.show-vietnamese .hero{min-height:360px}.show-vietnamese .bubble .person>.vi-translation{font-size:11px}.show-vietnamese .stat .label>.vi-translation{font-size:11px}
+@media(max-width:960px){.top-actions{gap:7px}.language-label{display:none}.language-tools{gap:5px}.language-tools select{max-width:170px;font-size:11px;padding:6px}.translate-toggle{font-size:11px;padding:6px}.topbar{height:auto;min-height:64px;padding-top:9px;padding-bottom:9px}.local-badge{display:none}}
+@media(max-width:560px){.topbar .crumb{max-width:120px;font-size:13px}.top-actions{justify-content:flex-end;gap:4px}.language-tools{width:100%;justify-content:flex-end}.show-vietnamese .hero{min-height:0}.show-vietnamese .step-btn>.vi-translation{display:none}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로 가기</a>
+<div class="layout">
+<aside class="sidebar" id="sidebar">
+  <a href="#home" class="brand" aria-label="말해 홈"><span class="logo">말<span>해</span><i></i></span><div><strong>말해</strong><small>나의 속도로, 한 걸음 더</small></div></a>
+  <div class="nav-label">학습 공간</div>
+  <nav id="nav"></nav>
+  <div class="side-bottom"><div class="tiny-plant">🌱</div><strong>오늘도 한 걸음</strong><p>완벽한 말보다 용기 있는 말이 더 소중해요.</p><button class="text-btn" data-action="privacy">개인정보 및 이용 안내</button></div>
+</aside>
+<div class="workspace">
+<header class="topbar"><button id="menuBtn" class="menu-button" aria-label="메뉴 열기">☰</button><div class="crumb" id="crumb">나의 학습</div><div class="top-actions"><span class="local-badge"><i></i> 나만의 연습 공간</span><div class="year-select" id="yearSelect" role="group" aria-label="학년 선택"><button data-year="1">1학년</button><button data-year="2">2학년</button></div></div></header>
+<main id="main" tabindex="-1"></main>
+<footer><span>말해 · 한국어 말하기 연습</span><span>틀려도 괜찮아요. 다시 말하면 돼요.</span></footer>
+</div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div><dialog id="modal"></dialog>
+<script>
+window.LESSONS = [
+  {
+    "id": "1-1",
+    "year": 1,
+    "no": 1,
+    "title": "안녕하세요",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "안녕하세요"
+        },
+        {
+          "speaker": "나",
+          "text": "안녕하세요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "안녕"
+        },
+        {
+          "speaker": "나",
+          "text": "안녕."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "고마워요"
+        },
+        {
+          "speaker": "나",
+          "text": "아니에요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "죄송해요"
+        },
+        {
+          "speaker": "나",
+          "text": "괜찮아요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "안녕하세요. 저는 빌리예요."
+        },
+        {
+          "speaker": "나",
+          "text": "안녕하세요. 저는 지훈이에요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "이름이 뭐예요?"
+        },
+        {
+          "speaker": "나",
+          "text": "저는 다니엘이에요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "성함이 어떻게 되세요?"
+        },
+        {
+          "speaker": "나",
+          "text": "저는 칸입니다."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "안녕히 가세요."
+        },
+        {
+          "speaker": "나",
+          "text": "안녕히 계세요."
+        }
+      ],
+      [
+        {
+          "speaker": "민지",
+          "text": "안녕하세요. 저는 민지예요."
+        },
+        {
+          "speaker": "수빈",
+          "text": "안녕하세요. 저는 수빈이에요."
+        },
+        {
+          "speaker": "민지",
+          "text": "수빈 씨, 만나서 반가워요."
+        },
+        {
+          "speaker": "수빈",
+          "text": "저도 만나서 반가워요."
+        },
+        {
+          "speaker": "민지",
+          "text": "다음에 또 만나요."
+        },
+        {
+          "speaker": "수빈",
+          "text": "네, 또 만나요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": 1,
+        "title": "정중한 인사",
+        "context": "처음 만난 사람과 정중하게 인사해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 1,
+        "part": 2,
+        "title": "친구와 인사",
+        "context": "친한 친구를 만나 가볍게 인사해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 1,
+        "part": 3,
+        "title": "감사와 대답",
+        "context": "도움을 받은 친구에게 고마움을 표현해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 1,
+        "part": 4,
+        "title": "사과와 대답",
+        "context": "실수한 사람이 사과하고 상대방이 받아 줘요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "자기소개",
+        "context": "처음 만난 두 사람이 이름을 소개해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "이름 묻기",
+        "context": "새 친구에게 이름을 물어요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "성함 묻기",
+        "context": "처음 만난 사람에게 정중하게 이름을 물어요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": null,
+        "title": "작별 인사",
+        "context": "한 사람은 떠나고 다른 사람은 남아 있어요.",
+        "kind": "대화"
+      },
+      {
+        "source": null,
+        "part": null,
+        "title": "처음 만난 친구",
+        "context": "학교에서 처음 만난 친구에게 인사하고, 이름을 소개한 뒤 작별 인사를 해요.",
+        "kind": "추가 연습 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-2",
+    "year": 1,
+    "no": 2,
+    "title": "소개하기 1",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "어디에서 왔어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "미국에서 왔어요. 리사 씨는 어디에서 왔어요?"
+        },
+        {
+          "speaker": "가",
+          "text": "저는 일본에서 왔어요."
+        }
+      ],
+      [
+        {
+          "speaker": "칼리드",
+          "text": "리사 씨는 어디에 살아요?"
+        },
+        {
+          "speaker": "리사",
+          "text": "신촌에 살아요. 칼리드 씨는 어디에 살아요?"
+        },
+        {
+          "speaker": "칼리드",
+          "text": "저는 이태원에 살아요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어디에 살아요?"
+        },
+        {
+          "speaker": "나",
+          "text": "서울역 근처에 살아요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "집이 어디예요?"
+        },
+        {
+          "speaker": "나",
+          "text": "서울역 근처예요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어디에 살아요?"
+        },
+        {
+          "speaker": "나",
+          "text": "기숙사에 살아요"
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어디에서 왔어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "호주에서 왔어요",
+          "alternative": "오스트레일리아에서 왔어요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어디에서 왔어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "태국에서 왔어요",
+          "alternative": "타일랜드에서 왔어요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "출신 묻기",
+        "context": "두 사람이 서로 어느 나라에서 왔는지 물어요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "사는 곳 묻기",
+        "context": "칼리드와 리사가 서로 사는 동네를 물어요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "역 근처에 살아요",
+        "context": "사는 곳을 물어봐요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "집 위치 묻기",
+        "context": "집이 어디에 있는지 물어봐요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 3,
+        "part": 3,
+        "title": "기숙사에 살아요",
+        "context": "학생이 사는 곳을 소개해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": 1,
+        "title": "호주에서 왔어요",
+        "context": "출신 국가를 묻고 답해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": 2,
+        "title": "태국에서 왔어요",
+        "context": "출신 국가를 묻고 답해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-3",
+    "year": 1,
+    "no": 3,
+    "title": "소개하기 2",
+    "dialogs": [
+      [
+        {
+          "speaker": "친구",
+          "text": "이 사람은 제 친구예요. 프랑스에서 왔어요."
+        },
+        {
+          "speaker": "다니엘",
+          "text": "안녕하세요. 저는 다니엘이에요."
+        },
+        {
+          "speaker": "박지훈",
+          "text": "저는 박지훈이에요. 만나서 반갑습니다."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "이 사람은 누구예요?"
+        },
+        {
+          "speaker": "나",
+          "text": "형이에요."
+        },
+        {
+          "speaker": "가",
+          "text": "형은 어디에 있어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "뉴욕에 있어요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "우리 선생님이세요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "여기가 우리 집이에요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "이 분은 우리 선생님이세요."
+        },
+        {
+          "speaker": "나",
+          "text": "안녕하세요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "이 분은 누구세요?"
+        },
+        {
+          "speaker": "나",
+          "text": "우리 어머니세요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "친구 소개",
+        "context": "한 사람이 친구를 소개하고 두 사람이 서로 인사해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "가족 소개",
+        "context": "사진을 보며 형을 소개하고 어디에 있는지 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "선생님 소개",
+        "context": "선생님을 다른 사람에게 소개할 때 쓰는 표현이에요.",
+        "kind": "표현"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "집 소개",
+        "context": "자신이 사는 집을 소개할 때 쓰는 표현이에요.",
+        "kind": "표현"
+      },
+      {
+        "source": 4,
+        "part": 1,
+        "title": "선생님께 인사",
+        "context": "친구가 소개한 선생님께 인사해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": 2,
+        "title": "어머니 소개",
+        "context": "사진 속 사람을 소개해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-4",
+    "year": 1,
+    "no": 4,
+    "title": "묻고 답하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "취미가 뭐예요?"
+        },
+        {
+          "speaker": "나",
+          "text": "운동이에요."
+        },
+        {
+          "speaker": "가",
+          "text": "무슨 운동을 좋아해요?"
+        },
+        {
+          "speaker": "나",
+          "text": "저는 태권도를 좋아해요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "주말에 뭐 했어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "한강 공원에 갔어요. 칸 씨는 주말에 뭐 했어요?"
+        },
+        {
+          "speaker": "가",
+          "text": "저는 등산을 했어요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "게임을 좋아해요."
+        },
+        {
+          "speaker": "나",
+          "text": "저는 영화 보는 걸 좋아해요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "무슨 운동 좋아해요?"
+        },
+        {
+          "speaker": "나",
+          "text": "다 좋아해요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "태권도 좋아해요?"
+        },
+        {
+          "speaker": "나",
+          "text": "별로 안 좋아해요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "좋아하는 운동",
+        "context": "친구와 취미와 좋아하는 운동을 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "주말에 한 일",
+        "context": "두 사람이 지난 주말에 한 일을 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": null,
+        "title": "서로 다른 취미",
+        "context": "두 사람이 각자 좋아하는 활동을 말해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 4,
+        "part": 1,
+        "title": "좋아하는 운동 묻기",
+        "context": "운동을 좋아하는지 물어요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": 2,
+        "title": "태권도에 대한 취향",
+        "context": "태권도를 좋아하는지 묻고 답해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-5",
+    "year": 1,
+    "no": 5,
+    "title": "약속하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "오늘 시간 있어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "네, 있어요. 왜요?"
+        },
+        {
+          "speaker": "가",
+          "text": "화장품을 사고 싶어요."
+        },
+        {
+          "speaker": "나",
+          "text": "그래요? 그럼 명동에 같이 갈까요?"
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "몇 시에 만날까요?"
+        },
+        {
+          "speaker": "나",
+          "text": "세 시에 만나요."
+        },
+        {
+          "speaker": "가",
+          "text": "어디에서 만날까요?"
+        },
+        {
+          "speaker": "나",
+          "text": "학교 앞에서 만나요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "인사동에 갈까요?"
+        },
+        {
+          "speaker": "나",
+          "text": "미안해요. 오늘은 시간이 없어요. 다음에 같이 가요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "함께 쇼핑하기",
+        "context": "친구와 시간이 되는지 확인하고 쇼핑을 제안해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "시간과 장소 정하기",
+        "context": "약속 시간과 만날 장소를 정해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": null,
+        "title": "다음에 만나기",
+        "context": "시간이 없어서 다른 날 만나자고 해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "1-6",
+    "year": 1,
+    "no": 6,
+    "title": "주문하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "뭐 먹고 싶어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "저는 한국 음식을 먹고 싶어요."
+        },
+        {
+          "speaker": "가",
+          "text": "그럼 비빔밥 어때요?"
+        },
+        {
+          "speaker": "나",
+          "text": "좋아요."
+        }
+      ],
+      [
+        {
+          "speaker": "점원",
+          "text": "주문하시겠습니까?"
+        },
+        {
+          "speaker": "손님",
+          "text": "불고기버거 한 개하고 치킨버거 한 개 주세요."
+        },
+        {
+          "speaker": "점원",
+          "text": "음료도 주문하시겠습니까?"
+        },
+        {
+          "speaker": "손님",
+          "text": "네, 콜라 두 잔 주세요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "물 좀 주세요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "안 맵게 해 주세요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "반찬 좀 더 주세요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "포장해 주세요."
+        }
+      ],
+      [
+        {
+          "speaker": "말하는 사람",
+          "text": "계산해 주세요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "메뉴 고르기",
+        "context": "친구와 함께 먹을 음식을 정해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "음식과 음료 주문",
+        "context": "점원에게 음식과 음료를 주문해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "물 부탁하기",
+        "context": "식당에서 물을 요청해요.",
+        "kind": "표현"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "맵기 조절",
+        "context": "음식을 맵지 않게 해 달라고 부탁해요.",
+        "kind": "표현"
+      },
+      {
+        "source": 3,
+        "part": 3,
+        "title": "반찬 더 받기",
+        "context": "반찬을 더 달라고 요청해요.",
+        "kind": "표현"
+      },
+      {
+        "source": 3,
+        "part": 4,
+        "title": "포장 부탁하기",
+        "context": "음식을 포장해 달라고 요청해요.",
+        "kind": "표현"
+      },
+      {
+        "source": 3,
+        "part": 5,
+        "title": "계산 부탁하기",
+        "context": "식사를 마친 뒤 계산을 요청해요.",
+        "kind": "표현"
+      }
+    ]
+  },
+  {
+    "id": "1-7",
+    "year": 1,
+    "no": 7,
+    "title": "계획하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "연휴에 특별한 계획 있어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "네. 친구하고 여행을 갈 거예요."
+        },
+        {
+          "speaker": "가",
+          "text": "어디에 갈 거예요?"
+        },
+        {
+          "speaker": "나",
+          "text": "제주도에 갈 거예요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "제주도에서 뭘 할 거예요?"
+        },
+        {
+          "speaker": "나",
+          "text": "수영을 하고 말도 탈 거예요."
+        },
+        {
+          "speaker": "가",
+          "text": "한라산에는 안 가요?"
+        },
+        {
+          "speaker": "나",
+          "text": "네. 저는 등산을 별로 안 좋아해요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "주말에 특별한 계획 있어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "아직 잘 모르겠어요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "이 사람이 나오코 씨예요."
+        },
+        {
+          "speaker": "나",
+          "text": "아, 안녕하세요?"
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "제주도에 갈 거예요."
+        },
+        {
+          "speaker": "나",
+          "text": "와! 좋겠다."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "뭐 먹을까요?"
+        },
+        {
+          "speaker": "나",
+          "text": "음……. 냉면 어때요?"
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "연휴 계획",
+        "context": "친구와 연휴에 갈 여행지를 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "제주도에서 할 일",
+        "context": "제주도 여행에서 할 활동을 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": null,
+        "title": "아직 정하지 않은 계획",
+        "context": "주말 계획이 아직 없는 친구와 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 4,
+        "part": 1,
+        "title": "소개에 응답하기",
+        "context": "새로 소개받은 사람에게 인사해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": 2,
+        "title": "여행 계획에 반응하기",
+        "context": "친구의 여행 계획에 즐겁게 반응해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 4,
+        "part": 3,
+        "title": "음식 제안하기",
+        "context": "무엇을 먹을지 함께 결정해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-8",
+    "year": 1,
+    "no": 8,
+    "title": "이유 말하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "어디가 아파요?"
+        },
+        {
+          "speaker": "나",
+          "text": "목이 아파요."
+        },
+        {
+          "speaker": "가",
+          "text": "언제부터 아팠어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "어젯밤부터요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어제 학교에 왜 안 왔어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "배탈이 나서 못 왔어요."
+        },
+        {
+          "speaker": "가",
+          "text": "지금은 괜찮아요?"
+        },
+        {
+          "speaker": "나",
+          "text": "네, 괜찮아요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "지금은 어때요?"
+        },
+        {
+          "speaker": "나",
+          "text": "괜찮아요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "지금은 어때요?"
+        },
+        {
+          "speaker": "나",
+          "text": "그냥 그래요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "아픈 증상 말하기",
+        "context": "어디가 언제부터 아픈지 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "결석 이유 설명",
+        "context": "친구에게 결석한 이유와 현재 상태를 말해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "괜찮을 때",
+        "context": "현재 상태가 괜찮다고 말해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "그저 그럴 때",
+        "context": "현재 상태가 특별히 좋지 않다고 말해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-9",
+    "year": 1,
+    "no": 9,
+    "title": "쇼핑하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "손님",
+          "text": "이 등산화 270 있어요?"
+        },
+        {
+          "speaker": "점원",
+          "text": "네, 있어요. 잠깐만요… 여기 있어요."
+        },
+        {
+          "speaker": "손님",
+          "text": "한번 신어 봐도 돼요?"
+        },
+        {
+          "speaker": "점원",
+          "text": "네."
+        }
+      ],
+      [
+        {
+          "speaker": "점원",
+          "text": "어떠세요?"
+        },
+        {
+          "speaker": "손님",
+          "text": "좀 작아요. 더 큰 거 있어요?"
+        },
+        {
+          "speaker": "점원",
+          "text": "여기 있어요. 이걸로 신어 보세요."
+        },
+        {
+          "speaker": "손님",
+          "text": "잘 맞네요. 이걸로 주세요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어떠세요?"
+        },
+        {
+          "speaker": "나",
+          "text": "다음에 다시 올게요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "어떠세요?"
+        },
+        {
+          "speaker": "나",
+          "text": "좀 더 보고 올게요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "등산화 찾기",
+        "context": "가게에서 원하는 크기의 신발을 찾고 신어 봐요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "신발 크기 고르기",
+        "context": "더 큰 신발을 신어 보고 구매를 결정해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "나중에 방문하기",
+        "context": "구매를 바로 결정하지 않고 다음에 오겠다고 말해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "더 둘러보기",
+        "context": "다른 상품도 보고 오겠다고 말해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "1-10",
+    "year": 1,
+    "no": 10,
+    "title": "부탁하기",
+    "dialogs": [
+      [
+        {
+          "speaker": "가",
+          "text": "저기요, 실례지만 사진 좀 찍어 주세요."
+        },
+        {
+          "speaker": "나",
+          "text": "네. 여기 보세요. 찍을게요."
+        },
+        {
+          "speaker": "가",
+          "text": "고맙습니다."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "유진 씨, 이번 주말에 시간 있어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "네. 왜요?"
+        },
+        {
+          "speaker": "가",
+          "text": "다음 주에 말하기 시험이 있어요. 말하기 연습 좀 도와줄 수 있어요?"
+        },
+        {
+          "speaker": "나",
+          "text": "그럼요. 몇 시에 만날까요?"
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "저, 저 좀 도와주세요."
+        },
+        {
+          "speaker": "나",
+          "text": "그래요."
+        }
+      ],
+      [
+        {
+          "speaker": "가",
+          "text": "저기, 저 좀 도와주세요."
+        },
+        {
+          "speaker": "나",
+          "text": "그래요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "사진 부탁하기",
+        "context": "다른 사람에게 사진을 찍어 달라고 부탁해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "시험 연습 부탁하기",
+        "context": "친구에게 말하기 시험 준비를 도와 달라고 부탁해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 3,
+        "part": 1,
+        "title": "망설이며 도움 요청",
+        "context": "말을 시작하기 어려울 때 도움을 요청해요.",
+        "kind": "짧은 대화"
+      },
+      {
+        "source": 3,
+        "part": 2,
+        "title": "주의를 끌어 부탁하기",
+        "context": "상대방에게 말을 걸어 도움을 요청해요.",
+        "kind": "짧은 대화"
+      }
+    ]
+  },
+  {
+    "id": "2-1",
+    "year": 2,
+    "no": 1,
+    "title": "만남",
+    "dialogs": [
+      [
+        {
+          "speaker": "장 위",
+          "text": "나타폰 씨는 왜 한국어를 배워요?"
+        },
+        {
+          "speaker": "나타폰",
+          "text": "한국 대학교에 입학하고 싶어서요."
+        },
+        {
+          "speaker": "장 위",
+          "text": "아, 그래요? 한국어를 배운 지 얼마나 됐어요?"
+        },
+        {
+          "speaker": "나타폰",
+          "text": "8개월 됐어요."
+        },
+        {
+          "speaker": "장 위",
+          "text": "그럼 한국어를 잘하겠네요."
+        },
+        {
+          "speaker": "나타폰",
+          "text": "아니에요. 그렇게 잘하진 못해요."
+        }
+      ],
+      [
+        {
+          "speaker": "리사",
+          "text": "유진 씨는 어떤 사람을 만나고 싶어요?"
+        },
+        {
+          "speaker": "정유진",
+          "text": "음... 저는 조용한 사람보다는 활발한 사람을 만났으면 좋겠어요. 리사 씨는요?"
+        },
+        {
+          "speaker": "리사",
+          "text": "제가 여행을 좋아하니까 취미가 여행인 사람이면 좋겠어요."
+        },
+        {
+          "speaker": "정유진",
+          "text": "아, 제가 아는 사람 중에 여행을 정말 좋아하는 사람이 있는데 한번 만나 볼래요?"
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "한국어를 배우는 이유",
+        "context": "두 사람이 학습 동기와 학습 기간을 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "만나고 싶은 사람",
+        "context": "서로 어떤 사람을 만나고 싶은지 이야기해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-2",
+    "year": 2,
+    "no": 2,
+    "title": "취미",
+    "dialogs": [
+      [
+        {
+          "speaker": "리사",
+          "text": "빌리, 이따가 노래방 갈래?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "노래방? 난 노래 부르는 거 별로 안 좋아하는데... 노래를 진짜 못하거든. 넌 노래 부르는 거 좋아해?"
+        },
+        {
+          "speaker": "리사",
+          "text": "응, 나 좋아해. 노래를 부르면 스트레스가 풀리거든. 그래서 가끔 친구들이랑 노래방에 가."
+        }
+      ],
+      [
+        {
+          "speaker": "리사",
+          "text": "요즘도 컴퓨터 게임 자주 해?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "응. 하루에 두세 시간씩 해."
+        },
+        {
+          "speaker": "리사",
+          "text": "게임을 그렇게 오래 하면 피곤하지 않아?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "아니. 하나도 안 피곤해. 얼마나 재미있는데. 그리고 스트레스 푸는 데도 좋아. 너도 한번 해 봐."
+        },
+        {
+          "speaker": "리사",
+          "text": "그래? 한번 생각해 볼게."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "노래방 제안",
+        "context": "친구와 노래방에 대한 취향, 스트레스 해소 방법을 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "게임과 스트레스",
+        "context": "게임을 하는 시간과 취미의 장점을 이야기해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-3",
+    "year": 2,
+    "no": 3,
+    "title": "날씨와 계절",
+    "dialogs": [
+      [
+        {
+          "speaker": "리사",
+          "text": "어, 빗소리가 들리네."
+        },
+        {
+          "speaker": "빌리",
+          "text": "그러네. 밖에 비 오나 봐."
+        },
+        {
+          "speaker": "리사",
+          "text": "오늘 오후에 친구들이랑 자전거 타러 가기로 했잖아. 어떡하지?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "그럼 그냥 영화 보러 가는 게 어때?"
+        },
+        {
+          "speaker": "리사",
+          "text": "그래. 그게 좋겠다."
+        },
+        {
+          "speaker": "빌리",
+          "text": "내가 요즘 인기 있는 영화를 알아볼게."
+        },
+        {
+          "speaker": "리사",
+          "text": "그럼 난 친구들한테 연락할게."
+        }
+      ],
+      [
+        {
+          "speaker": "나타폰",
+          "text": "빌리 씨는 어느 계절을 좋아해요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "저는 가을을 좋아해요. 가을에는 단풍이 아름다우니까요. 나타폰 씨는요?"
+        },
+        {
+          "speaker": "나타폰",
+          "text": "저도 전에는 가을을 좋아했는데 한국에 온 후부터 겨울을 좋아하게 됐어요."
+        },
+        {
+          "speaker": "빌리",
+          "text": "겨울은 좀 춥지 않아요?"
+        },
+        {
+          "speaker": "나타폰",
+          "text": "춥긴 하지만 눈이 내려서 좋아요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "비 오는 날의 계획",
+        "context": "비 때문에 야외 활동 대신 다른 계획을 세워요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "좋아하는 계절",
+        "context": "서로 좋아하는 계절과 이유를 이야기해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-4",
+    "year": 2,
+    "no": 4,
+    "title": "모임",
+    "dialogs": [
+      [
+        {
+          "speaker": "왕멍",
+          "text": "토요일에 학교 앞 한식 뷔페에서 친구들하고 같이 저녁을 먹기로 했어요. 시간 되면 올가 씨도 오세요."
+        },
+        {
+          "speaker": "올가",
+          "text": "어! 전 토요일 저녁에 약속이 있는데 몇 시에 모여요?"
+        },
+        {
+          "speaker": "왕멍",
+          "text": "6시에 모여요. 늦어도 괜찮으니까 꼭 오세요."
+        },
+        {
+          "speaker": "올가",
+          "text": "네, 알겠어요. 연락할게요."
+        }
+      ],
+      [
+        {
+          "speaker": "정유진",
+          "text": "리사 씨, 무슨 고민 있어요?"
+        },
+        {
+          "speaker": "리사",
+          "text": "네. 친구 집에 초대를 받았는데 뭘 사 가야 할지 모르겠어요."
+        },
+        {
+          "speaker": "정유진",
+          "text": "보통 꽃이나 과일 선물을 많이 하는 것 같아요."
+        },
+        {
+          "speaker": "리사",
+          "text": "그래요? 그럼 친구가 과일을 좋아하니까 과일을 사 가야겠네요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "저녁 모임 초대",
+        "context": "친구에게 모임을 제안하고 시간을 확인해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "선물 고르기",
+        "context": "친구 집에 가져갈 선물을 상담해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-5",
+    "year": 2,
+    "no": 5,
+    "title": "쇼핑",
+    "dialogs": [
+      [
+        {
+          "speaker": "제시카",
+          "text": "노트북을 사려고 하는데 어디에서 사는 게 좋을까요?"
+        },
+        {
+          "speaker": "칸",
+          "text": "글쎄요. 요즘은 인터넷에서 많이 사는 것 같아요."
+        },
+        {
+          "speaker": "제시카",
+          "text": "그런데 제가 컴퓨터에 대해 잘 몰라서 인터넷을 봐도 뭐가 뭔지 잘 모르겠어요."
+        },
+        {
+          "speaker": "칸",
+          "text": "그러면 전문 상가에 한번 가 보는 게 어때요? 컴퓨터를 직접 볼 수도 있고 설명을 들을 수도 있어서 좋을 거예요."
+        }
+      ],
+      [
+        {
+          "speaker": "빌리",
+          "text": "이 시계를 선물 받았는데 똑같은 게 집에 있어요. 다른 제품으로 교환할 수 있나요?"
+        },
+        {
+          "speaker": "점원",
+          "text": "보증서는 가지고 오셨어요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "네. 여기 있어요."
+        },
+        {
+          "speaker": "점원",
+          "text": "아직 보증 기간이 남았으니까 교환해 드릴게요. 어떤 걸로 바꾸시겠어요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "이 디자인 말고 또 어떤 게 있어요?"
+        },
+        {
+          "speaker": "점원",
+          "text": "이쪽에 있는 제품들을 보시겠어요? 이거 어떠세요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "네. 좋네요. 이걸로 바꿀게요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "노트북 구매 상담",
+        "context": "친구에게 노트북을 살 장소를 추천받아요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "선물 교환하기",
+        "context": "매장에서 선물 받은 물건을 다른 제품으로 바꿔요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-6",
+    "year": 2,
+    "no": 6,
+    "title": "여행",
+    "dialogs": [
+      [
+        {
+          "speaker": "리사",
+          "text": "서울 근교로 여행 가고 싶은데요. 좋은 데 있으면 추천 좀 해 주세요."
+        },
+        {
+          "speaker": "정유진",
+          "text": "음... 남이섬 어때요?"
+        },
+        {
+          "speaker": "리사",
+          "text": "남이섬이요? 아, 저도 들어 본 것 같아요."
+        },
+        {
+          "speaker": "정유진",
+          "text": "네. 남이섬은 드라마 촬영지로도 유명하고 다양한 레저스포츠도 즐길 수 있어서 정말 가 볼 만한 것 같아요. 꼭 한번 가 보세요."
+        }
+      ],
+      [
+        {
+          "speaker": "칸",
+          "text": "다음 달에 제주도에 가려고 하는데 거기서 뭘 하면 좋을까요?"
+        },
+        {
+          "speaker": "제시카",
+          "text": "혹시 승마 좋아하세요? 그러면 말을 한번 타 보세요. 제주도에 갔을 때 말을 타 봤는데 정말 재미있더라고요."
+        },
+        {
+          "speaker": "칸",
+          "text": "어디에서 탔어요?"
+        },
+        {
+          "speaker": "제시카",
+          "text": "저는 협재에서 탔는데 바다를 보면서 말을 타니까 기분이 더 좋더라고요."
+        },
+        {
+          "speaker": "칸",
+          "text": "그래요? 그럼 저도 말을 한번 타 봐야겠네요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "여행지 추천",
+        "context": "서울 근교의 여행지를 추천받아요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "제주도 여행 경험",
+        "context": "제주도에서 할 활동을 추천받고 경험을 들어요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-7",
+    "year": 2,
+    "no": 7,
+    "title": "대중문화",
+    "dialogs": [
+      [
+        {
+          "speaker": "빌리",
+          "text": "지훈 씨, 혹시 '케이팝 페스티벌' 들어 본 적 있어요?"
+        },
+        {
+          "speaker": "지훈",
+          "text": "아, 그거요? 매년 상암 월드컵 경기장에서 하는 콘서트 말이죠? 작년에 한 번 가 본 적 있는데 왜요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "리사하고 가려고 하는데 그 콘서트 어때요?"
+        },
+        {
+          "speaker": "지훈",
+          "text": "유명한 가수도 많이 나오고 무대도 정말 화려해서 올해도 또 가고 싶어요."
+        }
+      ],
+      [
+        {
+          "speaker": "지훈",
+          "text": "리사 씨랑 콘서트 잘 다녀왔어요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "네. 잘 갔다 왔어요."
+        },
+        {
+          "speaker": "지훈",
+          "text": "콘서트는 어땠어요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "콘서트장에 사람들이 정말 많더라고요."
+        },
+        {
+          "speaker": "지훈",
+          "text": "무대가 정말 멋있죠?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "글쎄요. 기대를 너무 많이 해서 그런지 조금 실망했어요. 그리고 무대가 너무 멀리 있어서 가수들이 잘 안 보이더라고요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "공연 추천",
+        "context": "친구에게 콘서트에 대해 물어봐요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "공연 후기",
+        "context": "공연을 본 뒤 좋았던 점과 아쉬웠던 점을 이야기해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-8",
+    "year": 2,
+    "no": 8,
+    "title": "소식",
+    "dialogs": [
+      [
+        {
+          "speaker": "다니엘",
+          "text": "소식 들었어요? 진양 씨가 다음 주에 고향에 돌아간대요."
+        },
+        {
+          "speaker": "리사",
+          "text": "그래요? 다음 주에요? 그런데 갑자기 왜요?"
+        },
+        {
+          "speaker": "다니엘",
+          "text": "상하이에 있는 한국 대사관에 취직했대요."
+        },
+        {
+          "speaker": "리사",
+          "text": "아, 전부터 한국과 관련된 일을 하고 싶어 했는데 정말 잘됐네요."
+        },
+        {
+          "speaker": "다니엘",
+          "text": "그렇죠? 그래서 고향에 가기 전에 밥 한번 먹재요."
+        },
+        {
+          "speaker": "리사",
+          "text": "좋아요."
+        }
+      ],
+      [
+        {
+          "speaker": "칸",
+          "text": "준우 씨가 결혼한다면서요?"
+        },
+        {
+          "speaker": "제시카",
+          "text": "네. 유학할 때 만난 친구하고 한대요."
+        },
+        {
+          "speaker": "칸",
+          "text": "그렇구나. 결혼식은 언제 해요?"
+        },
+        {
+          "speaker": "제시카",
+          "text": "다음 달에 한대요. 곧 청첩장을 준다고 들었어요."
+        },
+        {
+          "speaker": "칸",
+          "text": "제시카 씨는 결혼식에 갈 거죠?"
+        },
+        {
+          "speaker": "제시카",
+          "text": "네. 입사 동기이기도 하고 제가 축가도 부르기로 했거든요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "취직 소식",
+        "context": "친구의 취직과 귀국 소식을 나눠요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "결혼 소식",
+        "context": "결혼식과 참석 계획을 이야기해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-9",
+    "year": 2,
+    "no": 9,
+    "title": "유행",
+    "dialogs": [
+      [
+        {
+          "speaker": "리사",
+          "text": "요즘 방송 댄스를 배우러 다니는 사람들이 많은 것 같아."
+        },
+        {
+          "speaker": "빌리",
+          "text": "그렇지? 방송 댄스 배우는 게 유행인가 봐."
+        },
+        {
+          "speaker": "리사",
+          "text": "응. 그래서 나도 이번 기회에 춤을 한번 배워 볼까 해. 그런데 학교 근처에는 댄스 학원이 없는 것 같아."
+        },
+        {
+          "speaker": "빌리",
+          "text": "그래? 그럼 내가 잘 아는 댄스 학원이 있는데 소개해 줄까?"
+        },
+        {
+          "speaker": "리사",
+          "text": "안 그래도 어디서 배울지 고민하고 있었는데. 고마워."
+        }
+      ],
+      [
+        {
+          "speaker": "지훈",
+          "text": "헤어스타일을 바꾸고 싶은데 어떤 게 좋을까요?"
+        },
+        {
+          "speaker": "빌리",
+          "text": "요즘 파마머리가 유행인데 지훈 씨도 한번 해 보는 게 어때요?"
+        },
+        {
+          "speaker": "지훈",
+          "text": "파마머리요? 음... 저한테 어울릴까요? 저는 유행보다 저한테 잘 어울리는 게 더 좋을 것 같은데요..."
+        },
+        {
+          "speaker": "빌리",
+          "text": "네. 그 말도 맞긴 하지만 가끔 스타일을 바꿔 보는 것도 좋다고 생각해요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "방송 댄스 유행",
+        "context": "유행하는 취미와 학원에 대해 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "머리 모양 바꾸기",
+        "context": "유행하는 머리 모양과 자신의 취향을 비교해요.",
+        "kind": "대화"
+      }
+    ]
+  },
+  {
+    "id": "2-10",
+    "year": 2,
+    "no": 10,
+    "title": "고민과 상담",
+    "dialogs": [
+      [
+        {
+          "speaker": "왕멍",
+          "text": "리사야, 나 고민 있어. 한국어를 잘하고 싶은데 아무리 연습해도 실력이 늘지 않아."
+        },
+        {
+          "speaker": "리사",
+          "text": "나도 그래. 그래서 요즘 한국 친구들이랑 자주 만나서 이야기하려고 노력하고 있어."
+        },
+        {
+          "speaker": "왕멍",
+          "text": "한국인 친구? 어떻게 하면 사귈 수 있는데?"
+        },
+        {
+          "speaker": "리사",
+          "text": "나도 고민하다가 지난 학기부터 동아리 활동을 시작했어. 거기에서 한국인 친구를 많이 사귀었는데 너도 우리 동아리에 들어올래?"
+        },
+        {
+          "speaker": "왕멍",
+          "text": "그럴까?"
+        }
+      ],
+      [
+        {
+          "speaker": "대학생",
+          "text": "우리 동아리에는 어떻게 오게 됐어요?"
+        },
+        {
+          "speaker": "왕멍",
+          "text": "동아리 활동도 해 보고 싶고 한국인 친구도 사귀고 싶어서요. 그런데 제가 춤을 잘 못 춰서 걱정이에요."
+        },
+        {
+          "speaker": "대학생",
+          "text": "동아리에서 기초부터 가르쳐 주니까 걱정하지 마세요. 하지만 춤을 잘 배우려면 연습에 빠지지 말고 꼭 나와야 돼요."
+        },
+        {
+          "speaker": "왕멍",
+          "text": "네. 안 빠지고 열심히 할게요."
+        },
+        {
+          "speaker": "대학생",
+          "text": "그리고 저희가 매주 수요일 저녁 때 연습하고 있거든요. 혹시 연습에 나오지 못할 경우에는 2주 전에 미리 이야기해 주세요. 일정을 바꿔야 되니까요."
+        },
+        {
+          "speaker": "왕멍",
+          "text": "네. 알겠습니다."
+        },
+        {
+          "speaker": "대학생",
+          "text": "여기 가입 신청서를 작성해 주세요."
+        }
+      ]
+    ],
+    "dialogMeta": [
+      {
+        "source": 1,
+        "part": null,
+        "title": "한국어 실력 고민",
+        "context": "친구와 말하기 실력을 키우는 방법을 이야기해요.",
+        "kind": "대화"
+      },
+      {
+        "source": 2,
+        "part": null,
+        "title": "동아리 가입 상담",
+        "context": "동아리에 들어가려는 학생이 활동과 연습에 대해 상담해요.",
+        "kind": "대화"
+      }
+    ]
+  }
+];
+
+</script><script>
+/* Original practice activities linked to the supplied dialogues. */
+window.PRACTICE = {
+"1-1":{icon:"👋",goal:"인사하고 이름을 말해요.",words:["안녕하세요｜만났을 때 하는 인사","이름｜사람을 부르는 말","고마워요｜도움을 받았을 때 하는 말","죄송해요｜미안할 때 하는 말"],grammar:["-이에요 / -예요｜학생이에요. 유나예요.","-입니다｜저는 대학생입니다."],questions:["이름이 뭐예요?","처음 만난 친구에게 어떻게 인사해요?","친구가 도와주면 뭐라고 말해요?"],examples:["안녕하세요. 저는 유나예요.","안녕하세요. 만나서 반가워요.","고마워요!"],wrong:"저는 학생예요.",right:"저는 학생이에요.",why:"받침이 있는 명사 뒤에는 ‘이에요’를 써요.",scene:"학교에서 새 친구를 만났어요. 인사하고 자기소개를 해 보세요.",mission:"수업에서 새 친구 한 명에게 한국어로 인사하기"},
+"1-2":{icon:"🏡",goal:"출신과 사는 곳을 소개해요.",words:["어디｜장소를 물을 때","근처｜가까운 곳","기숙사｜학생이 함께 사는 곳","살다｜어떤 곳에서 지내다"],grammar:["-에서 왔어요｜베트남에서 왔어요.","-에 살아요｜하노이에 살아요."],questions:["어디에서 왔어요?","어디에 살아요?","집 근처에 뭐가 있어요?"],examples:["저는 베트남에서 왔어요.","저는 학교 근처에 살아요.","집 근처에 카페가 있어요."],wrong:"저는 하노이을 살아요.",right:"저는 하노이에 살아요.",why:"사는 장소를 말할 때는 장소 뒤에 ‘에’를 쓸 수 있어요.",scene:"교환 학생이 당신의 고향과 집을 궁금해해요.",mission:"친구에게 어디에서 왔는지 한국어로 물어보기"},
+"1-3":{icon:"👥",goal:"친구와 가족을 소개해요.",words:["친구｜가까이 지내는 사람","형｜남자가 부르는 손위 남자 형제","가족｜함께 사는 가까운 사람","선생님｜가르치는 분"],grammar:["이 사람은 …이에요｜이 사람은 제 친구예요.","-이세요 / -세요｜이분은 선생님이세요."],questions:["이 사람은 누구예요?","가족은 어디에 있어요?","친구를 어떻게 소개해요?"],examples:["이 사람은 제 친구예요.","가족은 베트남에 있어요.","이 사람은 제 친구 수진이에요."],wrong:"이분은 선생님예요.",right:"이분은 선생님이세요.",why:"선생님처럼 높여 말하는 분에게 ‘이세요’를 쓸 수 있어요.",scene:"친구가 함께 온 사람을 궁금해해요. 가족이나 친구를 소개하세요.",mission:"친구 한 명을 한국어로 소개하기"},
+"1-4":{icon:"🎨",goal:"취미와 주말 활동을 말해요.",words:["취미｜즐겁게 하는 일","운동｜몸을 움직이는 활동","등산｜산에 오르는 일","주말｜토요일과 일요일"],grammar:["-을/를 좋아해요｜수영을 좋아해요.","-았어요/었어요｜영화를 봤어요."],questions:["취미가 뭐예요?","무슨 운동을 좋아해요?","주말에 뭐 했어요?"],examples:["제 취미는 그림 그리기예요.","저는 배드민턴을 좋아해요.","주말에 친구하고 영화를 봤어요."],wrong:"저는 음악를 좋아해요.",right:"저는 음악을 좋아해요.",why:"받침이 있는 명사 뒤에는 ‘을’을 써요. ‘음악은 좋아해요’도 다른 것과 대조할 때 쓸 수 있어요.",scene:"친구와 쉬는 시간에 취미에 대해 이야기해요.",mission:"친구에게 취미를 묻고 내 취미를 설명하기"},
+"1-5":{icon:"📅",goal:"시간과 장소를 정해 약속해요.",words:["약속｜만나기로 정한 일","시간｜때, 시각","학교 앞｜학교의 앞쪽","같이｜함께"],grammar:["-을까요/ㄹ까요?｜같이 갈까요?","-고 싶어요｜쇼핑하고 싶어요."],questions:["오늘 시간 있어요?","몇 시에 만날까요?","어디에서 만날까요?"],examples:["네, 오후에 시간 있어요.","네 시에 만나요.","학교 앞에서 만나요."],wrong:"학교 앞에 만나요.",right:"학교 앞에서 만나요.",why:"만나는 행동이 일어나는 장소에는 ‘에서’를 써요.",scene:"친구와 이번 주에 만날 시간과 장소를 정해요.",mission:"친구와 한국어로 만날 시간 정하기"},
+"1-6":{icon:"🍚",goal:"음식과 음료를 주문해요.",words:["주문｜먹을 것을 부탁하는 일","음료｜마시는 것","반찬｜밥과 같이 먹는 음식","포장｜가져갈 수 있게 싸는 것"],grammar:["-고 싶어요｜김밥을 먹고 싶어요.","-아/어 주세요｜맵지 않게 해 주세요."],questions:["뭐 먹고 싶어요?","어떤 음료를 주문할 거예요?","음식이 매우면 어떻게 부탁해요?"],examples:["저는 비빔밥을 먹고 싶어요.","물 한 잔 주세요.","안 맵게 해 주세요."],wrong:"물 한 개 주세요.",right:"물 한 잔 주세요.",why:"컵에 담긴 물이나 음료는 보통 ‘잔’으로 세어요.",scene:"식당에서 점심과 음료를 주문하고 부탁을 해 보세요.",mission:"식당 주문 상황을 친구와 한국어로 연습하기"},
+"1-7":{icon:"🧳",goal:"앞으로의 계획을 말해요.",words:["연휴｜여러 날 이어지는 휴일","계획｜앞으로 할 일","여행｜다른 곳에 가는 일","수영｜물에서 헤엄치는 운동"],grammar:["-을/ㄹ 거예요｜여행을 갈 거예요.","-고｜수영하고 쉴 거예요."],questions:["주말에 특별한 계획 있어요?","어디에 갈 거예요?","거기에서 뭘 할 거예요?"],examples:["친구하고 여행을 갈 거예요.","바닷가에 갈 거예요.","수영을 하고 사진을 찍을 거예요."],wrong:"내일 여행을 갔어요.",right:"내일 여행을 갈 거예요.",why:"앞으로 할 일을 말할 때 미래 표현 ‘-을/ㄹ 거예요’를 쓸 수 있어요.",scene:"친구와 다음 휴일의 여행 계획을 이야기해요.",mission:"수업에서 이번 주말 계획 한 가지 말하기"},
+"1-8":{icon:"🌦️",goal:"일이 일어난 이유를 설명해요.",words:["목｜머리와 몸 사이","배탈｜배가 아픈 상태","어젯밤｜어제의 밤","괜찮다｜문제가 없다"],grammar:["-아/어서｜배가 아파서 쉬었어요.","-부터｜어제부터 아파요."],questions:["어디가 아파요?","언제부터 아팠어요?","어제 왜 학교에 안 왔어요?"],examples:["머리가 아파요.","어제 저녁부터 아팠어요.","감기에 걸려서 못 갔어요."],wrong:"배가 아파서 못 가요 어제.",right:"어제 배가 아파서 못 갔어요.",why:"어제 일어난 일은 ‘갔어요’처럼 과거 표현을 사용해요.",scene:"친구가 어제 결석한 이유와 지금 상태를 물어봐요.",mission:"수업에서 이유를 나타내는 ‘-아/어서’를 사용하기"},
+"1-9":{icon:"🛍️",goal:"물건을 보고 크기와 선택을 말해요.",words:["등산화｜산에 갈 때 신는 신발","크다｜사이즈가 높거나 넓다","맞다｜크기가 알맞다","다시｜한 번 더"],grammar:["-아/어 봐도 돼요?｜입어 봐도 돼요?","더 … 거｜더 큰 거 있어요?"],questions:["신발이 작으면 뭐라고 말해요?","옷을 입어 봐도 되는지 물어보세요.","마음에 드는 물건을 어떻게 골라요?"],examples:["좀 작아요. 더 큰 거 있어요?","이 옷을 입어 봐도 돼요?","이걸로 주세요."],wrong:"신발을 입어 봐도 돼요?",right:"신발을 신어 봐도 돼요?",why:"신발에는 ‘신다’, 옷에는 ‘입다’를 써요.",scene:"가게에서 신발 크기를 확인하고 마음에 드는 물건을 골라요.",mission:"친구와 손님·점원 역할로 구매 상황 연습하기"},
+"1-10":{icon:"🤝",goal:"정중하게 부탁하고 응답해요.",words:["부탁｜도움을 요청하는 말","실례지만｜정중하게 말을 시작하는 표현","시험｜배운 것을 확인하는 일","도와주다｜도움을 주다"],grammar:["-아/어 주세요｜기다려 주세요.","-을 수 있어요?｜도와줄 수 있어요?"],questions:["사진을 찍어 달라고 어떻게 부탁해요?","친구에게 말하기 연습을 부탁해 보세요.","친구가 부탁하면 어떻게 대답해요?"],examples:["실례지만 사진 좀 찍어 주세요.","말하기 연습을 도와줄 수 있어요?","그럼요. 같이 연습해요."],wrong:"사진을 찍기 주세요.",right:"사진을 찍어 주세요.",why:"부탁할 때는 동사에 ‘-아/어 주세요’를 붙여요.",scene:"말하기 시험 전에 친구에게 도움을 부탁해요.",mission:"친구에게 한국어로 작은 부탁 한 가지 하기"},
+"2-1":{icon:"🙋",goal:"학습 동기와 만나고 싶은 사람을 설명해요.",words:["입학｜학교에 들어가는 일","개월｜달 수를 세는 단위","활발하다｜행동이나 말이 적극적이다","조용하다｜말이나 소리가 적다"],grammar:["-아/어서요｜친구를 만나고 싶어서요.","-은/는 지 … 됐어요｜배운 지 일 년 됐어요.","-보다｜조용한 사람보다 활발한 사람이 좋아요."],questions:["왜 한국어를 배워요?","한국어를 배운 지 얼마나 됐어요?","어떤 사람을 만나고 싶고 그 이유는 뭐예요?"],examples:["한국 회사에서 일하고 싶어서 한국어를 배워요.","한국어를 배운 지 일 년이 넘었어요.","여행을 좋아하는 사람을 만나고 싶어요. 같이 새로운 곳을 경험할 수 있으니까요."],wrong:"한국어를 배운 지 일 년이에요 됐어요.",right:"한국어를 배운 지 일 년 됐어요.",why:"기간 뒤에 ‘됐어요’를 붙여 지나간 시간을 말해요.",scene:"새로 만난 친구에게 한국어를 배우는 이유와 관심사를 소개해요.",mission:"수업에서 학습 동기를 이유와 함께 설명하기"},
+"2-2":{icon:"🎵",goal:"취미와 스트레스 해소 방법을 설명해요.",words:["부르다｜노래를 하다","풀리다｜긴장이나 스트레스가 사라지다","피곤하다｜힘이 없고 쉬고 싶다","하루｜하루 동안의 시간"],grammar:["-거든요｜기분이 좋아지거든요.","-씩｜하루에 한 시간씩 연습해요.","-는 데 좋아요｜스트레스를 푸는 데 좋아요."],questions:["취미 활동을 얼마나 자주 해요?","스트레스를 어떻게 풀어요?","친구가 새로운 취미를 추천하면 어떻게 답해요?"],examples:["하루에 삼십 분씩 산책해요.","음악을 들으면 마음이 편해지거든요.","한번 해 볼게요. 재미있을 것 같아요."],wrong:"음악을 들으면 스트레스를 풀려요.",right:"음악을 들으면 스트레스가 풀려요.",why:"‘풀리다’는 상태의 변화이므로 ‘스트레스가 풀리다’가 자연스러워요.",scene:"친구가 새 취미를 추천해요. 이유를 말하고 나의 취미도 소개해요.",mission:"취미에 대한 이유를 ‘-거든요’로 표현하기"},
+"2-3":{icon:"☔",goal:"날씨에 따라 계획을 바꾸고 계절을 비교해요.",words:["빗소리｜비가 내리는 소리","단풍｜가을에 잎이 붉거나 노랗게 변하는 것","계절｜봄, 여름, 가을, 겨울","연락하다｜소식을 주고받다"],grammar:["-나 봐요｜비가 오나 봐요.","-기로 했어요｜만나기로 했어요.","-게 됐어요｜좋아하게 됐어요."],questions:["비가 와서 계획이 바뀌면 어떻게 해요?","어느 계절을 좋아하고 왜 좋아해요?","예전과 달라진 취향이 있어요?"],examples:["비가 오니까 실내에서 전시회를 보는 게 어때요?","가을을 좋아해요. 산책하기 좋으니까요.","예전에는 겨울을 싫어했지만 눈을 보고 좋아하게 됐어요."],wrong:"내일 만나게 했어요.",right:"내일 만나기로 했어요.",why:"약속하거나 결정한 계획에는 ‘-기로 했어요’를 써요.",scene:"친구들과 야외 활동을 계획했지만 갑자기 비가 와요. 새 계획을 제안해요.",mission:"날씨 때문에 달라진 계획 설명하기"},
+"2-4":{icon:"🎉",goal:"모임을 초대하고 고민을 해결해요.",words:["모임｜여러 사람이 모이는 자리","초대｜함께 오라고 부르는 일","선물｜마음을 전하려 주는 물건","늦다｜정한 시간보다 뒤에 오다"],grammar:["-기로 했어요｜저녁을 먹기로 했어요.","-아/어도 괜찮아요｜늦어도 괜찮아요.","-을/ㄹ지 모르겠어요｜뭘 사 갈지 모르겠어요."],questions:["친구를 모임에 어떻게 초대해요?","시간이 겹칠 때 어떻게 답해요?","친구 집에 선물을 추천해 보세요."],examples:["토요일 저녁에 같이 식사할래요?","약속이 있어서 조금 늦을 것 같아요.","친구가 좋아하는 과일을 가져가는 게 좋겠어요."],wrong:"무엇을 사 가야 하는지 몰라요요.",right:"무엇을 사 가야 할지 모르겠어요.",why:"결정하기 어려운 일을 말할 때 ‘-을/ㄹ지 모르겠어요’를 써요.",scene:"친구 집에 초대받았어요. 모임 시간과 가져갈 선물을 정해요.",mission:"친구와 모임 계획을 세우고 서로 제안하기"},
+"2-5":{icon:"🎁",goal:"상품을 추천하거나 교환을 요청해요.",words:["제품｜만들어서 파는 물건","교환｜다른 물건으로 바꾸는 일","보증서｜상품의 보증을 보여 주는 서류","전문 상가｜특정 상품을 주로 파는 곳"],grammar:["-으려고/려고 해요｜노트북을 사려고 해요.","-을/ㄹ 수도 있어요｜직접 볼 수도 있어요.","-으시겠어요/시겠어요?｜이걸로 바꾸시겠어요?"],questions:["노트북을 어디에서 사는 게 좋아요?","선물을 교환하려면 뭐라고 말해요?","인터넷 구매의 장점과 단점은 뭐예요?"],examples:["직접 비교할 수 있는 곳에서 사는 게 좋아요.","이 제품을 다른 디자인으로 교환하고 싶어요.","가격은 쉽게 비교할 수 있지만 직접 써 볼 수는 없어요."],wrong:"다른 제품으로 교환할 수 있어요까요?",right:"다른 제품으로 교환할 수 있을까요?",why:"가능 여부를 정중하게 물을 때 ‘있을까요?’처럼 연결해요.",scene:"선물 받은 물건을 교환해야 해요. 이유를 설명하고 가능한 선택지를 물어봐요.",mission:"상품 선택 이유를 두 가지 말하기"},
+"2-6":{icon:"🗺️",goal:"여행지를 추천하고 경험을 이야기해요.",words:["근교｜도시에서 가까운 곳","추천｜좋다고 알려 주는 일","촬영지｜영상이나 사진을 찍는 장소","승마｜말을 타는 운동"],grammar:["-을/ㄹ 만해요｜한번 가 볼 만해요.","-더라고요｜바다가 아름답더라고요.","-아/어 보세요｜자전거를 타 보세요."],questions:["친구에게 여행지 한 곳을 추천해요.","여행에서 기억에 남은 경험은 뭐예요?","비가 오면 어떤 여행 활동을 추천해요?"],examples:["닌빈은 풍경을 즐길 수 있어서 가 볼 만해요.","기차를 타고 가 봤는데 경치가 좋더라고요.","박물관을 한번 방문해 보세요."],wrong:"여행에서 재미있더라요.",right:"여행이 정말 재미있더라고요.",why:"직접 경험한 사실을 이야기할 때 ‘-더라고요’를 사용해요.",scene:"한국 친구가 베트남 여행지를 추천해 달라고 해요.",mission:"가 본 장소를 ‘-더라고요’와 함께 추천하기"},
+"2-7":{icon:"🎤",goal:"공연과 문화 경험을 평가해요.",words:["공연｜무대에서 보여 주는 활동","무대｜공연하는 자리","화려하다｜아름답고 눈에 띄다","실망하다｜기대한 것보다 못해서 아쉽다"],grammar:["-은/ㄴ 적 있어요｜공연을 본 적 있어요.","-더라고요｜사람이 많더라고요.","-어서/아서 그런지｜기대해서 그런지 아쉬웠어요."],questions:["콘서트에 가 본 적 있어요?","기억에 남은 공연을 평가해 보세요.","공연이 기대와 달랐다면 어떻게 설명해요?"],examples:["친구와 축제 공연을 본 적 있어요.","무대가 인상적이었고 관객도 많더라고요.","너무 기대해서 그런지 조금 아쉬웠어요."],wrong:"공연을 가 본 적 있어요.",right:"공연에 가 본 적 있어요.",why:"‘가다’의 목적지에는 ‘에’를 쓰는 것이 자연스러워요.",scene:"친구가 공연 후기를 물어봐요. 좋은 점과 아쉬운 점을 이야기해요.",mission:"문화 경험의 장점과 아쉬운 점을 말하기"},
+"2-8":{icon:"💌",goal:"들은 소식을 전달하고 반응해요.",words:["고향｜태어나거나 자란 곳","취직｜직장을 얻는 일","청첩장｜결혼식에 초대하는 글","동기｜같은 때 시작한 사람"],grammar:["-대요｜다음 주에 간대요.","-는다면서요?｜결혼한다면서요?","-기로 했어요｜축가를 부르기로 했어요."],questions:["최근 들은 소식을 전달해 보세요.","친구가 좋은 소식을 전하면 어떻게 반응해요?","다른 사람의 계획을 간접화법으로 말해요."],examples:["친구가 다음 달에 여행을 간대요.","정말 잘됐네요! 축하해요.","친구가 이번 학기에 동아리에 들어간다고 했어요."],wrong:"친구가 내일 간다고 대요.",right:"친구가 내일 간대요.",why:"‘간다고 해요’는 ‘간대요’로 줄여 말할 수 있어요.",scene:"친구에게 다른 친구의 새로운 소식을 전달해요.",mission:"친구의 소식을 간접화법으로 전하기"},
+"2-9":{icon:"✨",goal:"유행을 설명하고 내 취향을 비교해요.",words:["유행｜많은 사람이 따르는 경향","기회｜무언가 할 수 있는 때","학원｜배우는 기관","어울리다｜잘 맞고 보기 좋다"],grammar:["-나 봐요｜요즘 유행인가 봐요.","-을/ㄹ까 해요｜배워 볼까 해요.","-긴 하지만｜예쁘긴 하지만 불편해요."],questions:["요즘 어떤 것이 유행해요?","새로운 취미나 스타일을 시도하고 싶어요?","유행과 자신의 취향 중 무엇이 더 중요해요?"],examples:["요즘 짧은 춤 영상을 만드는 사람이 많아요.","이번 기회에 사진을 배워 볼까 해요.","유행도 좋긴 하지만 저에게 어울리는 것이 더 중요해요."],wrong:"저한테 어울리는 게 더 좋아요 것 같아요.",right:"저한테 어울리는 게 더 좋은 것 같아요.",why:"‘것 같아요’ 앞에는 관형형 ‘좋은’을 사용해요.",scene:"친구가 헤어스타일을 바꾸려고 해요. 유행과 개인 취향을 고려해 조언해요.",mission:"유행에 대한 개인 의견과 이유 말하기"},
+"2-10":{icon:"🌱",goal:"고민을 설명하고 조언을 주고받아요.",words:["고민｜마음속으로 걱정하는 일","실력｜무언가를 할 수 있는 능력","동아리｜같은 관심사를 가진 모임","일정｜정해진 활동 시간"],grammar:["-아무리 …아/어도｜아무리 연습해도 어려워요.","-으려면/려면｜잘하려면 자주 연습해야 해요.","-을/ㄹ 경우｜못 올 경우 미리 알려 주세요."],questions:["요즘 한국어 공부에서 어떤 고민이 있어요?","친구가 말하기를 어려워하면 어떻게 조언해요?","동아리에 가입하고 싶은 이유와 계획을 설명해요."],examples:["아무리 연습해도 발표할 때 긴장해서 고민이에요.","잘 말하려면 작은 대화부터 자주 연습하는 게 좋아요.","한국 친구를 사귀고 싶어서 동아리에 들어가려고 해요."],wrong:"잘 말하기 위해면 많이 연습해야 해요.",right:"잘 말하려면 많이 연습해야 해요.",why:"목표를 이루기 위한 조건에는 ‘-으려면/려면’을 써요.",scene:"친구가 한국어 말하기에 자신이 없다고 해요. 고민을 듣고 실천할 수 있는 조언을 해요.",mission:"친구에게 말하기 고민을 말하고 함께 해결 방법 정하기"}
+};
+
+const ROLE_QUESTIONS = {
+"1-1":["안녕하세요! 저는 민지예요. 이름이 뭐예요?","만나서 반가워요! 학생이에요?","도와 드릴게요. 이제 괜찮아요?"],
+"1-2":["안녕하세요. 어디에서 왔어요?","지금 어디에 살아요?","집 근처에 뭐가 있어요?"],
+"1-3":["안녕하세요. 옆에 있는 사람은 누구예요?","그 친구는 학생이에요?","가족은 어디에 있어요?"],
+"1-4":["쉬는 날에는 뭐 해요?","어떤 운동이나 음악을 좋아해요?","지난 주말에 뭐 했어요?"],
+"1-5":["이번 토요일에 시간 있어요?","몇 시에 만날까요?","어디에서 만날까요?"],
+"1-6":["어서 오세요. 뭐 드릴까요?","음료도 주문하시겠어요?","더 필요한 것 있으세요?"],
+"1-7":["다음 연휴에 뭐 할 거예요?","어디에 갈 거예요?","거기에서 뭘 할 거예요?"],
+"1-8":["어제 학교에 안 왔네요. 무슨 일이 있었어요?","어디가 아파요?","지금은 좀 괜찮아요?"],
+"1-9":["어서 오세요. 무엇을 찾으세요?","이 신발은 사이즈가 어때요?","다른 색도 있어요. 어떤 걸로 드릴까요?"],
+"1-10":["안녕하세요. 무슨 일이에요?","어떤 도움이 필요해요?","그럼 언제 같이 연습할까요?"],
+"2-1":["반가워요! 왜 한국어를 배우기 시작했어요?","한국어를 공부한 지 얼마나 됐어요?","어떤 친구를 사귀고 싶어요?"],
+"2-2":["요즘 스트레스가 많아요. 평소에 뭐 하면서 쉬어요?","그 취미를 좋아하는 이유가 뭐예요?","저도 시작해 보고 싶은데 어떻게 하면 좋을까요?"],
+"2-3":["비가 많이 오네요. 오늘 야외 활동은 어려울 것 같은데 어떡하죠?","그럼 어디에서 만나는 게 좋을까요?","날씨가 좋아지면 무엇을 하고 싶어요?"],
+"2-4":["이번 토요일에 우리 집에서 모임을 하려고 해요. 올 수 있어요?","몇 시쯤 올 수 있어요?","무엇을 준비하면 좋을지 같이 생각해 볼까요?"],
+"2-5":["안녕하세요. 무엇을 도와드릴까요?","어떤 이유로 교환하려고 하세요?","다른 색과 디자인 중에 어떤 걸 원하세요?"],
+"2-6":["베트남 여행을 가려고 하는데 어디를 추천해요?","거기에서 어떤 경험을 할 수 있어요?","직접 가 본 곳 중에서 기억에 남는 곳이 있어요?"],
+"2-7":["지난 주말에 공연을 봤다면서요? 어땠어요?","가장 인상 깊었던 점은 뭐예요?","다른 사람에게도 추천하고 싶어요? 이유는요?"],
+"2-8":["요즘 친구들 소식 들었어요?","그 친구는 언제부터 그 일을 한다고 해요?","그 소식을 듣고 어떤 생각이 들었어요?"],
+"2-9":["요즘 어떤 옷이나 물건이 유행이에요?","그 유행에 대해서 어떻게 생각해요?","유행하는 것과 자신의 취향 중 무엇이 더 중요해요?"],
+"2-10":["요즘 고민이 있어서 잠을 잘 못 자요. 어떻게 하면 좋을까요?","친구한테 말하기도 좀 어려운데 어떻게 이야기하면 좋을까요?","그 방법을 어떻게 실천하면 좋을까요?"]
+};
+Object.entries(ROLE_QUESTIONS).forEach(([id,questions])=>{window.PRACTICE[id].roleQuestions=questions;});
+
+</script><script>
+/* Vietnamese learning support: curated translations, usable without a paid service. */
+window.VI=Object.create(null);
+(()=>{
+const V=window.VI, L=window.LESSONS, P=window.PRACTICE;
+const add=(a,b)=>{if(a&&b)V[a.trim()]=b.trim()};
+const list=(k,v)=>{const x=v.split('|');if(k.length!==x.length)throw new Error('Translation count '+k[0]+': '+k.length+'/'+x.length);k.forEach((s,i)=>add(s,x[i]))};
+const dialogue={
+"1-1":[
+"Xin chào.|Xin chào.",
+"Chào bạn.|Chào bạn.",
+"Cảm ơn bạn.|Không có gì.",
+"Xin lỗi.|Không sao.",
+"Xin chào. Tôi là Billy.|Xin chào. Tôi là Ji-hun.",
+"Bạn tên gì?|Tôi là Daniel.",
+"Xin hỏi quý danh của bạn là gì?|Tôi là Khan.",
+"Chào bạn (người ở lại nói với người đi).|Chào bạn (người đi nói với người ở lại).",
+"Xin chào. Tôi là Min-ji.|Xin chào. Tôi là Su-bin.|Su-bin, rất vui được gặp bạn.|Mình cũng rất vui được gặp bạn.|Hẹn gặp lại nhé.|Vâng, hẹn gặp lại."],
+"1-2":["Bạn đến từ đâu?|Tôi đến từ Mỹ. Lisa đến từ đâu?|Tôi đến từ Nhật Bản.","Lisa sống ở đâu?|Tôi sống ở Sinchon. Khalid sống ở đâu?|Tôi sống ở Itaewon.","Bạn sống ở đâu?|Tôi sống gần ga Seoul.","Nhà bạn ở đâu?|Ở gần ga Seoul.","Bạn sống ở đâu?|Tôi sống ở ký túc xá.","Bạn đến từ đâu?|Tôi đến từ Úc.","Bạn đến từ đâu?|Tôi đến từ Thái Lan."],
+"1-3":["Đây là bạn tôi. Bạn ấy đến từ Pháp.|Xin chào. Tôi là Daniel.|Tôi là Park Ji-hun. Rất vui được gặp bạn.","Người này là ai?|Là anh trai tôi.|Anh trai bạn ở đâu?|Anh ấy ở New York.","Đây là giáo viên của chúng tôi.","Đây là nhà tôi.","Đây là giáo viên của chúng tôi.|Xin chào.","Vị này là ai?|Là mẹ tôi."],
+"1-4":["Sở thích của bạn là gì?|Là thể thao.|Bạn thích môn thể thao nào?|Tôi thích Taekwondo.","Cuối tuần bạn đã làm gì?|Tôi đã đến công viên sông Hàn. Khan đã làm gì cuối tuần?|Tôi đã leo núi.","Tôi thích chơi game.|Tôi thích xem phim.","Bạn thích môn thể thao nào?|Tôi thích tất cả.","Bạn thích Taekwondo không?|Tôi không thích lắm."],
+"1-5":["Hôm nay bạn có thời gian không?|Có. Sao vậy?|Tôi muốn mua mỹ phẩm.|Vậy à? Thế mình cùng đi Myeongdong nhé?","Mấy giờ mình gặp nhau?|Gặp lúc ba giờ nhé.|Mình gặp ở đâu?|Gặp trước cổng trường nhé.","Đi Insadong nhé?|Xin lỗi. Hôm nay tôi không có thời gian. Lần sau mình cùng đi nhé."],
+"1-6":["Bạn muốn ăn gì?|Tôi muốn ăn món Hàn.|Vậy cơm trộn thì sao?|Được đấy.","Quý khách muốn gọi món chưa?|Cho tôi một burger bulgogi và một burger gà.|Quý khách có gọi đồ uống không?|Vâng, cho tôi hai ly cola.","Cho tôi chút nước.","Làm ơn đừng làm cay.","Cho tôi thêm món ăn kèm.","Cho tôi gói mang về.","Cho tôi thanh toán."],
+"1-7":["Bạn có kế hoạch đặc biệt trong kỳ nghỉ không?|Có. Tôi sẽ đi du lịch với bạn.|Bạn sẽ đi đâu?|Tôi sẽ đi đảo Jeju.","Bạn sẽ làm gì ở Jeju?|Tôi sẽ bơi và cưỡi ngựa nữa.|Bạn không đi núi Hallasan sao?|Vâng. Tôi không thích leo núi lắm.","Bạn có kế hoạch đặc biệt cuối tuần không?|Tôi vẫn chưa biết rõ.","Đây là Naoko.|À, xin chào!","Tôi sẽ đi đảo Jeju.|Ồ! Thích thật.","Mình ăn gì nhỉ?|Ừm... mì lạnh thì sao?"],
+"1-8":["Bạn đau ở đâu?|Tôi đau họng.|Bạn đau từ khi nào?|Từ tối qua.","Hôm qua sao bạn không đến trường?|Tôi bị đau bụng nên không đến được.|Bây giờ bạn ổn chưa?|Vâng, tôi ổn rồi.","Bây giờ thế nào?|Tôi ổn.","Bây giờ thế nào?|Cũng bình thường thôi."],
+"1-9":["Giày leo núi này có cỡ 270 không?|Có ạ. Chờ một chút… đây ạ.|Tôi thử mang được không?|Vâng.","Thế nào ạ?|Hơi nhỏ. Có cỡ lớn hơn không?|Đây ạ. Hãy thử đôi này.|Vừa đấy. Cho tôi đôi này.","Thế nào ạ?|Lần sau tôi sẽ quay lại.","Thế nào ạ?|Tôi xem thêm một chút rồi quay lại."],
+"1-10":["Xin lỗi, phiền bạn chụp giúp tôi một tấm ảnh.|Vâng. Nhìn vào đây nhé. Tôi sẽ chụp.|Cảm ơn bạn.","Yu-jin, cuối tuần này bạn có thời gian không?|Vâng. Sao vậy?|Tuần sau tôi có bài thi nói. Bạn giúp tôi luyện nói được không?|Tất nhiên rồi. Mấy giờ mình gặp nhau?","À, giúp tôi một chút với.|Được.","Này, giúp tôi một chút với.|Được."],
+"2-1":["Nataphon, tại sao bạn học tiếng Hàn?|Vì tôi muốn vào đại học ở Hàn Quốc.|À, vậy sao? Bạn học tiếng Hàn được bao lâu rồi?|Được tám tháng rồi.|Vậy chắc bạn giỏi tiếng Hàn nhỉ.|Không đâu. Tôi chưa giỏi đến vậy.","Yu-jin, bạn muốn gặp người như thế nào?|Ừm... tôi muốn gặp người năng động hơn là người trầm tính. Còn Lisa?|Vì tôi thích du lịch nên mong gặp người có sở thích du lịch.|À, tôi có quen một người rất thích du lịch. Bạn muốn gặp thử không?"],
+"2-2":["Billy, lát nữa đi karaoke không?|Karaoke à? Mình không thích hát lắm... mình hát dở thật sự. Cậu thích hát không?|Ừ, mình thích. Hát giúp giải tỏa căng thẳng. Vì thế thỉnh thoảng mình đi karaoke cùng bạn bè.","Dạo này cậu vẫn thường chơi game máy tính à?|Ừ. Mỗi ngày hai, ba tiếng.|Chơi game lâu thế không mệt sao?|Không, chẳng mệt chút nào. Vui lắm ấy. Còn giúp giải tỏa căng thẳng. Cậu thử đi.|Vậy à? Mình sẽ suy nghĩ thử."],
+"2-3":["Ơ, nghe tiếng mưa kìa.|Đúng vậy. Hình như bên ngoài đang mưa.|Chiều nay mình đã hẹn đi đạp xe với các bạn mà. Làm sao đây?|Vậy đi xem phim thì sao?|Ừ, thế hay đấy.|Mình sẽ tìm phim đang được yêu thích.|Vậy mình sẽ liên lạc với các bạn.","Billy thích mùa nào?|Tôi thích mùa thu. Vì lá thu rất đẹp. Còn Nataphon?|Trước đây tôi cũng thích mùa thu nhưng từ khi đến Hàn Quốc, tôi bắt đầu thích mùa đông.|Mùa đông không hơi lạnh sao?|Tuy lạnh nhưng tôi thích vì có tuyết."],
+"2-4":["Thứ Bảy chúng tôi định ăn tối cùng bạn bè tại quán buffet món Hàn trước trường. Olga có thời gian thì cũng đến nhé.|Ơ! Tôi có hẹn tối thứ Bảy, mọi người tập trung lúc mấy giờ?|Tập trung lúc sáu giờ. Đến muộn cũng không sao nên nhất định hãy đến nhé.|Vâng, tôi biết rồi. Tôi sẽ liên lạc.","Lisa, bạn có chuyện gì lo lắng à?|Vâng. Tôi được mời đến nhà bạn nhưng không biết nên mua gì mang theo.|Thông thường mọi người hay tặng hoa hoặc trái cây.|Vậy à? Bạn tôi thích trái cây nên tôi sẽ mua trái cây mang đến."],
+"2-5":["Tôi định mua laptop, nên mua ở đâu thì tốt nhỉ?|Để xem. Dạo này mọi người thường mua trên mạng.|Nhưng tôi không rành máy tính nên xem trên mạng cũng không biết cái nào ra cái nào.|Vậy thử đến khu cửa hàng chuyên bán máy tính thì sao? Có thể xem trực tiếp và nghe tư vấn nên sẽ tốt.","Tôi được tặng chiếc đồng hồ này nhưng ở nhà đã có chiếc y hệt. Tôi có thể đổi sang sản phẩm khác không?|Bạn có mang giấy bảo hành không?|Vâng. Đây ạ.|Vẫn còn thời hạn bảo hành nên tôi sẽ đổi cho bạn. Bạn muốn đổi sang mẫu nào?|Ngoài thiết kế này còn mẫu nào khác không?|Bạn xem các sản phẩm bên này nhé? Cái này thế nào?|Vâng, đẹp đấy. Tôi sẽ đổi cái này."],
+"2-6":["Tôi muốn đi du lịch gần Seoul. Nếu có chỗ hay, hãy giới thiệu giúp tôi.|Ừm... đảo Nami thì sao?|Đảo Nami à? À, hình như tôi cũng từng nghe.|Vâng. Đảo Nami nổi tiếng là nơi quay phim và có thể tham gia nhiều hoạt động thể thao giải trí, rất đáng đến. Nhất định hãy thử đến nhé.","Tháng sau tôi định đi Jeju. Tôi nên làm gì ở đó?|Bạn có thích cưỡi ngựa không? Vậy thử cưỡi ngựa nhé. Tôi đã từng cưỡi ngựa ở Jeju, thực sự rất thú vị.|Bạn cưỡi ở đâu?|Tôi cưỡi ở Hyeopjae. Vừa ngắm biển vừa cưỡi ngựa nên cảm giác còn tuyệt hơn.|Vậy à? Thế tôi cũng phải thử cưỡi ngựa."],
+"2-7":["Ji-hun, bạn đã nghe đến lễ hội K-pop chưa?|À, cái đó à? Buổi hòa nhạc tổ chức hằng năm ở sân vận động World Cup Sangam đúng không? Năm ngoái tôi đã đi một lần. Sao vậy?|Tôi định đi với Lisa. Buổi hòa nhạc đó thế nào?|Có nhiều ca sĩ nổi tiếng và sân khấu thật lộng lẫy nên năm nay tôi muốn đi nữa.","Bạn đi xem hòa nhạc với Lisa vui chứ?|Vâng. Tôi đã đi vui vẻ.|Buổi hòa nhạc thế nào?|Ở địa điểm hòa nhạc đông người thật đấy.|Sân khấu rất đẹp đúng không?|Cũng chưa chắc. Có lẽ vì kỳ vọng quá nhiều nên tôi hơi thất vọng. Sân khấu xa quá nên cũng khó nhìn thấy ca sĩ."],
+"2-8":["Bạn nghe tin chưa? Jin-yang nói tuần sau sẽ về quê.|Vậy à? Tuần sau sao? Mà sao đột ngột thế?|Nghe nói bạn ấy đã có việc tại Đại sứ quán Hàn Quốc ở Thượng Hải.|À, từ trước bạn ấy đã muốn làm việc liên quan đến Hàn Quốc, tốt quá rồi.|Đúng vậy nhỉ? Vì thế bạn ấy rủ ăn cơm một bữa trước khi về quê.|Được đấy.","Nghe nói Jun-woo sắp kết hôn phải không?|Vâng. Nghe nói sẽ kết hôn với người bạn gặp khi du học.|Ra vậy. Khi nào tổ chức đám cưới?|Nghe nói tháng sau. Tôi nghe nói sắp gửi thiệp mời.|Jessica sẽ đi đám cưới chứ?|Vâng. Vì chúng tôi cùng vào công ty một đợt và tôi cũng đã nhận lời hát chúc mừng."],
+"2-9":["Dạo này hình như nhiều người đi học nhảy theo các chương trình truyền hình.","Đúng không? Hình như học nhảy đang thịnh hành.","Ừ. Nên nhân cơ hội này mình cũng định thử học nhảy. Nhưng hình như gần trường không có lớp dạy nhảy.","Thế à? Mình biết một trung tâm dạy nhảy, giới thiệu cho cậu nhé?","Mình cũng đang phân vân học ở đâu. Cảm ơn nhé."].join('|').split('~').concat(["Tôi muốn đổi kiểu tóc, kiểu nào sẽ đẹp nhỉ?|Dạo này tóc uốn thịnh hành, Ji-hun thử xem sao?|Tóc uốn à? Ừm... có hợp với tôi không? Tôi nghĩ kiểu hợp với mình tốt hơn là chạy theo xu hướng...|Vâng, điều đó cũng đúng nhưng tôi nghĩ thỉnh thoảng đổi phong cách cũng tốt."]),
+"2-10":["Lisa à, mình có chuyện lo. Mình muốn giỏi tiếng Hàn nhưng dù luyện thế nào cũng không tiến bộ.|Mình cũng vậy. Vì thế dạo này mình cố gắng thường xuyên gặp và nói chuyện với bạn Hàn.|Bạn Hàn Quốc à? Làm sao để kết bạn được?|Mình cũng từng băn khoăn rồi tham gia câu lạc bộ từ kỳ trước. Mình đã kết bạn với nhiều người Hàn ở đó. Cậu có muốn tham gia câu lạc bộ của mình không?|Hay vậy nhỉ?","Bạn đến với câu lạc bộ của chúng tôi vì lý do gì?|Vì muốn thử hoạt động câu lạc bộ và kết bạn với người Hàn. Nhưng tôi lo vì không biết nhảy giỏi.|Câu lạc bộ dạy từ cơ bản nên đừng lo. Nhưng muốn nhảy giỏi thì phải tham gia luyện tập đầy đủ.|Vâng. Tôi sẽ không nghỉ và sẽ chăm chỉ.|Chúng tôi tập tối thứ Tư hằng tuần. Nếu không thể đến tập, hãy thông báo trước hai tuần vì phải đổi lịch.|Vâng, tôi hiểu rồi.|Bạn hãy điền đơn đăng ký ở đây."]
+};
+L.forEach(l=>{if(dialogue[l.id].length!==l.dialogs.length)throw Error(l.id);l.dialogs.forEach((d,i)=>list(d.map(x=>x.text),dialogue[l.id][i]))});
+add("오스트레일리아에서 왔어요.","Tôi đến từ Australia."); add("타일랜드에서 왔어요.","Tôi đến từ Thailand.");
+const lessonTitles="Chào hỏi|Giới thiệu 1|Giới thiệu 2|Hỏi và đáp|Hẹn gặp|Gọi món|Lập kế hoạch|Nói lý do|Mua sắm|Nhờ vả|Gặp gỡ|Sở thích|Thời tiết và mùa|Tụ họp|Mua sắm|Du lịch|Văn hóa đại chúng|Tin tức|Xu hướng|Lo lắng và tư vấn";
+list(L.map(l=>l.title),lessonTitles);
+const scenarios={
+"1-1":"Chào hỏi lịch sự|Chào bạn thân|Cảm ơn và đáp lại|Xin lỗi và đáp lại|Giới thiệu bản thân|Hỏi tên|Hỏi tên một cách lịch sự|Chào tạm biệt|Gặp bạn mới",
+"1-2":"Hỏi quê quán|Hỏi nơi ở|Sống gần ga|Hỏi vị trí nhà|Sống ở ký túc xá|Đến từ Úc|Đến từ Thái Lan",
+"1-3":"Giới thiệu bạn|Giới thiệu gia đình|Giới thiệu giáo viên|Giới thiệu nhà|Chào giáo viên|Giới thiệu mẹ",
+"1-4":"Môn thể thao yêu thích|Việc đã làm cuối tuần|Sở thích khác nhau|Hỏi môn thể thao yêu thích|Sở thích Taekwondo",
+"1-5":"Cùng đi mua sắm|Hẹn giờ và địa điểm|Hẹn gặp lần sau",
+"1-6":"Chọn món|Gọi món và đồ uống|Xin nước|Yêu cầu độ cay|Xin thêm món ăn kèm|Gói mang về|Thanh toán",
+"1-7":"Kế hoạch nghỉ lễ|Hoạt động ở Jeju|Chưa có kế hoạch|Đáp lại lời giới thiệu|Phản ứng trước kế hoạch du lịch|Đề xuất món ăn",
+"1-8":"Nói triệu chứng|Giải thích lý do nghỉ học|Khi đã ổn|Khi thấy bình thường",
+"1-9":"Tìm giày leo núi|Chọn cỡ giày|Quay lại lần sau|Xem thêm",
+"1-10":"Nhờ chụp ảnh|Nhờ giúp luyện thi|Ngập ngừng nhờ giúp|Gọi người khác để nhờ",
+"2-1":"Lý do học tiếng Hàn|Kiểu người muốn gặp","2-2":"Rủ đi karaoke|Chơi game và căng thẳng","2-3":"Kế hoạch ngày mưa|Mùa yêu thích","2-4":"Mời ăn tối|Chọn quà","2-5":"Tư vấn mua laptop|Đổi quà tặng","2-6":"Gợi ý điểm du lịch|Trải nghiệm ở Jeju","2-7":"Giới thiệu buổi biểu diễn|Nhận xét buổi biểu diễn","2-8":"Tin tìm được việc|Tin kết hôn","2-9":"Xu hướng học nhảy|Đổi kiểu tóc","2-10":"Lo lắng về tiếng Hàn|Tư vấn gia nhập câu lạc bộ"};
+const contexts={
+"1-1":"Chào hỏi lịch sự người mới gặp.|Chào nhẹ nhàng khi gặp bạn thân.|Cảm ơn người bạn đã giúp đỡ mình.|Một người xin lỗi và đối phương chấp nhận lời xin lỗi.|Hai người mới gặp giới thiệu tên.|Hỏi tên bạn mới.|Hỏi tên một cách trang trọng.|Một người rời đi, một người ở lại.|Gặp bạn mới ở trường, chào hỏi, giới thiệu tên rồi tạm biệt.",
+"1-2":"Hai người hỏi nhau đến từ quốc gia nào.|Khalid và Lisa hỏi nơi ở của nhau.|Hỏi nơi đang sinh sống.|Hỏi nhà ở đâu.|Sinh viên giới thiệu nơi ở.|Hỏi đáp về quốc gia xuất thân.|Hỏi đáp về quốc gia xuất thân.",
+"1-3":"Một người giới thiệu bạn mình, hai người chào nhau.|Giới thiệu anh trai qua ảnh và nói anh ấy đang ở đâu.|Mẫu câu giới thiệu giáo viên với người khác.|Mẫu câu giới thiệu nhà mình.|Chào giáo viên do bạn giới thiệu.|Giới thiệu người trong ảnh.",
+"1-4":"Trò chuyện về sở thích và môn thể thao yêu thích.|Hai người nói về việc đã làm cuối tuần trước.|Hai người chia sẻ hoạt động yêu thích.|Hỏi về sở thích thể thao.|Hỏi đáp có thích Taekwondo không.",
+"1-5":"Hỏi bạn có rảnh và đề nghị đi mua sắm.|Hẹn giờ và địa điểm gặp.|Không có thời gian nên hẹn ngày khác.",
+"1-6":"Cùng bạn chọn món ăn.|Gọi món và đồ uống với nhân viên.|Xin nước trong nhà hàng.|Nhờ làm món ăn không cay.|Xin thêm món ăn kèm.|Nhờ gói món ăn mang về.|Yêu cầu thanh toán sau khi ăn.",
+"1-7":"Nói với bạn về nơi sẽ đi trong kỳ nghỉ.|Nói về hoạt động trong chuyến đi Jeju.|Nói với bạn chưa có kế hoạch cuối tuần.|Chào người mới được giới thiệu.|Phản ứng vui trước kế hoạch du lịch của bạn.|Cùng quyết định ăn gì.",
+"1-8":"Nói triệu chứng đau và thời điểm bắt đầu.|Nói lý do vắng mặt và tình trạng hiện tại.|Nói tình trạng hiện tại đã ổn.|Nói tình trạng hiện tại không có gì đặc biệt.",
+"1-9":"Tìm giày đúng cỡ và mang thử.|Thử giày cỡ lớn hơn rồi quyết định mua.|Chưa quyết định mua nên nói sẽ quay lại.|Xin xem thêm các sản phẩm khác.",
+"1-10":"Nhờ người khác chụp ảnh.|Nhờ bạn giúp chuẩn bị thi nói.|Nhờ giúp khi còn ngập ngừng.|Thu hút sự chú ý của đối phương để nhờ giúp.",
+"2-1":"Hai người nói về động lực và thời gian học.|Nói về kiểu người mà mỗi người muốn gặp.","2-2":"Nói về sở thích karaoke và cách giải tỏa căng thẳng.|Nói về thời gian chơi game và lợi ích của sở thích.","2-3":"Đổi hoạt động ngoài trời sang kế hoạch khác vì mưa.|Nói về mùa yêu thích và lý do.","2-4":"Mời bạn tham gia và xác nhận thời gian tụ họp.|Xin lời khuyên về món quà mang tới nhà bạn.","2-5":"Xin lời khuyên về nơi mua máy tính.|Đổi món quà đã nhận tại cửa hàng.","2-6":"Xin gợi ý địa điểm du lịch gần Seoul.|Xin gợi ý hoạt động ở Jeju và nghe kể trải nghiệm.","2-7":"Hỏi bạn về buổi hòa nhạc.|Chia sẻ điểm hay và điểm đáng tiếc sau buổi diễn.","2-8":"Chia sẻ tin bạn tìm được việc và về quê.|Trò chuyện về đám cưới và kế hoạch tham dự.","2-9":"Nói về sở thích thịnh hành và nơi học nhảy.|So sánh kiểu tóc đang thịnh hành với sở thích cá nhân.","2-10":"Nói với bạn về cách cải thiện kỹ năng nói.|Sinh viên muốn gia nhập câu lạc bộ hỏi về hoạt động và lịch luyện tập."};
+L.forEach(l=>{list(l.dialogMeta.map(m=>m.title),scenarios[l.id]);list(l.dialogMeta.map(m=>m.context),contexts[l.id])});
+const content={
+"1-1":["Chào hỏi và nói tên.","Xin chào|Tên|Cảm ơn|Xin lỗi","Là sinh viên. Là Yu-na.|Tôi là sinh viên đại học.","Bạn tên gì?|Bạn chào người mới gặp như thế nào?|Bạn nói gì khi được bạn giúp?","Xin chào. Tôi là Yu-na.|Xin chào. Rất vui được gặp bạn.|Cảm ơn bạn!","Sau danh từ có phụ âm cuối, dùng 이에요.","Bạn gặp bạn mới ở trường. Hãy chào và giới thiệu bản thân.","Chào một người bạn mới bằng tiếng Hàn trong tiết học.","Xin chào! Tôi là Min-ji. Bạn tên gì?|Rất vui được gặp bạn! Bạn là sinh viên à?|Tôi sẽ giúp bạn. Giờ bạn ổn chưa?"],
+"1-2":["Giới thiệu quê quán và nơi ở.","Ở đâu|Gần, khu vực lân cận|Ký túc xá|Sống","Tôi đến từ Việt Nam.|Tôi sống ở Hà Nội.","Bạn đến từ đâu?|Bạn sống ở đâu?|Gần nhà bạn có gì?","Tôi đến từ Việt Nam.|Tôi sống gần trường.|Gần nhà tôi có quán cà phê.","Dùng 에 sau địa điểm cư trú.","Sinh viên trao đổi hỏi về quê và nơi bạn sống.","Hỏi một người bạn đến từ đâu bằng tiếng Hàn.","Xin chào. Bạn đến từ đâu?|Hiện bạn sống ở đâu?|Gần nhà bạn có gì?"],
+"1-3":["Giới thiệu bạn bè và gia đình.","Bạn bè|Anh trai (nam gọi)|Gia đình|Giáo viên","Đây là bạn tôi.|Vị này là giáo viên.","Người này là ai?|Gia đình bạn ở đâu?|Bạn giới thiệu bạn bè như thế nào?","Đây là bạn tôi.|Gia đình tôi ở Việt Nam.|Đây là bạn Su-jin của tôi.","Có thể dùng 이세요 khi nói kính trọng về giáo viên hoặc người lớn.","Bạn muốn biết người đi cùng bạn là ai. Hãy giới thiệu bạn bè hoặc gia đình.","Giới thiệu một người bạn bằng tiếng Hàn.","Xin chào. Người bên cạnh là ai?|Bạn ấy là sinh viên à?|Gia đình bạn ở đâu?"],
+"1-4":["Nói về sở thích và hoạt động cuối tuần.","Sở thích|Thể thao|Leo núi|Cuối tuần","Tôi thích bơi.|Tôi đã xem phim.","Sở thích của bạn là gì?|Bạn thích môn thể thao nào?|Cuối tuần bạn đã làm gì?","Sở thích của tôi là vẽ.|Tôi thích cầu lông.|Cuối tuần tôi đã xem phim cùng bạn.","Danh từ có phụ âm cuối dùng 을. 음악은 좋아해요 cũng đúng nếu có ý đối chiếu.","Trò chuyện với bạn về sở thích vào giờ nghỉ.","Hỏi sở thích của bạn và nói về sở thích của mình.","Ngày nghỉ bạn làm gì?|Bạn thích môn thể thao hay nhạc nào?|Cuối tuần trước bạn đã làm gì?"],
+"1-5":["Hẹn giờ và địa điểm gặp.","Cuộc hẹn|Thời gian|Trước trường|Cùng nhau","Mình cùng đi nhé?|Tôi muốn mua sắm.","Hôm nay bạn rảnh không?|Mấy giờ gặp nhau?|Gặp ở đâu?","Vâng, buổi chiều tôi rảnh.|Gặp lúc bốn giờ nhé.|Gặp trước trường nhé.","Dùng 에서 cho địa điểm diễn ra hành động gặp nhau.","Hẹn giờ và địa điểm gặp bạn tuần này.","Hẹn giờ gặp với bạn bằng tiếng Hàn.","Thứ Bảy này bạn rảnh không?|Mấy giờ gặp nhau?|Gặp ở đâu?"],
+"1-6":["Gọi món và đồ uống.","Gọi món|Đồ uống|Món ăn kèm|Gói mang về","Tôi muốn ăn kimbap.|Đừng làm cay nhé.","Bạn muốn ăn gì?|Bạn sẽ gọi đồ uống nào?|Nếu đồ ăn cay bạn sẽ nhờ thế nào?","Tôi muốn ăn cơm trộn.|Cho tôi một ly nước.|Đừng làm cay nhé.","Đồ uống trong cốc thường dùng đơn vị 잔.","Hãy gọi món, đồ uống và đưa ra yêu cầu ở nhà hàng.","Luyện tình huống gọi món với bạn.","Chào quý khách. Bạn dùng gì?|Bạn có gọi đồ uống không?|Bạn cần thêm gì không?"],
+"1-7":["Nói về kế hoạch tương lai.","Kỳ nghỉ nhiều ngày|Kế hoạch|Du lịch|Bơi lội","Tôi sẽ đi du lịch.|Tôi sẽ bơi và nghỉ ngơi.","Cuối tuần bạn có kế hoạch đặc biệt không?|Bạn sẽ đi đâu?|Bạn sẽ làm gì ở đó?","Tôi sẽ đi du lịch cùng bạn.|Tôi sẽ đi biển.|Tôi sẽ bơi và chụp ảnh.","Dùng -을/ㄹ 거예요 để nói việc sẽ làm.","Trò chuyện với bạn về kế hoạch du lịch kỳ nghỉ tới.","Nói một kế hoạch cuối tuần trong tiết học.","Bạn sẽ làm gì vào kỳ nghỉ tới?|Bạn sẽ đi đâu?|Bạn sẽ làm gì ở đó?"],
+"1-8":["Giải thích lý do sự việc.","Cổ, họng|Đau bụng, rối loạn tiêu hóa|Tối qua|Ổn, không sao","Tôi nghỉ vì đau bụng.|Tôi đau từ hôm qua.","Bạn đau ở đâu?|Đau từ khi nào?|Hôm qua sao bạn không đến trường?","Tôi đau đầu.|Tôi đau từ tối qua.|Tôi không đến được vì bị cảm.","Việc đã xảy ra hôm qua cần dùng dạng quá khứ như 갔어요.","Bạn hỏi lý do vắng học hôm qua và tình trạng hiện tại.","Dùng -아/어서 để nói lý do trong tiết học.","Hôm qua bạn không đến trường. Có chuyện gì vậy?|Bạn đau ở đâu?|Bây giờ bạn ổn hơn chưa?"],
+"1-9":["Xem hàng, nói cỡ và lựa chọn.","Giày leo núi|To, lớn|Vừa|Lại, lần nữa","Tôi mặc thử được không?|Có cái lớn hơn không?","Nếu giày nhỏ bạn nói gì?|Hãy hỏi có thể mặc thử quần áo không.|Bạn chọn món đồ vừa ý như thế nào?","Hơi nhỏ. Có cỡ lớn hơn không?|Tôi thử chiếc áo này được không?|Cho tôi cái này.","Dùng 신다 với giày, 입다 với quần áo.","Kiểm tra cỡ giày và chọn đồ vừa ý trong cửa hàng.","Đóng vai khách và nhân viên với bạn.","Chào quý khách. Bạn tìm gì?|Cỡ giày này thế nào?|Có màu khác nữa. Bạn muốn màu nào?"],
+"1-10":["Nhờ vả lịch sự và đáp lại.","Lời nhờ vả|Xin phép, xin lỗi làm phiền|Bài thi|Giúp đỡ","Xin hãy đợi.|Bạn có thể giúp tôi không?","Bạn nhờ chụp ảnh thế nào?|Hãy nhờ bạn giúp luyện nói.|Khi bạn nhờ, bạn đáp thế nào?","Xin phiền bạn chụp giúp tôi ảnh.|Bạn giúp tôi luyện nói được không?|Tất nhiên. Cùng luyện nhé.","Gắn -아/어 주세요 vào động từ để nhờ ai làm gì.","Nhờ bạn giúp trước kỳ thi nói.","Nhờ một người bạn giúp việc nhỏ bằng tiếng Hàn.","Xin chào. Có chuyện gì vậy?|Bạn cần giúp gì?|Vậy khi nào cùng luyện tập?"],
+"2-1":["Giải thích động lực học và kiểu người muốn gặp.","Nhập học|Tháng (đơn vị)|Năng động|Trầm lặng","Vì muốn gặp bạn.|Đã học được một năm.|Tôi thích người năng động hơn người trầm tính.","Tại sao bạn học tiếng Hàn?|Bạn học tiếng Hàn được bao lâu?|Bạn muốn gặp người thế nào và vì sao?","Tôi học tiếng Hàn vì muốn làm việc ở công ty Hàn Quốc.|Tôi học tiếng Hàn hơn một năm rồi.|Tôi muốn gặp người thích du lịch vì có thể cùng trải nghiệm nơi mới.","Đặt 됐어요 sau khoảng thời gian để nói thời gian đã trôi qua.","Giới thiệu động lực học tiếng Hàn và mối quan tâm với bạn mới.","Trình bày động lực học và lý do trong lớp.","Rất vui được gặp bạn! Vì sao bạn bắt đầu học tiếng Hàn?|Bạn đã học tiếng Hàn bao lâu?|Bạn muốn kết bạn với người như thế nào?"],
+"2-2":["Giải thích sở thích và cách giảm căng thẳng.","Hát, gọi|Được giải tỏa|Mệt mỏi|Một ngày","Vì tâm trạng tốt lên.|Mỗi ngày luyện một tiếng.|Tốt cho việc giảm căng thẳng.","Bạn thực hiện sở thích bao lâu một lần?|Bạn giải tỏa căng thẳng thế nào?|Nếu bạn giới thiệu sở thích mới, bạn đáp thế nào?","Tôi đi dạo mỗi ngày 30 phút.|Vì nghe nhạc giúp lòng thoải mái.|Tôi sẽ thử. Có vẻ thú vị.","풀리다 là biến đổi trạng thái, dùng 스트레스가 풀리다.","Bạn giới thiệu sở thích mới. Hãy nói lý do và chia sẻ sở thích mình.","Dùng -거든요 để giải thích sở thích.","Dạo này tôi nhiều căng thẳng. Bạn thường làm gì để nghỉ ngơi?|Vì sao bạn thích sở thích đó?|Tôi cũng muốn thử bắt đầu, nên làm thế nào?"],
+"2-3":["Đổi kế hoạch theo thời tiết và so sánh mùa.","Tiếng mưa|Lá thu đổi màu|Mùa|Liên lạc","Hình như trời mưa.|Đã quyết định gặp nhau.|Đã bắt đầu thích.","Bạn làm gì khi mưa làm thay đổi kế hoạch?|Bạn thích mùa nào và vì sao?|Sở thích nào đã thay đổi so với trước?","Vì mưa nên xem triển lãm trong nhà thì sao?|Tôi thích mùa thu vì dễ đi dạo.|Trước đây không thích mùa đông nhưng thấy tuyết nên bắt đầu thích.","Dùng -기로 했어요 với quyết định hoặc lời hẹn.","Đã lên kế hoạch ngoài trời nhưng trời đột ngột mưa. Đề xuất kế hoạch mới.","Giải thích kế hoạch thay đổi do thời tiết.","Mưa nhiều quá. Hôm nay khó hoạt động ngoài trời, làm sao đây?|Vậy gặp ở đâu thì tốt?|Nếu trời đẹp bạn muốn làm gì?"],
+"2-4":["Mời tham gia buổi gặp và giải quyết băn khoăn.","Buổi tụ họp|Mời|Quà tặng|Đến muộn","Đã quyết định ăn tối.|Đến muộn cũng không sao.|Không biết nên mua gì mang theo.","Bạn mời bạn bè đến buổi gặp thế nào?|Khi trùng lịch bạn trả lời thế nào?|Hãy gợi ý quà mang đến nhà bạn.","Tối thứ Bảy ăn cùng nhau nhé?|Tôi có hẹn nên chắc sẽ đến hơi muộn.|Mang trái cây bạn ấy thích thì tốt.","Dùng -을/ㄹ지 모르겠어요 khi chưa biết nên quyết định việc gì.","Bạn được mời đến nhà bạn. Xác định thời gian và quà mang theo.","Lập kế hoạch buổi gặp và đề xuất với bạn.","Thứ Bảy này tôi định tụ họp ở nhà. Bạn đến được không?|Khoảng mấy giờ bạn đến được?|Cùng nghĩ xem nên chuẩn bị gì nhé?"],
+"2-5":["Gợi ý sản phẩm hoặc đề nghị đổi hàng.","Sản phẩm|Đổi hàng|Giấy bảo hành|Khu cửa hàng chuyên dụng","Tôi định mua laptop.|Cũng có thể xem trực tiếp.|Bạn muốn đổi sang mẫu này không?","Nên mua laptop ở đâu?|Bạn nói gì để đổi quà?|Ưu và nhược điểm của mua hàng qua mạng?","Nên mua ở nơi có thể so sánh trực tiếp.|Tôi muốn đổi sang mẫu thiết kế khác.|Dễ so sánh giá nhưng không thể dùng thử trực tiếp.","Khi hỏi khả năng một cách lịch sự, dùng 있을까요?","Cần đổi món quà. Giải thích lý do và hỏi lựa chọn.","Nói hai lý do chọn sản phẩm.","Xin chào. Tôi có thể giúp gì?|Bạn muốn đổi hàng vì lý do gì?|Bạn muốn màu hoặc thiết kế nào?"],
+"2-6":["Gợi ý điểm du lịch và kể trải nghiệm.","Vùng ngoại ô|Đề xuất|Địa điểm quay phim|Cưỡi ngựa","Đáng thử ghé một lần.|Biển đẹp thật đấy.|Hãy thử đạp xe.","Hãy gợi ý một điểm du lịch cho bạn.|Trải nghiệm đáng nhớ khi du lịch là gì?|Nếu trời mưa bạn gợi ý hoạt động nào?","Ninh Bình đáng đến vì có thể ngắm phong cảnh.|Tôi đã đi tàu và thấy phong cảnh đẹp.|Hãy thử ghé bảo tàng.","Dùng -더라고요 khi kể lại trải nghiệm trực tiếp.","Bạn Hàn nhờ gợi ý điểm du lịch Việt Nam.","Giới thiệu nơi đã đến bằng -더라고요.","Tôi định đi du lịch Việt Nam, bạn giới thiệu nơi nào?|Có thể trải nghiệm gì ở đó?|Trong nơi bạn đã đến có nơi nào đáng nhớ không?"],
+"2-7":["Đánh giá buổi biểu diễn và trải nghiệm văn hóa.","Buổi biểu diễn|Sân khấu|Lộng lẫy|Thất vọng","Từng xem biểu diễn.|Đông người thật đấy.|Có lẽ vì kỳ vọng nên thấy tiếc.","Bạn đã từng đi hòa nhạc chưa?|Hãy đánh giá buổi diễn đáng nhớ.|Nếu buổi diễn khác kỳ vọng bạn giải thích thế nào?","Tôi từng xem biểu diễn lễ hội với bạn.|Sân khấu ấn tượng và khán giả đông thật đấy.|Có lẽ vì quá kỳ vọng nên hơi tiếc.","Dùng 에 với điểm đến của 가다.","Bạn hỏi nhận xét buổi diễn. Hãy kể điểm hay và tiếc.","Nói ưu điểm và điều đáng tiếc của trải nghiệm văn hóa.","Nghe nói cuối tuần trước bạn xem biểu diễn? Thế nào?|Điều ấn tượng nhất là gì?|Bạn muốn giới thiệu cho người khác không? Vì sao?"],
+"2-8":["Truyền đạt tin đã nghe và phản ứng.","Quê hương|Tìm được việc|Thiệp mời cưới|Người cùng khóa/đợt","Nghe nói tuần sau sẽ đi.|Nghe nói sắp kết hôn phải không?|Đã quyết định hát chúc mừng.","Truyền đạt một tin gần đây bạn nghe được.|Bạn phản ứng thế nào trước tin vui?|Nói kế hoạch người khác bằng lời nói gián tiếp.","Nghe nói bạn tôi tháng sau đi du lịch.|Tốt quá rồi! Chúc mừng.|Bạn tôi nói kỳ này sẽ tham gia câu lạc bộ.","간다고 해요 có thể rút gọn thành 간대요.","Truyền tin mới về một người bạn.","Truyền đạt tin của bạn bằng lời gián tiếp.","Bạn nghe tin các bạn dạo này chưa?|Nghe nói bạn ấy bắt đầu công việc từ khi nào?|Bạn nghĩ gì khi nghe tin?"],
+"2-9":["Giải thích xu hướng và so sánh sở thích cá nhân.","Xu hướng|Cơ hội|Trung tâm học|Hợp, phù hợp","Hình như đang thịnh hành.|Tôi định thử học.|Tuy đẹp nhưng bất tiện.","Dạo này cái gì thịnh hành?|Bạn muốn thử sở thích hay phong cách mới nào?|Xu hướng hay sở thích của mình quan trọng hơn?","Dạo này nhiều người làm video nhảy ngắn.|Nhân dịp này tôi định thử học chụp ảnh.|Xu hướng cũng tốt nhưng thứ phù hợp với tôi quan trọng hơn.","Trước 것 같아요 cần dạng định ngữ, như 좋은.","Bạn muốn đổi kiểu tóc. Hãy tư vấn theo xu hướng và sở thích.","Nêu ý kiến và lý do về xu hướng.","Dạo này quần áo hay đồ vật nào thịnh hành?|Bạn nghĩ sao về xu hướng đó?|Xu hướng và sở thích cá nhân, cái nào quan trọng hơn?"],
+"2-10":["Nói nỗi lo và trao đổi lời khuyên.","Nỗi lo|Năng lực|Câu lạc bộ|Lịch trình","Dù luyện thế nào vẫn khó.|Muốn giỏi phải luyện thường xuyên.|Nếu không đến được hãy báo trước.","Dạo này học tiếng Hàn bạn lo lắng điều gì?|Nếu bạn gặp khó khăn khi nói, bạn khuyên thế nào?|Giải thích lý do và kế hoạch tham gia câu lạc bộ.","Dù luyện thế nào tôi vẫn căng thẳng khi thuyết trình.|Muốn nói tốt nên luyện thường xuyên từ hội thoại nhỏ.|Tôi định tham gia câu lạc bộ vì muốn kết bạn Hàn.","Dùng -으려면/려면 để nêu điều kiện đạt mục tiêu.","Bạn thiếu tự tin khi nói tiếng Hàn. Hãy lắng nghe và đưa lời khuyên khả thi.","Chia sẻ một nỗi lo học tiếng Hàn và đưa lời khuyên.","Dạo này tôi có nỗi lo nên không ngủ ngon. Tôi nên làm gì?|Tôi cũng khó nói với bạn bè, nên nói thế nào?|Nên thực hiện cách đó thế nào?"]
+};
+for (const l of L){const p=P[l.id],v=content[l.id];add(p.goal,v[0]);list(p.words.map(x=>x.split('｜')[1]),v[1]);list(p.grammar.map(x=>x.split('｜')[1]),v[2]);list(p.questions,v[3]);list(p.examples,v[4]);add(p.why,v[5]);add(p.scene,v[6]);add(p.mission,v[7]);list(p.roleQuestions,v[8]);}
+})();
+(()=>{
+const V=window.VI;
+const UI={
+"학습 공간":"Không gian học tập","나의 학습":"Trang học tập","말하기 준비":"Trạm khởi động","표현 연구소":"Xưởng diễn đạt","실수 연구소":"Phòng thí nghiệm lỗi sai","순발력 도전":"Thử thách phản xạ","소통의 세계":"Không gian giao tiếp","교실 미션":"Nhiệm vụ trên lớp","자신감 정원":"Khu vườn tự tin",
+"나의 속도로, 한 걸음 더":"Thêm một bước theo nhịp của mình","오늘도 한 걸음":"Hôm nay tiến thêm một bước","완벽한 말보다 용기 있는 말이 더 소중해요.":"Dám nói quý hơn nói hoàn hảo.","개인정보 및 이용 안내":"Quyền riêng tư và hướng dẫn sử dụng","나만의 연습 공간":"Không gian luyện tập của riêng bạn","틀려도 괜찮아.":"Mắc lỗi cũng không sao.","한 마디 더, 말해 봐요.":"Hãy thử nói thêm một câu.","배운 표현을 내 말로 바꾸고, 실수해도 다시 말해요. 매일 한 걸음씩 한국어 말하기 자신감을 키워요.":"Diễn đạt bằng lời của mình, thử nói lại sau khi mắc lỗi và từng bước xây dựng sự tự tin.",
+"오늘도 나의 속도로":"Học theo nhịp của mình","이어서 연습하기":"Luyện tập tiếp","과 고르기":"Chọn bài học","완료한 과":"Bài đã hoàn thành","완료한 연습":"Hoạt động đã hoàn thành","최근 자신감":"Mức tự tin gần nhất","나의 학습 과정":"Lộ trình học của tôi","배우는 단계에 맞는 교재를 선택하세요.":"Chọn giáo trình phù hợp với trình độ.","1학년":"Năm 1","2학년":"Năm 2","1학년 · 경희 말하기 1":"Năm 1 · Kyunghee Nói 1","2학년 · 경희 말하기 3":"Năm 2 · Kyunghee Nói 3","기초 표현부터 차근차근":"Từng bước từ biểu đạt cơ bản","자연스럽게 생각을 표현하기":"Diễn đạt ý kiến tự nhiên","주제별 말하기":"Luyện nói theo chủ đề","총 10과":"10 bài học","한 주제, 다섯 가지 연습":"Một chủ đề, năm hoạt động","쉬운 말부터 실제 대화까지, 순서대로 연습해 보세요.":"Luyện theo trình tự từ câu đơn giản đến giao tiếp thực tế.",
+"핵심 어휘":"Từ vựng trọng tâm","핵심 문법":"Ngữ pháp trọng tâm","나의 학습 진행":"Tiến độ học tập","첫 번째 연습":"Hoạt động 1","두 번째 연습":"Hoạt động 2","세 번째 연습":"Hoạt động 3","네 번째 연습":"Hoạt động 4","다섯 번째 연습":"Hoạt động 5","상황에 맞게 듣고 따라 말해요":"Nghe và nói theo từng tình huống","교재의 대화와 짧은 상황별 표현을 구분해서 연습하세요.":"Luyện hội thoại và các mẫu câu ngắn theo từng tình huống riêng.",
+"상황 선택":"Chọn tình huống","추가 연습":"Luyện tập bổ sung","표현 듣기":"Nghe cách diễn đạt","이 상황의 대화":"Hội thoại của tình huống này","이 대화 전체 듣기":"Nghe toàn bộ hội thoại này","정지":"Dừng","♪ 듣기":"Nghe","듣기":"Nghe","따라 말하기":"Luyện nói theo","선택됨":"Đã chọn","따라 말할 문장":"Câu cần luyện nói","같은 뜻의 표현":"Cách diễn đạt cùng nghĩa","이전 상황":"Tình huống trước","다음 상황":"Tình huống tiếp theo","말하는 사람":"Người nói","점원":"Nhân viên","손님":"Khách hàng","가":"Người A","나":"Người B",
+"나의 말하기 연습":"Bài luyện nói của tôi","녹음 시작":"Bắt đầu ghi âm","■ 녹음 종료":"Dừng ghi âm","녹음과 받아쓰기":"Ghi âm và chép lời","내 목소리 듣기":"Nghe lại giọng của mình","재생 정지":"Dừng phát","녹음하거나 한국어로 답변을 직접 입력할 수 있어요.":"Bạn có thể ghi âm hoặc nhập câu trả lời tiếng Hàn.","내 답변 / 받아쓰기":"Câu trả lời / Bản chép lời","여기에 한국어로 말한 내용을 적어 보세요.":"Nhập câu bạn vừa nói bằng tiếng Hàn.","문장 비교하기":"Đối chiếu câu","내 답변 확인하기":"Kiểm tra câu trả lời","다시 연습":"Luyện lại","녹음 내용은 현재 화면에서만 재생돼요. 받아쓰기는 브라우저 음성 서비스에서 처리될 수 있어요. 발음 점수는 제공하지 않아요.":"Bản ghi chỉ phát lại trong màn hình hiện tại. Chép lời có thể dùng dịch vụ giọng nói của trình duyệt. Không chấm điểm phát âm.","과 목록":"Danh sách bài","연습 완료":"Hoàn thành luyện tập","다시 연습 완료":"Đã luyện lại",
+"같은 주제, 나만의 표현":"Cùng chủ đề, diễn đạt theo cách của mình","대화에서 배운 표현을 활용하되, 답을 외우지 말고 직접 만들어 보세요.":"Vận dụng biểu đạt đã học, không học thuộc đáp án mà tự xây dựng câu trả lời.","표현 힌트":"Gợi ý cách diễn đạt","예시 답변":"Câu trả lời mẫu","질문 듣기":"Nghe câu hỏi","예시":"Ví dụ","예시와 다른 답변도 괜찮아요. 내 생각을 말했는지, 배운 표현을 써 봤는지 확인해 보세요.":"Trả lời khác ví dụ cũng không sao. Hãy tự kiểm tra đã nói ý của mình và vận dụng cách diễn đạt đã học chưa.",
+"실수해도 다시 말할 수 있어요":"Mắc lỗi vẫn có thể nói lại","이번 과에서 자주 헷갈리는 표현을 살펴보고 더 자연스럽게 바꿔 보세요.":"Xem cách diễn đạt dễ nhầm trong bài và thử sửa cho tự nhiên hơn.","이 표현을 살펴보세요.":"Hãy xem cách diễn đạt này.","좋아요! 원리를 이해했어요.":"Tốt lắm! Bạn đã hiểu nguyên tắc.","괜찮아요. 이렇게 바꿔 봐요.":"Không sao. Hãy thử sửa như sau.","고친 문장을 내 목소리로 말해요.":"Hãy nói lại câu đã sửa bằng giọng của mình.","막혔을 때 쓰는 표현":"Cách nói khi gặp khó khăn","잠시만 생각해 볼게요.":"Cho tôi nghĩ một chút.","다시 말해 볼게요.":"Tôi sẽ thử nói lại.","제가 잘못 말했어요.":"Tôi đã nói nhầm.","다른 말로 설명해 볼게요.":"Tôi sẽ thử giải thích bằng cách khác.","조금 시간이 필요할 때":"Khi cần thêm một chút thời gian","실수하고 다시 시작할 때":"Khi mắc lỗi và bắt đầu lại","뜻을 바꾸어 설명할 때":"Khi cần diễn đạt lại ý","단어를 잘 모를 때":"Khi chưa biết từ cần dùng","내가 확인한 표현":"Những cách diễn đạt đã xem lại",
+"준비 시간을 조금씩 줄여요":"Giảm thời gian chuẩn bị từng bước","내가 편한 단계로 시작하고 익숙해지면 다음 단계에 도전해요.":"Bắt đầu ở mức thấy thoải mái, thử mức tiếp theo khi đã quen.","차근차근":"Từng bước","도움 줄이기":"Giảm gợi ý","짧은 준비":"Chuẩn bị nhanh","즉석 대답":"Trả lời tức thời","오늘의 질문":"Câu hỏi hôm nay","♪ 질문 듣기":"Nghe câu hỏi","힌트와 충분한 시간":"Gợi ý và đủ thời gian","가벼운 힌트":"Gợi ý ngắn","질문만 확인":"Chỉ xem câu hỏi","준비 시간 없이":"Không cần chuẩn bị","즉석":"Tức thời","시간이 지나도 언제든 말할 수 있어요.":"Hết thời gian vẫn có thể nói bất cứ lúc nào.","준비 시작":"Bắt đầu chuẩn bị","일시 정지":"Tạm dừng","다른 질문":"Câu hỏi khác","시간을 넘겼다고 실패한 것은 아니에요. 생각이 나면 천천히 계속 말해 보세요.":"Quá giờ không có nghĩa là thất bại. Khi nghĩ ra, hãy từ từ nói tiếp.",
+"상황 속에서 대화해요":"Hội thoại theo tình huống","미리 준비된 역할 대화의 질문에 내 말로 답해 보세요.":"Trả lời bằng lời của mình trong hội thoại đóng vai đã chuẩn bị.","상황":"Tình huống","대화 상대":"Đối phương","잘했어요! 오늘도 한 걸음 나아갔어요.":"Tốt lắm! Hôm nay bạn đã tiến thêm một bước.","대화를 끝까지 이어 갔어요. 내 말로 표현했다는 점을 기억해요.":"Bạn đã duy trì hội thoại đến cuối. Hãy ghi nhận việc bạn tự diễn đạt.","대화 다시 시작":"Bắt đầu lại hội thoại","답변하고 계속하기":"Trả lời và tiếp tục","목소리로 답했어요.":"Đã trả lời bằng giọng nói.",
+"온라인에서 연습한 내용을 실제 수업에서 사용해 보세요.":"Vận dụng nội dung đã luyện trực tuyến vào tiết học thực tế.","오늘의 작은 도전":"Thử thách nhỏ hôm nay","한 가지씩 해도 충분해요. 실제로 실천한 활동만 표시하세요.":"Mỗi lần thực hiện một việc là đủ. Chỉ đánh dấu những việc đã làm thực tế.","수업에서 한 번 이상 자발적으로 말하기":"Chủ động nói ít nhất một lần trong lớp","배운 새로운 표현을 한 번 사용하기":"Dùng một cách diễn đạt mới đã học","실수해도 멈추지 않고 다시 말하기":"Mắc lỗi vẫn nói lại và tiếp tục","자신감 기록하기":"Ghi lại mức độ tự tin","수업에 연결하는 연습":"Kết nối luyện tập với tiết học","수업 전에 말하기를 한 번 연습하고, 수업 중에 직접 말해 봐요. 완벽하지 않아도 내 생각을 표현했다면 성공이에요.":"Luyện nói trước giờ học rồi thử nói trong lớp. Dù chưa hoàn hảo, tự diễn đạt được đã là một thành công.","오늘의 표현":"Cách diễn đạt hôm nay",
+"나의 감정과 연습을 기록해요. 다른 사람과 비교하지 않아요.":"Ghi lại cảm xúc và quá trình luyện tập của mình, không so sánh với người khác.","오늘의 말하기 기록":"Nhật ký luyện nói hôm nay","연습 전후에 느낀 불안과 자신감을 기록하세요.":"Ghi mức độ lo lắng và tự tin trước/sau khi luyện tập.","연습 전 불안":"Lo lắng trước khi luyện","연습 후 불안":"Lo lắng sau khi luyện","지금의 자신감":"Mức tự tin hiện tại","거의 없어요":"Hầu như không","매우 불안해요":"Rất lo lắng","아직 어려워요":"Còn thấy khó","자신 있어요":"Rất tự tin","오늘 새로 시도한 것":"Điều mới thử hôm nay","어떤 말을 해 봤나요? 다음에는 무엇을 시도하고 싶나요?":"Bạn đã thử nói gì? Lần sau muốn thử điều gì?","기록 저장":"Lưu nhật ký","나만의 작은 정원":"Khu vườn nhỏ của tôi","최근 기록":"Nhật ký gần đây","첫 기록을 남겨 보세요.":"Hãy lưu nhật ký đầu tiên.","기록 내려받기":"Tải nhật ký","기록 초기화":"Xóa dữ liệu học tập","기록은 이 기기의 브라우저에만 저장돼요. 내려받은 자료에는 이름과 녹음 파일이 포함되지 않아요.":"Dữ liệu chỉ lưu ở trình duyệt thiết bị này. Tệp tải xuống không chứa tên hay bản ghi âm.",
+"먼저 말하거나 직접 입력해 주세요.":"Hãy nói hoặc nhập câu trả lời trước.","짧은 표현도 좋아요. 녹음만 했다면 내 목소리를 들어 보고 문장을 적어 보세요.":"Câu ngắn cũng được. Nếu chỉ ghi âm, hãy nghe lại rồi nhập câu của mình.","받아쓰기 문장이 원문과 같아요.":"Bản chép lời trùng với câu mẫu.","한 번 더 소리 내어 말하며 리듬과 억양을 확인해 보세요.":"Nói lại một lần và tự kiểm tra nhịp điệu, ngữ điệu.","다시 확인할 표현이 있어요.":"Có cách diễn đạt cần kiểm tra lại.","원문과 입력한 문장을 나란히 확인하세요.":"Đối chiếu câu mẫu và câu đã nhập.","인식 결과의 차이는 실제 발음 오류와 다를 수 있어요.":"Sự khác biệt do nhận diện không nhất thiết là lỗi phát âm.","좋아요. 이 표현을 다시 살펴볼까요?":"Rất tốt. Hãy xem lại cách diễn đạt này nhé?","내 말로 답변을 만들었어요!":"Bạn đã tự tạo câu trả lời!","다음 항목을 스스로 확인해 보세요.":"Hãy tự kiểm tra các điểm sau.","질문에 맞는 내용을 전달했나요?":"Bạn đã truyền đạt nội dung phù hợp câu hỏi chưa?","배운 표현을 한 가지 이상 사용했나요?":"Bạn đã dùng ít nhất một cách diễn đạt đã học chưa?","이유나 세부 정보를 더 말할 수 있나요?":"Bạn có thể nói thêm lý do hoặc chi tiết không?","등록된 오류 규칙에서 뚜렷한 문제를 찾지 못했어요. 문법과 의미 전체의 정확성을 보장하지는 않아요.":"Chưa tìm thấy lỗi rõ ràng trong các quy tắc được cài đặt. Không bảo đảm toàn bộ ngữ pháp và ý nghĩa đều chính xác.","맞춤법과 의미는 교재, 선생님의 피드백과 함께 확인해 주세요.":"Kiểm tra chính tả và nghĩa bằng giáo trình hoặc phản hồi của giảng viên.","행동이 일어나는 장소에는 ‘에서’를 사용해요.":"Dùng 에서 với nơi diễn ra hành động.","받침이 있는 명사에는 ‘이에요’를 붙여요.":"Sau danh từ có phụ âm cuối, gắn 이에요.",
+"이 기기는 녹음을 지원하지 않아요. 아래에 직접 입력해 주세요.":"Thiết bị không hỗ trợ ghi âm. Hãy nhập trực tiếp bên dưới.","이 브라우저는 받아쓰기를 지원하지 않아요. 녹음만 할 수 있어요.":"Trình duyệt không hỗ trợ chép lời; chỉ có thể ghi âm.","녹음을 마쳤어요. 내 목소리를 듣거나 받아쓰기 내용을 확인해 보세요.":"Đã ghi âm xong. Hãy nghe lại hoặc kiểm tra bản chép lời.","녹음 및 받아쓰기 중… 편하게 말해요.":"Đang ghi âm và chép lời… Hãy nói thoải mái.","녹음 중… 편하게 말해요.":"Đang ghi âm… Hãy nói thoải mái.","받아쓰기가 중단됐어요. 녹음은 계속할 수 있어요. 종료 후 직접 입력해 주세요.":"Chép lời bị gián đoạn. Bạn vẫn có thể ghi âm rồi nhập câu sau.","받아쓰기가 시작되지 않았어요. 녹음만 진행해요.":"Không thể bắt đầu chép lời. Chỉ tiếp tục ghi âm.","마이크를 사용할 수 없어요. 주소창의 마이크 권한을 확인하거나 직접 입력해 주세요.":"Không thể dùng mic. Kiểm tra quyền mic trên thanh địa chỉ hoặc nhập trực tiếp.","녹음을 정리하고 있어요…":"Đang xử lý bản ghi…","녹음 재생을 다시 시도해 주세요.":"Hãy thử phát lại bản ghi.","다시 말할 준비가 됐어요.":"Bạn đã sẵn sàng nói lại.","먼저 녹음을 종료해 주세요.":"Hãy kết thúc ghi âm trước.","잘했어요! 연습을 기록했어요.":"Tốt lắm! Đã lưu quá trình luyện tập.","준비 시간이 끝났어요. 천천히 말해 봐요.":"Hết thời gian chuẩn bị. Hãy từ từ nói.","오늘의 기록을 저장했어요.":"Đã lưu nhật ký hôm nay.","감정 기록을 내려받았어요.":"Đã tải nhật ký cảm xúc.","교실에서의 도전을 기록했어요.":"Đã ghi nhận nhiệm vụ trong lớp.","기록을 변경했어요.":"Đã cập nhật nhật ký.","기록을 초기화했어요.":"Đã xóa dữ liệu học tập.","먼저 말하거나 답변을 입력해 주세요.":"Hãy nói hoặc nhập câu trả lời trước.",
+"받아쓰기 사용 안내":"Hướng dẫn chép lời","받아쓰기 기능은 브라우저 제공 음성 인식 서비스가 음성을 처리할 수 있어요. 원하지 않으면 녹음만 선택하거나 직접 입력해 주세요.":"Dịch vụ nhận diện giọng nói của trình duyệt có thể xử lý âm thanh. Nếu không muốn, hãy chọn chỉ ghi âm hoặc nhập trực tiếp.","동의하고 시작":"Đồng ý và bắt đầu","취소":"Hủy","학습 기록 초기화":"Xóa dữ liệu học tập","이 기기에 저장된 모든 학습 진행, 교실 미션 및 감정 기록이 삭제돼요. 내려받은 파일은 삭제되지 않아요.":"Toàn bộ tiến độ, nhiệm vụ và nhật ký lưu trên thiết bị sẽ bị xóa. Tệp đã tải xuống không bị xóa.","기록 삭제":"Xóa dữ liệu","확인":"Xác nhận","말해는 사용자가 제공한 경희 말하기 자료를 바탕으로 제작한 학습용 시제품이에요. 교재 원문은 제공된 자료의 범위에서만 사용했어요.":"말해 là sản phẩm thử nghiệm dựa trên tài liệu Kyunghee Nói do người dùng cung cấp. Chỉ sử dụng nội dung giáo trình trong phạm vi tài liệu đã cung cấp.","과별 진행 상황과 감정 기록은 이 기기의 브라우저 저장소에 저장되며, 계정이나 서버에 저장하지 않아요. 녹음 파일은 페이지에서만 재생되고 화면을 이동하면 삭제돼요.":"Tiến độ và nhật ký lưu trên trình duyệt thiết bị, không lưu vào tài khoản hoặc máy chủ. Bản ghi chỉ phát trong trang hiện tại và bị xóa khi chuyển trang.","받아쓰기는 브라우저에서 제공하는 음성 인식 서비스로 처리될 수 있어요. 일부 브라우저에서는 지원하지 않거나 인터넷 연결이 필요할 수 있어요. 받아쓰기 결과는 발음 평가가 아니며, 오류 확인은 제한된 규칙에 기반해요.":"Chép lời có thể dùng dịch vụ nhận diện giọng nói của trình duyệt. Một số trình duyệt không hỗ trợ hoặc cần Internet. Bản chép lời không phải đánh giá phát âm; kiểm tra lỗi dựa trên quy tắc hạn chế.",
+"말해 · 한국어 말하기 연습":"말해 · Luyện nói tiếng Hàn","틀려도 괜찮아요. 다시 말하면 돼요.":"Mắc lỗi không sao. Bạn có thể nói lại."
+};
+Object.assign(V,UI);
+Object.assign(V,{
+"-이에요 / -예요":"Là… (danh từ, lịch sự)","-입니다":"Là… (trang trọng)","-에서 왔어요":"Đến từ…","-에 살아요":"Sống ở…","이 사람은 …이에요":"Người này là…","-이세요 / -세요":"Dạng kính ngữ","-을/를 좋아해요":"Thích…","-았어요/었어요":"Thì quá khứ","-을까요/ㄹ까요?":"Hay là… nhé?","-고 싶어요":"Muốn…","-아/어 주세요":"Xin hãy…","-을/ㄹ 거예요":"Sẽ…","-고":"Và, rồi","-아/어서":"Vì… nên… / nối hành động","-부터":"Từ…","-아/어 봐도 돼요?":"Có thể thử… không?","더 … 거":"Cái… hơn","-을 수 있어요?":"Có thể… không?","-아/어서요":"Vì…","-은/는 지 … 됐어요":"Đã… được bao lâu","-보다":"So với…","-거든요":"Vì… (giải thích)","-씩":"Mỗi…","-는 데 좋아요":"Tốt cho việc…","-나 봐요":"Hình như…","-기로 했어요":"Đã quyết định…","-게 됐어요":"Trở nên / bắt đầu…","-아/어도 괜찮아요":"Dù… cũng không sao","-을/ㄹ지 모르겠어요":"Không biết nên…","-으려고/려고 해요":"Định…","-을/ㄹ 수도 있어요":"Cũng có thể…","-으시겠어요/시겠어요?":"Quý khách muốn…?","-을/ㄹ 만해요":"Đáng…","-더라고요":"Kể lại điều trực tiếp trải nghiệm","-아/어 보세요":"Hãy thử…","-은/ㄴ 적 있어요":"Đã từng…","-어서/아서 그런지":"Có lẽ vì…","-대요":"Nghe nói…","-는다면서요?":"Nghe nói… phải không?","-을/ㄹ까 해요":"Định thử…","-긴 하지만":"Tuy… nhưng…","-아무리 …아/어도":"Dù… đến đâu","-으려면/려면":"Nếu muốn…","-을/ㄹ 경우":"Trong trường hợp…"
+});
+})();
+window.VI["안녕하세요"]="Xin chào.";
+window.VI["나"]="Tôi / người nói";
+
+</script><script>
+/* Optional Vietnamese scaffolding. This does not alter Korean source or audio text. */
+(()=>{
+const V=window.VI;
+const key='malhae_language_v3';
+let prefs={1:'basic',2:'support'},revealed={1:false,2:false};
+try{prefs={...prefs,...JSON.parse(localStorage.getItem(key)||'{}')}}catch{}
+const allowed=['basic','support','challenge'];
+for (const y of [1,2]) if(!allowed.includes(prefs[y]))prefs[y]=y===1?'basic':'support';
+let currentYear=1;
+const visible=()=>prefs[currentYear]==='basic'||(prefs[currentYear]==='support'&&revealed[currentYear]);
+const compact=s=>s.replace(/\s+/g,' ').trim();
+function lookup(input){
+ const s=compact(input); if(!s)return '';
+ if(V[s])return V[s];
+ let m;
+ if((m=s.match(/^(\d+)과\s*·\s*(.+)$/)))return 'Bài '+m[1]+' · '+(m[2]==='안녕하세요'?'Chào hỏi':V[m[2]]||m[2]);
+ if((m=s.match(/^(\d+)과$/)))return 'Bài '+m[1];
+ if((m=s.match(/^(\d+)학년 과정으로 바꿨어요\.$/)))return 'Đã chuyển sang lộ trình năm '+m[1]+'.';
+ if((m=s.match(/^(\d+)학년\s*·\s*경희(?: 한국어)? 말하기 (\d+)(?:\s*·\s*(\d+)과)?$/)))return 'Năm '+m[1]+' · Kyunghee Nói '+m[2]+(m[3]?' · Bài '+m[3]:'');
+ if((m=s.match(/^(\d+)단계\s*·\s*(.+)$/)))return 'Mức '+m[1]+' · '+(V[m[2]]||m[2]);
+ if((m=s.match(/^교재 대화 (\d+)$/)))return 'Hội thoại giáo trình '+m[1];
+ if((m=s.match(/^질문 (\d+)(?:\s*\/\s*(\d+))?$/)))return 'Câu hỏi '+m[1]+(m[2]?' / '+m[2]:'');
+ if((m=s.match(/^대화 상대\s*·\s*(.+)$/)))return 'Đối phương · '+m[1];
+ if((m=s.match(/^(\d+)개의 미션을 완료했어요\.$/)))return 'Đã hoàn thành '+m[1]+' nhiệm vụ.';
+ if((m=s.match(/^완료한 연습 (\d+)개\s*·\s*감정 기록 (\d+)개$/)))return m[1]+' hoạt động đã hoàn thành · '+m[2]+' nhật ký cảm xúc';
+ if((m=s.match(/^불안 (\d+) → (\d+)\s*·\s*자신감 (\d+)\/5$/)))return 'Lo lắng '+m[1]+' → '+m[2]+' · Tự tin '+m[3]+'/5';
+ if((m=s.match(/^(다시 연습 완료|연습 완료)\s*·\s*(.+)$/)))return V[m[1]]+' · '+(V[m[2]]||m[2]);
+ if((m=s.match(/^(짧은 대화|대화|표현)\s*·\s*경희 말하기\s*·\s*대화 (.+)$/)))return ({'짧은 대화':'Hội thoại ngắn','대화':'Hội thoại','표현':'Mẫu câu'}[m[1]])+' · Kyunghee · '+m[2];
+ if(s==='추가 연습 대화 · 말해 · 추가 연습')return 'Hội thoại bổ sung do 말해 biên soạn';
+ if((m=s.match(/^(원문|내 문장|질문|원문에서 다시 확인할 부분):\s*(.*)$/)))return ({'원문':'Câu mẫu','내 문장':'Câu của bạn','질문':'Câu hỏi','원문에서 다시 확인할 부분':'Phần cần kiểm tra lại'}[m[1]])+': '+(V[m[2]]||m[2]);
+ if((m=s.match(/^(.+?)\s*｜\s*(.+)$/))&&(V[m[1]]||V[m[2]]))return [V[m[1]]||m[1],V[m[2]]||m[2]].join(' · ');
+ if((m=s.match(/^([🎵🌱🌳📝🧩⏱💬◎⌂✓♪📖🏁🍚🛍️]+\s*)(.+)$/u))&&V[m[2]])return V[m[2]];
+ if((m=s.match(/^(\d+)초$/)))return m[1]+' giây';
+ return '';
+}
+function augment(){
+ const root=document.body;
+ const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode(n){
+  const p=n.parentElement;
+  if(!p||!n.nodeValue.trim()||p.closest('.vi-translation,.language-tools,script,style,textarea,input,select,option,.chat-line.user,.history-item p,.speaker,.person,[contenteditable]'))return NodeFilter.FILTER_REJECT;
+  if(n.nextSibling?.nodeType===1&&n.nextSibling.classList.contains('vi-translation'))return NodeFilter.FILTER_REJECT;
+  return /[가-힣]/.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;
+ }});
+ const nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+ for(const n of nodes){let v=lookup(n.nodeValue);if(!v)continue;const span=document.createElement('span');span.className='vi-translation';span.lang='vi';span.textContent=v;n.after(span)}
+ for(const el of root.querySelectorAll('textarea[placeholder],input[placeholder]')){
+   if(!el.dataset.koPlaceholder)el.dataset.koPlaceholder=el.placeholder;
+   const k=el.dataset.koPlaceholder,v=lookup(k);const t=visible()&&v?k+' / '+v:k;if(el.placeholder!==t)el.placeholder=t;
+ }
+ for(const el of root.querySelectorAll('#lessonSelect option')){
+   if(!el.dataset.koLabel)el.dataset.koLabel=el.textContent;
+   const k=el.dataset.koLabel,v=lookup(k);const t=visible()&&v?k+' / '+v:k;if(el.textContent!==t)el.textContent=t;
+ }
+ // A dialog and recorded feedback remain in Korean; the support line is visual only.
+}
+const wrap=document.createElement('div');wrap.className='language-tools';wrap.innerHTML='<label class="language-label" for="languageMode">언어 도움</label><select id="languageMode" aria-label="언어 도움 설정"><option value="basic">기초 · Hàn–Việt</option><option value="support">성장 · Hỗ trợ khi cần</option><option value="challenge">도전 · 한국어</option></select><button type="button" id="translationToggle" class="translate-toggle" aria-pressed="false">번역 보기 · Hiện nghĩa</button>';
+document.querySelector('.top-actions').append(wrap);
+const mode=wrap.querySelector('#languageMode'),toggle=wrap.querySelector('#translationToggle'),label=wrap.querySelector('.language-label');
+function refresh(){
+ document.body.classList.toggle('show-vietnamese',visible());
+ document.body.classList.toggle('challenge-language',prefs[currentYear]==='challenge');
+ mode.value=prefs[currentYear];
+ toggle.hidden=prefs[currentYear]!=='support';
+ toggle.textContent=revealed[currentYear]?'번역 숨기기 · Ẩn nghĩa':'번역 보기 · Hiện nghĩa';
+ toggle.setAttribute('aria-pressed',String(revealed[currentYear]));
+ label.textContent=prefs[currentYear]==='basic'?'언어 도움 · Hỗ trợ ngôn ngữ':'언어 도움';
+ if(prefs[currentYear]==='challenge'){mode.options[0].textContent='기초 · 한국어와 베트남어';mode.options[1].textContent='성장 · 필요할 때 번역';mode.options[2].textContent='도전 · 한국어만';}
+ else{mode.options[0].textContent='기초 · Hàn–Việt';mode.options[1].textContent='성장 · Hỗ trợ khi cần';mode.options[2].textContent='도전 · 한국어';}
+ augment();
+}
+mode.addEventListener('change',()=>{prefs[currentYear]=mode.value;try{localStorage.setItem(key,JSON.stringify(prefs))}catch{}refresh()});
+toggle.addEventListener('click',()=>{revealed[currentYear]=!revealed[currentYear];refresh()});
+window.setLanguageYear=y=>{if(y===1||y===2)currentYear=y;refresh()};
+let pending=false;
+const observer=new MutationObserver(records=>{
+ if(pending)return;
+ if(!records.some(r=>r.type==='characterData'||[...r.addedNodes].some(n=>!(n.nodeType===1&&n.classList.contains('vi-translation')))))return;
+ pending=true;requestAnimationFrame(()=>{pending=false;augment()});
+});
+observer.observe(document.body,{childList:true,subtree:true,characterData:true});
+// Existing render calls this hook after any year, lesson or stage switch.
+try{const saved=JSON.parse(localStorage.getItem('malhae_ko_v1')||'{}');if(saved.year===2)currentYear=2}catch{}
+refresh();
+})();
+
+</script><script>
+'use strict';
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const E=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const lessonList=window.LESSONS, practice=window.PRACTICE;
+const STAGES=[['warm','🌱','말하기 준비','대화를 듣고 따라 말해요'],['express','📝','표현 연구소','내 말로 다시 표현해요'],['mistake','🧩','실수 연구소','고치고 다시 말해요'],['reflex','⏱','순발력 도전','새 질문에 답해요'],['world','💬','소통의 세계','상황 속에서 대화해요']];
+const NAV=[['home','⌂','나의 학습'],...STAGES.map(x=>x.slice(0,3)),['tasks','◎','교실 미션'],['garden','🌿','자신감 정원']];
+const KEY='malhae_ko_v1';
+let store={year:1,current:{1:'1-1',2:'2-1'},done:{},tasks:{},journal:[],history:[],errors:{}};
+try{const p=JSON.parse(localStorage.getItem(KEY)||'null');if(p&&typeof p==='object')store={...store,...p};}catch{}
+if(![1,2].includes(store.year))store.year=1;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(store));}catch{}};
+let view='home',dialogNo=0,selectedLine=0,qNo=0,reflexLevel=1,reflexNo=0,worldTurns=[],choiceNo=null,quizChoice=null,rec=null,recStream=null,recognition=null,recChunks=[],recUrl=null,player=null,recGeneration=0,recording=false,recRecorded=false,timerId=null,timerRemaining=60,toastTimer,voiceSeq=0,activeUtterance=null;
+let journalValues={before:3,after:3,conf:3,phase:'after',note:''};
+const lesson=()=>lessonList.find(l=>l.id===store.current[store.year])||lessonList.find(l=>l.year===store.year);
+const meta=()=>practice[lesson().id];
+const completed=(l,st)=>!!store.done[l.id]?.[st];
+const lessonCount=l=>STAGES.filter(s=>completed(l,s[0])).length;
+const currentDone=()=>lessonCount(lesson());
+const formatDate=d=>new Date(d).toLocaleDateString('ko-KR',{month:'long',day:'numeric'});
+const today=()=>new Date().toLocaleDateString('en-CA');
+const showToast=msg=>{const el=$('#toast');el.textContent=msg;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2400)};
+const action=(label,name,cls='btn-secondary',attrs='')=>`<button type="button" class="btn ${cls}" data-action="${name}" ${attrs}>${label}</button>`;
+const cleanAudio=()=>{
+ recGeneration++; if(rec&&rec.state!=='inactive'){try{rec.stop()}catch{}}rec=null; recording=false;
+ if(recStream)recStream.getTracks().forEach(t=>t.stop());recStream=null;
+ if(recognition){try{recognition.abort()}catch{}}recognition=null;
+ if(player){player.pause();player=null}if(recUrl)URL.revokeObjectURL(recUrl);recUrl=null;recRecorded=false;
+};
+const stopSpeech=()=>{voiceSeq++;try{speechSynthesis.cancel()}catch{}activeUtterance=null};
+function cleanup(){cleanAudio();stopSpeech();clearInterval(timerId);timerId=null;}
+function switchView(v,{keep=false}={}){if(!keep)cleanup();view=v;location.hash=v;render();window.scrollTo({top:0,behavior:'auto'});closeMenu();}
+function chooseYear(y){if(store.year===y)return;cleanup();store.year=y;save();dialogNo=0;selectedLine=0;qNo=0;reflexNo=0;worldTurns=[];choiceNo=null;quizChoice=null;timerRemaining=60;render();showToast(y+'학년 과정으로 바꿨어요.');}
+function chooseLesson(id,go='warm'){const item=lessonList.find(x=>x.id===id);if(!item)return;store.year=item.year;store.current[item.year]=id;save();dialogNo=0;selectedLine=0;qNo=0;reflexNo=0;reflexLevel=1;worldTurns=[];choiceNo=null;quizChoice=null;timerRemaining=60;switchView(go);}
+function closeMenu(){ $('#sidebar').classList.remove('open');$('.mobile-overlay')?.remove(); }
+function openMenu(){if($('#sidebar').classList.toggle('open')){const el=document.createElement('div');el.className='mobile-overlay';el.addEventListener('click',closeMenu);document.body.appendChild(el)}else closeMenu()}
+function speak(text,opts={}){
+ if(!window.speechSynthesis||!window.SpeechSynthesisUtterance){showToast('이 브라우저는 음성 재생을 지원하지 않아요.');return}
+ if(!opts.chain)stopSpeech();
+ const u=new SpeechSynthesisUtterance(text.replace(/\s*=\s*/g,' 또는 '));u.lang='ko-KR';u.rate=opts.rate||0.9;
+ const voices=speechSynthesis.getVoices(),ko=voices.find(v=>v.lang.toLowerCase().startsWith('ko'));
+ if(ko)u.voice=ko;
+ const seq=voiceSeq;activeUtterance=u;
+ u.onerror=()=>{if(seq===voiceSeq)showToast('한국어 음성 재생이 어려워요. 기기의 음성 설정을 확인해 주세요.')};
+ if(opts.end)u.onend=()=>{if(seq===voiceSeq)opts.end()};
+ try{speechSynthesis.speak(u)}catch{showToast('음성 재생을 시작할 수 없어요.')}
+}
+function playAll(){stopSpeech();const seq=voiceSeq,lines=lesson().dialogs[dialogNo]||[];let i=0;function next(){if(i>=lines.length||seq!==voiceSeq)return;const line=lines[i++];speak(line.text,{chain:true,end:next});}next()}
+function nav(){ $('#nav').innerHTML=NAV.map(([key,icon,name])=>`<button class="nav-item ${view===key?'active':''}" data-view="${key}" ${view===key?'aria-current="page"':''}><span class="ni" aria-hidden="true">${icon}</span>${name}</button>`).join('');$('#crumb').textContent=NAV.find(x=>x[0]===view)?.[2]||'나의 학습';$$('[data-year]').forEach(b=>{b.classList.toggle('active',+b.dataset.year===store.year);b.setAttribute('aria-pressed',String(+b.dataset.year===store.year))})}
+function render(){nav();const el=$('#main');if(view==='home')el.innerHTML=home();else if(view==='garden')el.innerHTML=garden();else if(view==='tasks')el.innerHTML=tasks();else el.innerHTML=study();
+ bindCurrent(); window.setLanguageYear?.(store.year); }
+function home(){
+ const year=store.year,ls=lessonList.filter(l=>l.year===year),n=ls.reduce((a,l)=>a+lessonCount(l),0),finished=ls.filter(l=>lessonCount(l)===STAGES.length).length,latest=store.journal.filter(j=>j.year===year).at(-1);
+ const l=lesson(),m=meta(),next=STAGES.find(s=>!completed(l,s[0]))?.[0]||'warm';
+ return `<section class="hero"><div class="hero-copy"><div class="eyebrow">🌱 &nbsp; 오늘도 나의 속도로</div><h1>틀려도 괜찮아.<br>한 마디 더, 말해 봐요.</h1><p>배운 표현을 내 말로 바꾸고, 실수해도 다시 말해요. 매일 한 걸음씩 한국어 말하기 자신감을 키워요.</p>${action('이어서 연습하기','resume','btn-primary',`data-stage="${next}"`)} <button class="btn btn-secondary" data-action="lessons">과 고르기</button></div><div class="hero-art" aria-hidden="true"><div class="art-sun"></div><div class="art-dot"></div><div class="art-speech">안녕하세요!</div><div class="art-speech alt">다시 말해 볼게요.</div><div class="art-leaves">🌿</div></div></section>
+ <div class="stats"><div class="card stat"><div class="stat-icon">📖</div><div><div class="value">${finished} / 10</div><div class="label">완료한 과</div></div></div><div class="card stat"><div class="stat-icon">🏁</div><div><div class="value">${n} / 50</div><div class="label">완료한 연습</div></div></div><div class="card stat"><div class="stat-icon">🌿</div><div><div class="value">${latest?latest.conf+' / 5':'—'}</div><div class="label">최근 자신감</div></div></div></div>
+ <section class="section"><div class="section-heading"><div><h2>나의 학습 과정</h2><p>배우는 단계에 맞는 교재를 선택하세요.</p></div></div><div class="course-strip">
+ <button class="course-choice ${year===1?'active':''}" data-year="1"><span class="art">🌱</span><div><strong>1학년 · 경희 말하기 1</strong><small>기초 표현부터 차근차근</small></div><i></i></button>
+ <button class="course-choice ${year===2?'active':''}" data-year="2"><span class="art">🌳</span><div><strong>2학년 · 경희 말하기 3</strong><small>자연스럽게 생각을 표현하기</small></div><i></i></button></div></section>
+ <section class="section" id="lesson-section"><div class="section-heading"><div><h2>주제별 말하기</h2><p>${year}학년 · ${year===1?'경희 말하기 1':'경희 한국어 말하기 3'}</p></div><span class="right-note">총 10과</span></div><div class="lesson-grid">${ls.map(x=>{const p=practice[x.id],c=lessonCount(x);return `<button class="lesson-card" data-lesson="${x.id}"><div class="lc-top"><span class="lesson-icon">${p.icon}</span><span class="num">${x.no}과${c===5?' · 완료':''}</span></div><h3>${E(x.title)}</h3><p>${E(p.goal)}</p><div class="lesson-progress"><div class="progress"><span style="width:${c/5*100}%"></span></div><small>${c}/5</small></div></button>`}).join('')}</div></section>
+ <section class="section"><div class="section-heading"><div><h2>한 주제, 다섯 가지 연습</h2><p>쉬운 말부터 실제 대화까지, 순서대로 연습해 보세요.</p></div></div><div class="path-wrap">${STAGES.map(s=>`<button class="path-item" data-view="${s[0]}"><span>${s[1]}</span><strong>${s[2]}</strong></button>`).join('')}</div></section>`;
+}
+function selector(){return `<select id="lessonSelect" class="lesson-select" aria-label="학습할 과 선택">${lessonList.filter(x=>x.year===store.year).map(x=>`<option value="${x.id}" ${lesson().id===x.id?'selected':''}>${x.no}과 · ${E(x.title)}</option>`).join('')}</select>`}
+function header(title,desc){return `<div class="page-title"><div><div class="eyebrow">${store.year}학년 · ${store.year===1?'경희 말하기 1':'경희 말하기 3'} · ${lesson().no}과</div><h1>${title}</h1><p>${desc}</p></div>${selector()}</div>`}
+function stepnav(){return `<div class="stepnav" aria-label="학습 단계">${STAGES.map((s,i)=>`<button class="step-btn ${s[0]===view?'active':''} ${completed(lesson(),s[0])?'done':''}" data-view="${s[0]}"><span class="dot">${completed(lesson(),s[0])?'✓':i+1}</span>${s[2]}</button>`).join('')}</div>`}
+function aside(){
+ let p=meta(),l=lesson();
+ return `<div class="right-col"><article class="card"><div class="aside-title">핵심 어휘</div><ul class="vocab-list">${p.words.map(w=>{const [word,def]=w.split('｜');return `<li><div><strong>${E(word)}</strong><small>${E(def)}</small></div><button class="word-audio" data-speak="${E(word)}" aria-label="${E(word)} 듣기">♪</button></li>`}).join('')}</ul></article><article class="card"><div class="aside-title">핵심 문법</div>${p.grammar.map(w=>{const [g,ex]=w.split('｜');return `<div class="grammar-card"><strong>${E(g)}</strong>${E(ex)}</div>`}).join('')}</article><article class="card"><div class="aside-title">나의 학습 진행</div><div class="progress" style="margin-top:12px"><span style="width:${currentDone()/5*100}%"></span></div><div class="steps-list">${STAGES.map((s,i)=>`<button class="steps-item ${completed(l,s[0])?'complete':''}" data-view="${s[0]}"><span class="stepcheck">${completed(l,s[0])?'✓':i+1}</span><span>${s[0]===view?'<strong>'+s[2]+'</strong>':s[2]}</span></button>`).join('')}</div></article></div>`;
+}
+function recorder(expected=''){
+ return `<div class="recorder"><div class="row"><strong>나의 말하기 연습</strong></div><div class="record-actions"><button class="btn btn-secondary btn-small" id="recordBtn" data-action="record"><span class="record-dot"></span> 녹음 시작</button><button class="btn btn-quiet btn-small" id="transcribeBtn" data-action="transcribe">녹음과 받아쓰기</button><button class="btn btn-secondary btn-small" id="playBtn" data-action="play-record" disabled>내 목소리 듣기</button></div><div class="rec-status" id="recStatus" aria-live="polite">녹음하거나 한국어로 답변을 직접 입력할 수 있어요.</div><label for="answer">내 답변 / 받아쓰기</label><textarea id="answer" placeholder="여기에 한국어로 말한 내용을 적어 보세요." spellcheck="false"></textarea><div class="record-actions">${action(expected?'문장 비교하기':'내 답변 확인하기','check','btn-primary btn-small')}${action('다시 연습','reset-answer','btn-secondary btn-small')}</div><div class="feedback" id="feedback" aria-live="polite"></div><p class="privacy-note">녹음 내용은 현재 화면에서만 재생돼요. 받아쓰기는 브라우저 음성 서비스에서 처리될 수 있어요. 발음 점수는 제공하지 않아요.</p></div>`
+}
+function hints(ex){return `<div class="hints">${action('표현 힌트','show-hint','btn-quiet btn-small')}${action('예시 답변','show-example','btn-quiet btn-small')}${action('질문 듣기','ask-audio','btn-secondary btn-small')}</div><div class="hint-panel" id="hintPanel">${meta().grammar.map(g=>E(g)).join('<br>')}</div><div class="hint-panel" id="examplePanel"><strong>예시</strong><br>${E(ex)}</div>`}
+function finishButtons(){let i=STAGES.findIndex(s=>s[0]===view),next=STAGES[i+1];return `<div class="footer-actions"><button class="btn btn-secondary" data-view="home">과 목록</button><button class="btn btn-primary" data-action="finish">${completed(lesson(),view)?'다시 연습 완료':'연습 완료'}${next?' · '+next[2]:' · 교실 미션'}</button></div>`;}
+function warm(){
+ const l=lesson();dialogNo=Math.max(0,Math.min(dialogNo,l.dialogs.length-1));const lines=l.dialogs[dialogNo],info=l.dialogMeta[dialogNo];selectedLine=Math.max(0,Math.min(selectedLine,lines.length-1));
+ const groups=[...new Set(l.dialogMeta.map(d=>d.source))];
+ const groupTabs=groups.map(g=>{const i=l.dialogMeta.findIndex(m=>m.source===g);return `<button class="${info.source===g?'active':''}" data-dialog="${i}" aria-pressed="${info.source===g}">${g===null?'추가 연습':'교재 대화 '+g}</button>`}).join('');
+ const subTabs=l.dialogMeta.map((m,i)=>({m,i})).filter(({m})=>m.source===info.source);
+ const sourceLabel=info.source===null?'말해 · 추가 연습':`경희 말하기 · 대화 ${info.source}${info.part?' ('+info.part+'/'+subTabs.length+')':''}`;
+ const speakers=[...new Set(lines.map(line=>line.speaker))];
+ return `<article class="card study-card"><div class="tag">첫 번째 연습</div><h2 style="margin-top:8px">상황에 맞게 듣고 따라 말해요</h2><p>교재의 대화와 짧은 상황별 표현을 구분해서 연습하세요.</p><div class="segmented" aria-label="교재 대화 선택">${groupTabs}</div>${subTabs.length>1?`<div class="scenario-selector"><strong>상황 선택</strong><div class="segmented" aria-label="세부 상황 선택">${subTabs.map(({m,i})=>`<button class="${i===dialogNo?'active':''}" data-dialog="${i}" aria-pressed="${i===dialogNo}">${E(m.title)}</button>`).join('')}</div></div>`:''}<div class="scenario-context"><div class="scenario-kicker">${E(info.kind)} · ${E(sourceLabel)}</div><h3>${E(info.title)}</h3><p>${E(info.context)}</p></div><div class="dialogue-header"><strong>${info.kind==='표현'?'표현 듣기':'이 상황의 대화'}</strong><div>${action(info.kind==='표현'?'표현 듣기':'이 대화 전체 듣기','play-all','btn-secondary btn-small')} ${action('정지','stop-speech','btn-quiet btn-small')}</div></div><div class="dialogue">${lines.map((line,i)=>`<div class="turn ${speakers.indexOf(line.speaker)%2?'alt':''} ${selectedLine===i?'active':''}"><div class="speaker">${E(line.speaker.length>3?line.speaker.slice(0,2):line.speaker)}</div><div class="bubble"><span class="person">${E(line.speaker)}</span>${E(line.text)}<div class="bubble-controls"><button class="inline-btn" data-speak="${E(line.text)}">♪ 듣기</button><button class="inline-btn" data-line="${i}">${selectedLine===i?'선택됨':'따라 말하기'}</button></div>${line.alternative?`<div class="alternate-expression"><small>같은 뜻의 표현</small><span>${E(line.alternative)} <button class="inline-btn" data-speak="${E(line.alternative)}">♪ 듣기</button></span></div>`:''}</div></div>`).join('')}</div><div class="highlight" style="margin-top:17px"><small>따라 말할 문장</small>${E(lines[selectedLine].text)} <button class="inline-btn" data-speak="${E(lines[selectedLine].text)}">♪</button></div>${recorder(lines[selectedLine].text)}<div class="scenario-navigation">${dialogNo>0?`<button class="btn btn-secondary btn-small" data-dialog="${dialogNo-1}">이전 상황</button>`:'<span></span>'}<span>${dialogNo+1} / ${l.dialogs.length}</span>${dialogNo<l.dialogs.length-1?`<button class="btn btn-secondary btn-small" data-dialog="${dialogNo+1}">다음 상황</button>`:'<span></span>'}</div>${finishButtons()}</article>`
+}
+function express(){const p=meta();qNo=Math.max(0,Math.min(qNo,p.questions.length-1));return `<article class="card study-card"><div class="tag">두 번째 연습</div><h2 style="margin-top:8px">같은 주제, 나만의 표현</h2><p>대화에서 배운 표현을 활용하되, 답을 외우지 말고 직접 만들어 보세요.</p><div class="segmented">${p.questions.map((q,i)=>`<button class="${qNo===i?'active':''}" data-question="${i}">질문 ${i+1}</button>`).join('')}</div><div class="highlight"><small>질문 ${qNo+1} / ${p.questions.length}</small><div class="question">${E(p.questions[qNo])}</div></div>${hints(p.examples[qNo])}${recorder()}<div class="notice">예시와 다른 답변도 괜찮아요. 내 생각을 말했는지, 배운 표현을 써 봤는지 확인해 보세요.</div>${finishButtons()}</article>`}
+function mistake(){let p=meta(), saved=(store.errors[lesson().id]||[]);const options=lesson().no%2?[["a",p.wrong],["b",p.right]]:[["b",p.right],["a",p.wrong]];return `<article class="card study-card"><div class="tag">세 번째 연습</div><h2 style="margin-top:8px">실수해도 다시 말할 수 있어요</h2><p>이번 과에서 자주 헷갈리는 표현을 살펴보고 더 자연스럽게 바꿔 보세요.</p><div class="mistake-card"><div class="small">이 표현을 살펴보세요.</div><div class="wrong-preview">${E(p.wrong)}</div><div class="choice-list">${options.map(([key,phrase])=>`<button class="choice ${quizChoice===key?(key==='b'?'selected good':'selected try'):''}" data-quiz="${key}">${E(phrase)}</button>`).join('')}</div><div id="quizFeedback">${quizChoice? `<div class="feedback-box"><h3>${quizChoice==='b'?'좋아요! 원리를 이해했어요.':'괜찮아요. 이렇게 바꿔 봐요.'}</h3><p>${E(p.why)}</p><div class="correct">${E(p.right)}</div></div>`:''}</div></div><h3>고친 문장을 내 목소리로 말해요.</h3><div class="highlight">${E(p.right)} <button class="inline-btn" data-speak="${E(p.right)}">♪ 듣기</button></div>${recorder(p.right)}<div class="section"><h3>막혔을 때 쓰는 표현</h3>${[['잠시만 생각해 볼게요.','조금 시간이 필요할 때'],['다시 말해 볼게요.','실수하고 다시 시작할 때'],['제가 잘못 말했어요.','뜻을 바꾸어 설명할 때'],['다른 말로 설명해 볼게요.','단어를 잘 모를 때']].map(([a,b])=>`<div class="phrase"><div><strong>${a}</strong><small>${b}</small></div><button class="word-audio" data-speak="${a}" aria-label="표현 듣기">♪</button></div>`).join('')}</div>${saved.length?`<div class="section"><h3>내가 확인한 표현</h3>${saved.slice(-5).map(s=>`<div class="grammar-card"><strong>${E(s.right)}</strong>${E(s.why)}</div>`).join('')}</div>`:''}${finishButtons()}</article>`}
+const LEVELS=[['차근차근',60,'힌트와 충분한 시간'],['도움 줄이기',30,'가벼운 힌트'],['짧은 준비',15,'질문만 확인'],['즉석 대답',0,'준비 시간 없이']];
+function reflexQuestion(){const p=meta();return p.questions[reflexNo%p.questions.length];}
+function reflex(){const p=meta(),lv=LEVELS[reflexLevel-1];return `<article class="card study-card"><div class="tag">네 번째 연습</div><h2 style="margin-top:8px">준비 시간을 조금씩 줄여요</h2><p>내가 편한 단계로 시작하고 익숙해지면 다음 단계에 도전해요.</p><div class="segmented">${LEVELS.map((q,i)=>`<button class="${reflexLevel===i+1?'active':''}" data-level="${i+1}">${i+1}단계 · ${q[0]}</button>`).join('')}</div><div class="highlight"><small>오늘의 질문</small><div class="question">${E(reflexQuestion())}</div><button class="inline-btn" data-speak="${E(reflexQuestion())}">♪ 질문 듣기</button></div><div class="timer"><div class="timer-display" id="timerDisplay">${lv[1]===0?'즉석':String(timerRemaining).padStart(2,'0')+'초'}</div><div><strong>${lv[2]}</strong><div class="small">시간이 지나도 언제든 말할 수 있어요.</div><div class="record-actions">${lv[1]?action('준비 시작','timer-start','btn-primary btn-small')+action('일시 정지','timer-pause','btn-secondary btn-small'):''}${action('다른 질문','new-reflex','btn-secondary btn-small')}</div></div></div>${reflexLevel<=2?hints(p.examples[reflexNo%p.examples.length]):''}${recorder()}<div class="notice">시간을 넘겼다고 실패한 것은 아니에요. 생각이 나면 천천히 계속 말해 보세요.</div>${finishButtons()}</article>`}
+function world(){const p=meta(),q=worldTurns.length,finished=q>=p.roleQuestions.length;
+ return `<article class="card study-card"><div class="tag">다섯 번째 연습</div><h2 style="margin-top:8px">상황 속에서 대화해요</h2><p>미리 준비된 역할 대화의 질문에 내 말로 답해 보세요.</p><div class="highlight" style="margin-top:15px"><small>상황</small>${E(p.scene)}</div><div class="chat-area">${worldTurns.map((t,i)=>`<div class="chat-line"><span class="chat-label">대화 상대</span>${E(p.roleQuestions[i])}</div><div class="chat-line user"><span class="chat-label">나</span>${E(t)}</div>`).join('')}${finished?'<div class="chat-line"><span class="chat-label">대화 상대</span>잘했어요! 오늘도 한 걸음 나아갔어요.</div>':`<div class="chat-line"><span class="chat-label">대화 상대 · ${q+1}/${p.roleQuestions.length}</span>${E(p.roleQuestions[q])}<br><button class="inline-btn" data-speak="${E(p.roleQuestions[q])}">♪ 듣기</button></div>`}</div>${finished?`<div class="complete-banner">대화를 끝까지 이어 갔어요. 내 말로 표현했다는 점을 기억해요.</div>${action('대화 다시 시작','world-reset','btn-secondary')}${finishButtons()}`:`<div class="hints">${action('표현 힌트','show-hint','btn-quiet btn-small')}</div><div class="hint-panel" id="hintPanel">${p.grammar.map(g=>E(g)).join('<br>')}</div>${recorder()}<div class="footer-actions">${action('답변하고 계속하기','world-next','btn-primary')}</div>`}</article>`
+}
+function study(){const l=lesson(),p=meta();const content={warm,express,mistake,reflex,world}[view]();return header(l.no+'과 · '+E(l.title),p.goal)+stepnav()+`<div class="study-grid"><div class="stack">${content}</div>${aside()}</div>`}
+function allTasks(){return [meta().mission,'수업에서 한 번 이상 자발적으로 말하기','배운 새로운 표현을 한 번 사용하기','실수해도 멈추지 않고 다시 말하기'];}
+function tasks(){const l=lesson(),list=allTasks(),d=store.tasks[l.id]||{},n=list.filter((s,i)=>d[i]).length;return header('교실 미션','온라인에서 연습한 내용을 실제 수업에서 사용해 보세요.')+`<div class="journal-grid"><article class="card"><div class="tag">${l.no}과 · ${E(l.title)}</div><h2 style="margin-top:9px">오늘의 작은 도전</h2><p style="margin-top:5px">한 가지씩 해도 충분해요. 실제로 실천한 활동만 표시하세요.</p><div class="progress" style="margin-top:20px"><span style="width:${n/4*100}%"></span></div><div class="small" style="margin-top:6px">${n}개의 미션을 완료했어요.</div><div class="task-list">${list.map((t,i)=>`<label class="task-row ${d[i]?'checked':''}"><input type="checkbox" data-task="${i}" ${d[i]?'checked':''}><strong>${E(t)}</strong></label>`).join('')}</div><div class="footer-actions">${action('자신감 기록하기','goto-garden','btn-primary')}</div></article><article class="card"><h3>수업에 연결하는 연습</h3><p style="font-size:14px;margin-top:10px">수업 전에 말하기를 한 번 연습하고, 수업 중에 직접 말해 봐요. 완벽하지 않아도 내 생각을 표현했다면 성공이에요.</p><div class="highlight" style="margin-top:20px"><small>오늘의 표현</small>다시 말해 볼게요.</div><div style="margin-top:12px"><button class="btn btn-secondary" data-speak="다시 말해 볼게요.">♪ 표현 듣기</button></div></article></div>`;}
+function garden(){const ls=lessonList.filter(l=>l.year===store.year),n=ls.reduce((a,l)=>a+lessonCount(l),0),hist=store.journal.filter(h=>h.year===store.year),recent=hist.slice(-5).reverse(),level=Math.min(5,Math.floor(n/5)+(n>0?1:0)),latest=hist.at(-1);
+return header('자신감 정원','나의 감정과 연습을 기록해요. 다른 사람과 비교하지 않아요.')+`<div class="journal-grid"><article class="card"><h2>오늘의 말하기 기록</h2><p style="font-size:14px;margin-top:5px">연습 전후에 느낀 불안과 자신감을 기록하세요.</p><div class="form-line"><label for="before">연습 전 불안 <strong id="beforeVal">${journalValues.before}/5</strong></label><input type="range" id="before" min="1" max="5" value="${journalValues.before}" data-journal="before"><div class="range-label"><span>거의 없어요</span><span>매우 불안해요</span></div></div><div class="form-line"><label for="after">연습 후 불안 <strong id="afterVal">${journalValues.after}/5</strong></label><input type="range" id="after" min="1" max="5" value="${journalValues.after}" data-journal="after"><div class="range-label"><span>거의 없어요</span><span>매우 불안해요</span></div></div><div class="form-line"><label for="conf">지금의 자신감 <strong id="confVal">${journalValues.conf}/5</strong></label><input type="range" id="conf" min="1" max="5" value="${journalValues.conf}" data-journal="conf"><div class="range-label"><span>아직 어려워요</span><span>자신 있어요</span></div></div><div class="form-line"><label for="note">오늘 새로 시도한 것</label><textarea id="note" placeholder="어떤 말을 해 봤나요? 다음에는 무엇을 시도하고 싶나요?">${E(journalValues.note)}</textarea></div>${action('기록 저장','save-journal','btn-primary')}</article><article class="card"><h2>나만의 작은 정원</h2><div class="garden" aria-label="연습 진행에 따라 자라는 정원">${Array.from({length:5},(_,i)=>`<span class="plant ${i>=level?'empty':''}">${i<level?(i>=3?'🌻':'🌿'):'🌱'}</span>`).join('')}</div><p class="small" style="margin-top:12px">완료한 연습 ${n}개 · 감정 기록 ${hist.length}개</p><div class="progress" style="margin-top:8px"><span style="width:${n/50*100}%"></span></div><div class="section" style="margin-top:20px"><h3>최근 기록</h3><div class="history">${recent.length?recent.map(h=>`<div class="history-item"><strong>${formatDate(h.date)} · ${E(lessonList.find(l=>l.id===h.lesson)?.title||'연습')}</strong><p>불안 ${h.before} → ${h.after} · 자신감 ${h.conf}/5</p>${h.note?`<p>${E(h.note)}</p>`:''}</div>`).join(''):'<div class="empty">첫 기록을 남겨 보세요.</div>'}</div></div><div class="footer-actions">${action('기록 내려받기','export','btn-secondary btn-small')}${action('기록 초기화','reset-data','btn-quiet btn-small')}</div><p class="privacy-note">기록은 이 기기의 브라우저에만 저장돼요. 내려받은 자료에는 이름과 녹음 파일이 포함되지 않아요.</p></article></div>`}
+function setStatus(t){const e=$('#recStatus');if(e)e.textContent=t}
+function recButtons(state){const b=$('#recordBtn'),t=$('#transcribeBtn'),p=$('#playBtn');if(!b||!t)return;b.innerHTML=state?'■ 녹음 종료':'<span class="record-dot"></span> 녹음 시작';b.classList.toggle('record-active',state);t.disabled=state;if(p)p.disabled=state||!recUrl;}
+async function startRecord(withText){
+ if(recording){stopRecord();return}
+ if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){setStatus('이 기기는 녹음을 지원하지 않아요. 아래에 직접 입력해 주세요.');return}
+ cleanAudio();let gen=recGeneration,SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(withText&&!SR){setStatus('이 브라우저는 받아쓰기를 지원하지 않아요. 녹음만 할 수 있어요.');withText=false;}
+ try{
+  recStream=await navigator.mediaDevices.getUserMedia({audio:true});
+  if(gen!==recGeneration){recStream.getTracks().forEach(t=>t.stop());recStream=null;return}
+  recChunks=[];rec=new MediaRecorder(recStream);
+  rec.ondataavailable=e=>{if(e.data.size)recChunks.push(e.data)};
+  rec.onstop=()=>{if(gen!==recGeneration)return;const blob=new Blob(recChunks,{type:rec.mimeType||'audio/webm'});recUrl=URL.createObjectURL(blob);recRecorded=blob.size>0;player=new Audio(recUrl);recording=false;recStream?.getTracks().forEach(t=>t.stop());recStream=null;recButtons(false);setStatus('녹음을 마쳤어요. 내 목소리를 듣거나 받아쓰기 내용을 확인해 보세요.');};
+  rec.start();recording=true;recButtons(true);setStatus(withText?'녹음 및 받아쓰기 중… 편하게 말해요.':'녹음 중… 편하게 말해요.');
+  if(withText){
+   recognition=new SR();recognition.lang='ko-KR';recognition.continuous=true;recognition.interimResults=true;
+   let final='',old=$('#answer')?.value||'';
+   recognition.onresult=e=>{if(gen!==recGeneration)return;let temp='';for(let i=e.resultIndex;i<e.results.length;i++){let a=e.results[i][0].transcript;if(e.results[i].isFinal)final+=a+' ';else temp+=a}if($('#answer'))$('#answer').value=(old?old+' ':'')+final+temp;};
+   recognition.onerror=e=>{if(gen===recGeneration&&recording)setStatus('받아쓰기가 중단됐어요. 녹음은 계속할 수 있어요. 종료 후 직접 입력해 주세요.');};
+   try{recognition.start()}catch{setStatus('받아쓰기가 시작되지 않았어요. 녹음만 진행해요.')}
+  }
+ }catch(e){if(gen!==recGeneration)return;recStream?.getTracks().forEach(t=>t.stop());recStream=null;recButtons(false);setStatus('마이크를 사용할 수 없어요. 주소창의 마이크 권한을 확인하거나 직접 입력해 주세요.')}
+}
+function stopRecord(){if(!recording)return;if(recognition){try{recognition.stop()}catch{}recognition=null}if(rec&&rec.state!=='inactive'){try{rec.stop()}catch{}};recording=false;recButtons(false);setStatus('녹음을 정리하고 있어요…')}
+function playRecord(){if(!player||!recUrl)return;if(!player.paused){player.pause();$('#playBtn').textContent='내 목소리 듣기';return}player.play().then(()=>{if($('#playBtn'))$('#playBtn').textContent='재생 정지'}).catch(()=>setStatus('녹음 재생을 다시 시도해 주세요.'));player.onended=()=>{if($('#playBtn'))$('#playBtn').textContent='내 목소리 듣기'}}
+const normalize=s=>String(s).normalize('NFC').replace(/[^\p{L}\p{N}]/gu,'').toLowerCase();
+function wordDiff(expected,answer){
+ const normWords=s=>String(s).normalize('NFC').replace(/[^\p{L}\p{N}\s]/gu,' ').trim().split(/\s+/).filter(Boolean);
+ const a=normWords(expected),b=normWords(answer),dp=Array.from({length:a.length+1},()=>Array(b.length+1).fill(0));
+ for(let i=1;i<=a.length;i++)for(let j=1;j<=b.length;j++)dp[i][j]=a[i-1]===b[j-1]?dp[i-1][j-1]+1:Math.max(dp[i-1][j],dp[i][j-1]);
+ let i=a.length,j=b.length,matched=new Set();while(i&&j){if(a[i-1]===b[j-1]){matched.add(i-1);i--;j--}else if(dp[i-1][j]>=dp[i][j-1])i--;else j--}
+ return a.filter((x,k)=>!matched.has(k)).slice(0,7)
+}
+function expectedText(){return view==='warm'?lesson().dialogs[dialogNo][selectedLine].text:view==='mistake'?meta().right:''}
+function activeQuestion(){if(view==='express')return meta().questions[qNo];if(view==='reflex')return reflexQuestion();if(view==='world')return meta().roleQuestions[worldTurns.length]||'';return expectedText()}
+function checkAnswer(){
+ const val=$('#answer')?.value.trim()||'', out=$('#feedback');if(!out)return;
+ if(!val){out.innerHTML='<div class="feedback-box"><h3>먼저 말하거나 직접 입력해 주세요.</h3><p>짧은 표현도 좋아요. 녹음만 했다면 내 목소리를 들어 보고 문장을 적어 보세요.</p></div>';return}
+ const expected=expectedText(),p=meta();let msg='';
+ if(expected){
+  if(normalize(expected)===normalize(val)){msg='<h3>받아쓰기 문장이 원문과 같아요.</h3><p>한 번 더 소리 내어 말하며 리듬과 억양을 확인해 보세요.</p>'}
+  else {const diff=wordDiff(expected,val);msg='<h3>다시 확인할 표현이 있어요.</h3><p>원문과 입력한 문장을 나란히 확인하세요.</p><div class="correct">원문: '+E(expected)+'</div><div class="correct">내 문장: '+E(val)+'</div>'+(diff.length?'<p>원문에서 다시 확인할 부분: '+E(diff.join(' · '))+'</p>':'')+'<p class="warn">인식 결과의 차이는 실제 발음 오류와 다를 수 있어요.</p>'}
+ }else{
+  const errors=[];const norm=normalize(val);
+  if(norm.includes(normalize(p.wrong))&&normalize(p.wrong)!==normalize(p.right))errors.push({right:p.right,why:p.why});
+  if(/학교를\s*공부해요/.test(val))errors.push({right:'학교에서 공부해요.',why:'행동이 일어나는 장소에는 ‘에서’를 사용해요.'});
+  if(/학생예요/.test(val)&&!errors.some(e=>e.right.includes('학생이에요')))errors.push({right:'학생이에요.',why:'받침이 있는 명사에는 ‘이에요’를 붙여요.'});
+  if(errors.length){msg='<h3>좋아요. 이 표현을 다시 살펴볼까요?</h3>'+errors.map(e=>`<p>${E(e.why)}</p><div class="correct">${E(e.right)}</div>`).join('');store.errors[lesson().id]=[...(store.errors[lesson().id]||[]),...errors].slice(-15);save()}
+  else {msg='<h3>내 말로 답변을 만들었어요!</h3><p>다음 항목을 스스로 확인해 보세요.</p><ul style="font-size:14px;margin:6px 0;padding-left:22px"><li>질문에 맞는 내용을 전달했나요?</li><li>배운 표현을 한 가지 이상 사용했나요?</li><li>이유나 세부 정보를 더 말할 수 있나요?</li></ul><p class="warn">등록된 오류 규칙에서 뚜렷한 문제를 찾지 못했어요. 문법과 의미 전체의 정확성을 보장하지는 않아요.</p>';}
+  msg+='<p>질문: '+E(activeQuestion())+'</p>';
+ }
+ out.innerHTML='<div class="feedback-box">'+msg+'<p class="small">맞춤법과 의미는 교재, 선생님의 피드백과 함께 확인해 주세요.</p></div>';
+ store.history.push({date:new Date().toISOString(),year:store.year,lesson:lesson().id,stage:view});if(store.history.length>1200)store.history.shift();save();
+}
+function resetAnswer(){cleanAudio();if($('#answer'))$('#answer').value='';if($('#feedback'))$('#feedback').innerHTML='';recButtons(false);setStatus('다시 말할 준비가 됐어요.')}
+function finish(){if(recording){showToast('먼저 녹음을 종료해 주세요.');return}store.done[lesson().id]??={};store.done[lesson().id][view]=true;store.history.push({date:new Date().toISOString(),year:store.year,lesson:lesson().id,stage:view,complete:true});save();let i=STAGES.findIndex(s=>s[0]===view);showToast('잘했어요! 연습을 기록했어요.');switchView(STAGES[i+1]?.[0]||'tasks')}
+function updateTimer(){let d=$('#timerDisplay');if(d)d.textContent=LEVELS[reflexLevel-1][1]?String(timerRemaining).padStart(2,'0')+'초':'즉석'}
+function startTimer(){if(timerId||!LEVELS[reflexLevel-1][1])return;if(timerRemaining<=0)timerRemaining=LEVELS[reflexLevel-1][1];updateTimer();timerId=setInterval(()=>{timerRemaining=Math.max(0,timerRemaining-1);updateTimer();if(timerRemaining<=0){clearInterval(timerId);timerId=null;showToast('준비 시간이 끝났어요. 천천히 말해 봐요.')}},1000)}
+function saveJournal(){const note=$('#note')?.value||'';store.journal.push({date:new Date().toISOString(),year:store.year,lesson:lesson().id,before:journalValues.before,after:journalValues.after,conf:journalValues.conf,note:note.slice(0,1000)});save();journalValues.note='';render();showToast('오늘의 기록을 저장했어요.')}
+function exportData(){const csv=[['날짜','학년','과','연습 전 불안','연습 후 불안','자신감'],...store.journal.map(h=>[h.date,h.year,lessonList.find(l=>l.id===h.lesson)?.no||'',h.before,h.after,h.conf])].map(r=>r.join(',')).join('\n');const blob=new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='말해-나의-감정기록.csv';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1500);showToast('감정 기록을 내려받았어요.')}
+function modal(body){let d=$('#modal');d.innerHTML=body;d.showModal()}
+function privacy(){modal('<h2>개인정보 및 이용 안내</h2><p>말해는 사용자가 제공한 경희 말하기 자료를 바탕으로 제작한 학습용 시제품이에요. 교재 원문은 제공된 자료의 범위에서만 사용했어요.</p><p>과별 진행 상황과 감정 기록은 이 기기의 브라우저 저장소에 저장되며, 계정이나 서버에 저장하지 않아요. 녹음 파일은 페이지에서만 재생되고 화면을 이동하면 삭제돼요.</p><p>받아쓰기는 브라우저에서 제공하는 음성 인식 서비스로 처리될 수 있어요. 일부 브라우저에서는 지원하지 않거나 인터넷 연결이 필요할 수 있어요. 받아쓰기 결과는 발음 평가가 아니며, 오류 확인은 제한된 규칙에 기반해요.</p><button class="btn btn-primary" data-action="close-modal">확인</button>')}
+function bindCurrent(){const sel=$('#lessonSelect');if(sel)sel.onchange=e=>chooseLesson(e.target.value,view);$$('[data-journal]').forEach(r=>r.oninput=()=>{journalValues[r.dataset.journal]=+r.value;$('#'+r.dataset.journal+'Val').textContent=r.value+'/5'});const note=$('#note');if(note)note.oninput=()=>journalValues.note=note.value;$$('[data-task]').forEach(c=>c.onchange=()=>{store.tasks[lesson().id]??={};store.tasks[lesson().id][c.dataset.task]=c.checked;save();render();showToast(c.checked?'교실에서의 도전을 기록했어요.':'기록을 변경했어요.')})}
+document.addEventListener('click',e=>{
+ const year=e.target.closest('[data-year]');if(year){chooseYear(+year.dataset.year);return}
+ const l=e.target.closest('[data-lesson]');if(l){chooseLesson(l.dataset.lesson);return}
+ const v=e.target.closest('[data-view]');if(v){switchView(v.dataset.view);return}
+ const d=e.target.closest('[data-dialog]');if(d){cleanup();dialogNo=+d.dataset.dialog;selectedLine=0;render();return}
+ const li=e.target.closest('[data-line]');if(li){cleanup();selectedLine=+li.dataset.line;render();return}
+ const q=e.target.closest('[data-question]');if(q){cleanup();qNo=+q.dataset.question;render();return}
+ const lv=e.target.closest('[data-level]');if(lv){cleanup();reflexLevel=+lv.dataset.level;timerRemaining=LEVELS[reflexLevel-1][1];render();return}
+ const quiz=e.target.closest('[data-quiz]');if(quiz){quizChoice=quiz.dataset.quiz;$$('.choice').forEach(b=>{b.classList.remove('selected','good','try');if(b.dataset.quiz===quizChoice)b.classList.add('selected',quizChoice==='b'?'good':'try')});$('#quizFeedback').innerHTML=`<div class="feedback-box"><h3>${quizChoice==='b'?'좋아요! 원리를 이해했어요.':'괜찮아요. 이렇게 바꿔 봐요.'}</h3><p>${E(meta().why)}</p><div class="correct">${E(meta().right)}</div></div>`;return}
+ const sp=e.target.closest('[data-speak]');if(sp){speak(sp.dataset.speak);return}
+ const a=e.target.closest('[data-action]');if(!a)return;
+ switch(a.dataset.action){
+ case 'resume':switchView(a.dataset.stage||'warm');break;
+ case 'lessons':$('#lesson-section')?.scrollIntoView({behavior:'smooth',block:'start'});break;
+ case 'play-all':playAll();break;
+ case 'stop-speech':stopSpeech();break;
+ case 'record':recording?stopRecord():startRecord(false);break;
+ case 'transcribe':if(!recording){if(!store.transcribeConsent)modal('<h2>받아쓰기 사용 안내</h2><p>받아쓰기 기능은 브라우저 제공 음성 인식 서비스가 음성을 처리할 수 있어요. 원하지 않으면 녹음만 선택하거나 직접 입력해 주세요.</p><div class="record-actions"><button class="btn btn-primary" data-action="accept-transcribe">동의하고 시작</button><button class="btn btn-secondary" data-action="close-modal">취소</button></div>');else startRecord(true)}break;
+ case 'accept-transcribe':store.transcribeConsent=true;save();$('#modal').close();startRecord(true);break;
+ case 'play-record':playRecord();break;
+ case 'check':checkAnswer();break;
+ case 'reset-answer':resetAnswer();break;
+ case 'show-hint':$('#hintPanel')?.classList.toggle('show');break;
+ case 'show-example':$('#examplePanel')?.classList.toggle('show');break;
+ case 'ask-audio':speak(activeQuestion());break;
+ case 'finish':finish();break;
+ case 'timer-start':startTimer();break;
+ case 'timer-pause':clearInterval(timerId);timerId=null;break;
+ case 'new-reflex':cleanup();reflexNo=(reflexNo+1+Math.floor(Math.random()*(meta().questions.length-1)))%meta().questions.length;timerRemaining=LEVELS[reflexLevel-1][1];render();break;
+ case 'world-next':{if(recording){showToast('먼저 녹음을 종료해 주세요.');break}const val=$('#answer')?.value.trim();if(!val&&!recRecorded){showToast('먼저 말하거나 답변을 입력해 주세요.');break}worldTurns.push(val||'목소리로 답했어요.');cleanup();render();break}
+ case 'world-reset':cleanup();worldTurns=[];render();break;
+ case 'goto-garden':switchView('garden');break;
+ case 'save-journal':saveJournal();break;
+ case 'export':exportData();break;
+ case 'reset-data':modal('<h2>학습 기록 초기화</h2><p>이 기기에 저장된 모든 학습 진행, 교실 미션 및 감정 기록이 삭제돼요. 내려받은 파일은 삭제되지 않아요.</p><button class="btn btn-secondary" data-action="close-modal">취소</button> <button class="btn btn-danger" data-action="confirm-reset">기록 삭제</button>');break;
+ case 'confirm-reset':store={year:store.year,current:{1:'1-1',2:'2-1'},done:{},tasks:{},journal:[],history:[],errors:{}};save();$('#modal').close();render();showToast('기록을 초기화했어요.');break;
+ case 'privacy':privacy();break;
+ case 'close-modal':$('#modal').close();break;
+ }
+});
+$('#menuBtn').addEventListener('click',openMenu);
+document.querySelector('.brand').addEventListener('click',e=>{e.preventDefault();switchView('home')});
+window.addEventListener('hashchange',()=>{let v=location.hash.slice(1);if(NAV.some(n=>n[0]===v)&&v!==view){cleanup();view=v;render()}});
+window.addEventListener('pagehide',cleanup);
+let first=location.hash.slice(1);if(NAV.some(n=>n[0]===first))view=first;
+render();
+
+</script>
+</body>
+</html>
